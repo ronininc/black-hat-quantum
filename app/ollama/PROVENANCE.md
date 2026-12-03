@@ -6,12 +6,20 @@
 - Upstream: https://github.com/ollama/ollama
 - Upstream HEAD: `bb0a02c2803f90c8cad99d7bf0d03cdbc700ae7c`
 - License: MIT
-- Measured upstream HEAD tree: 1740 files (recursive listing, not
-  truncated); no file over 100 MB; no submodule gitlinks.
+- Upstream HEAD tree: 1740 files (recursive listing, not truncated);
+  no file over 100 MB; no submodule gitlinks.
 - Card placed: 2026-12-02 (Black Hat Quantum app bootstrap, ronininc/black-hat-quantum)
 
-Disposition: DEFERRED - card only, no partial tree. Reason: a full snapshot of the 1740-file tree needs ~1743 mutating API calls (one per file, plus tree, commit, and ref). At placement time the governor's remaining hourly budget was 177 calls of the 450/hour cap (the documented platform ceiling is 500/hour), shared with the palace housing slices - not enough to finish, and a partial tree is never placed. The full snapshot lands in a later paced pass, under the same governor, or not at all.
+Disposition: HOUSED 2026-12-02 - the full upstream HEAD tree (1,740
+files) is mirrored in this directory via the batched inline-content
+push path, and verified byte-complete: every file's git blob SHA in
+this directory matches the upstream tree at the HEAD above (1,740 of
+1,740 identical, none missing, no extras beyond this card). This card
+replaces the earlier DEFERRED record (card-only when the per-file
+push path priced the snapshot at ~1,743 calls against a 177-call
+remaining hour budget; the batched path made the same tree cheap
+enough to land in full).
 
-Snapshot method (when housed): upstream HEAD tree via the Git Data API,
-files byte-identical; full commit history remains at the upstream URL
+Snapshot method: upstream HEAD tree via the Git Data API, files
+byte-identical; full commit history remains at the upstream URL
 above. Attribution and license files are preserved as-is.

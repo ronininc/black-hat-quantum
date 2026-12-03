@@ -57,6 +57,6 @@ from the housed collection on the device itself.
 
 Bootstrap of record, 2026-12-02. This section specifies the
 application's shape and reserves its parts; it is not an
-implementation. The Ollama source snapshot is deferred — see
-[app/ollama/PROVENANCE.md](ollama/PROVENANCE.md) for the measured
-reason.
+implementation. The Ollama source snapshot is housed — the full upstream HEAD tree
+(1,740 files) is mirrored in [app/ollama/](ollama/), verified
+byte-complete by blob-SHA comparison; see its PROVENANCE.md.
