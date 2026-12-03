@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 223, "HOUSED-IN-PALACE": 34, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 46 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 221, "HOUSED-IN-PALACE": 36, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 48 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -187,7 +187,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Field Scout (LinEnum)](colosseum-i/colosseum-i-002-linenum/) — `colosseum-i-002` — HOUSED-IN-PALACE
 - [Ronin Smart Field Scout (LSE)](colosseum-i/colosseum-i-003-marshalsec/) — `colosseum-i-003` — PENDING
 - [Ronin Patient Watchman (pspy)](colosseum-i/colosseum-i-004-pspy/) — `colosseum-i-004` — PENDING
-- [Ronin Inside Blade (Traitor)](colosseum-i/colosseum-i-005-traitor/) — `colosseum-i-005` — PENDING
+- [Ronin Inside Blade (Traitor)](colosseum-i/colosseum-i-005-traitor/) — `colosseum-i-005` — HOUSED-IN-PALACE
 - [Ronin Master's-Key Blade (Sudomy / Sudo_Killer)](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — PENDING
 - [Ronin Chain Locksmith (Chainbreaker)](colosseum-i/colosseum-i-007-chainbreaker/) — `colosseum-i-007` — PENDING
 - [Ronin Orchard Smith (SwiftBelt)](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — HOUSED-IN-PALACE
@@ -231,7 +231,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin High-Orbit Harvester (gr-iridium)](colosseum-k/colosseum-k-009-gr-iridium/) — `colosseum-k-009` — PENDING
 - [Ronin Sea-Lane Watchman (AIS-catcher)](colosseum-k/colosseum-k-010-ais-catcher/) — `colosseum-k-010` — PENDING
 - [Ronin Meter Watchman (rtl-amr)](colosseum-k/colosseum-k-011-rtlamr/) — `colosseum-k-011` — PENDING
-- [Ronin False-Star Smith (gps-sdr-sim (shielded lab only))](colosseum-k/colosseum-k-012-gps-sdr-sim/) — `colosseum-k-012` — PENDING
+- [Ronin False-Star Smith (gps-sdr-sim (shielded lab only))](colosseum-k/colosseum-k-012-gps-sdr-sim/) — `colosseum-k-012` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-l
 
