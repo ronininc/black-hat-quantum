@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 229, "HOUSED-IN-PALACE": 28, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 40 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 227, "HOUSED-IN-PALACE": 30, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 42 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -65,7 +65,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — PENDING
 - [Ronin Estate Blade (BloodyAD)](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — PENDING
 - [Ronin Edict Blade (SharpGPOAbuse / pyGPOAbuse)](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — PENDING
-- [Ronin Edict Scout (Grouper2)](colosseum-d/colosseum-d-013-grouper2/) — `colosseum-d-013` — PENDING
+- [Ronin Edict Scout (Grouper2)](colosseum-d/colosseum-d-013-grouper2/) — `colosseum-d-013` — HOUSED-IN-PALACE
 - [Ronin Provisioner Huntsman (SharpSCCM / sccmhunter)](colosseum-d/colosseum-d-014-sharpsccm/) — `colosseum-d-014` — PENDING
 - [Ronin Boot Reaper (PXEThief)](colosseum-d/colosseum-d-015-pxethief/) — `colosseum-d-015` — PENDING
 - [Ronin Quiet Squatter (SharpStay / PowerLurk)](colosseum-d/colosseum-d-016-sharpstay-powerlurk/) — `colosseum-d-016` — PENDING
@@ -252,7 +252,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Parcel Ferryman (PyExfil)](colosseum-o/colosseum-o-002-pyexfil/) — `colosseum-o-002` — PENDING
 - [Ronin Name-Road Ferryman (dnscat2)](colosseum-o/colosseum-o-003-dnscat2/) — `colosseum-o-003` — PENDING
 - [Ronin Sealed-Name Ferryman (godoh)](colosseum-o/colosseum-o-004-godoh/) — `colosseum-o-004` — HOUSED-IN-PALACE
-- [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — PENDING
+- [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — HOUSED-IN-PALACE
 - [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — PENDING
 - [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — PENDING
 - [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — PENDING
