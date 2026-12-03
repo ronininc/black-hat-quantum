@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 227, "HOUSED-IN-PALACE": 30, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 42 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 225, "HOUSED-IN-PALACE": 32, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 44 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -62,7 +62,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Storehouse Blade (PowerUpSQL / MSSQLPwner)](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — PENDING
 - [Ronin Share Harvester (Snaffler)](colosseum-d/colosseum-d-008-snaffler/) — `colosseum-d-008` — PENDING
 - [Ronin Wide-Web Harvester (MANSPIDER)](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — HOUSED-IN-PALACE
-- [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — PENDING
+- [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — HOUSED-IN-PALACE
 - [Ronin Estate Blade (BloodyAD)](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — PENDING
 - [Ronin Edict Blade (SharpGPOAbuse / pyGPOAbuse)](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — PENDING
 - [Ronin Edict Scout (Grouper2)](colosseum-d/colosseum-d-013-grouper2/) — `colosseum-d-013` — HOUSED-IN-PALACE
@@ -162,7 +162,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 - [Ronin Deep-Digging Harvester (TruffleHog)](colosseum-g/colosseum-g-001-trufflehog/) — `colosseum-g-001` — PENDING
 - [Ronin Leak Watchman (Gitleaks)](colosseum-g/colosseum-g-002-gitleaks/) — `colosseum-g-002` — PENDING
-- [Ronin Forge Scout (GitRob)](colosseum-g/colosseum-g-003-gitrob/) — `colosseum-g-003` — PENDING
+- [Ronin Forge Scout (GitRob)](colosseum-g/colosseum-g-003-gitrob/) — `colosseum-g-003` — HOUSED-IN-PALACE
 - [Ronin Namesake Blade (Confused)](colosseum-g/colosseum-g-004-confused/) — `colosseum-g-004` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-h
