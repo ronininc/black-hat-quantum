@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 230, "HOUSED-IN-PALACE": 27, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 39 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 229, "HOUSED-IN-PALACE": 28, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 40 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -191,7 +191,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Master's-Key Blade (Sudomy / Sudo_Killer)](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — PENDING
 - [Ronin Chain Locksmith (Chainbreaker)](colosseum-i/colosseum-i-007-chainbreaker/) — `colosseum-i-007` — PENDING
 - [Ronin Orchard Smith (SwiftBelt)](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — HOUSED-IN-PALACE
-- [Ronin Hearth Reaper (LaZagne)](colosseum-i/colosseum-i-009-lazagne/) — `colosseum-i-009` — PENDING
+- [Ronin Hearth Reaper (LaZagne)](colosseum-i/colosseum-i-009-lazagne/) — `colosseum-i-009` — HOUSED-IN-PALACE
 - [Ronin Browser Reaper (HackBrowserData / SharpChromium)](colosseum-i/colosseum-i-010-hackbrowserdata/) — `colosseum-i-010` — PENDING
 - [Ronin Strongbox Reaper (KeeThief / KeeFarce)](colosseum-i/colosseum-i-011-keethief-keefarce/) — `colosseum-i-011` — PENDING
 - [Ronin Gentle Reaper (Mimikittenz / SharpDPAPI)](colosseum-i/colosseum-i-012-sharpdpapi/) — `colosseum-i-012` — PENDING
