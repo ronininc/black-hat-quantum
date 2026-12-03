@@ -9,7 +9,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Threshold Examiner"
  },
  {
   "id": "source-scan",
@@ -21,7 +22,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Scroll Scout"
  },
  {
   "id": "rea-inspection",
@@ -33,7 +35,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Patient Dismantler"
  },
  {
   "id": "binary-analysis",
@@ -45,7 +48,8 @@
   "slug": null,
   "repo": "NationalSecurityAgency/ghidra",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Iron Anatomist"
  },
  {
   "id": "execution-pass",
@@ -57,7 +61,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Pit Trialmaster"
  },
  {
   "id": "colosseum-a-001",
@@ -69,7 +74,8 @@
   "slug": "caldera",
   "repo": "apache/caldera",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Ash Standard"
  },
  {
   "id": "colosseum-a-002",
@@ -81,7 +87,8 @@
   "slug": "atomic-red-team",
   "repo": "redcanaryco/atomic-red-team",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Ember Drillmaster"
  },
  {
   "id": "colosseum-a-003",
@@ -93,7 +100,8 @@
   "slug": "mythic",
   "repo": "its-a-feature/Mythic",
   "license": "NOASSERTION (GitHub cannot classify its license file)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Distant Standard"
  },
  {
   "id": "colosseum-a-004",
@@ -105,7 +113,8 @@
   "slug": "sliver",
   "repo": "BishopFox/sliver",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Shard Standard"
  },
  {
   "id": "colosseum-a-005",
@@ -117,7 +126,8 @@
   "slug": "ghostwriter",
   "repo": "GhostManager/Ghostwriter",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Quiet Scribe"
  },
  {
   "id": "colosseum-a-006",
@@ -129,7 +139,8 @@
   "slug": "vectr",
   "repo": "xoureldeen/Vectras-VM-Android",
   "license": "GPL-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Violet Ledger"
  },
  {
   "id": "colosseum-a-007",
@@ -141,11 +152,12 @@
   "slug": "infection-monkey",
   "repo": "guardicore/monkey",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Fever Wanderer"
  },
  {
   "id": "colosseum-a-008",
-  "name": "ATT&CK Navigator (the map \u2014 judges, does not fight)",
+  "name": "ATT&CK Navigator (the map — judges, does not fight)",
   "defaultStage": null,
   "inventoryOnly": true,
   "v4_unavailable": "unresolved-no-repo-match",
@@ -153,11 +165,12 @@
   "slug": null,
   "repo": "mitre-attack/attack-navigator",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin War Cartographer"
  },
  {
   "id": "colosseum-b-001",
-  "name": "PyRIT (microsoft/PyRIT \u2014 Azure repo archived)",
+  "name": "PyRIT (microsoft/PyRIT — Azure repo archived)",
   "defaultStage": null,
   "inventoryOnly": true,
   "v4_unavailable": null,
@@ -165,7 +178,8 @@
   "slug": "pyrit",
   "repo": "microsoft/PyRIT",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Patient Interrogator"
  },
  {
   "id": "colosseum-b-002",
@@ -177,7 +191,8 @@
   "slug": "garak",
   "repo": "NVIDIA/garak",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Needle Scout"
  },
  {
   "id": "colosseum-b-003",
@@ -189,7 +204,8 @@
   "slug": "art",
   "repo": "Trusted-AI/adversarial-robustness-toolbox",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Siege Smith"
  },
  {
   "id": "colosseum-b-004",
@@ -201,7 +217,8 @@
   "slug": "counterfit",
   "repo": "Azure/counterfit",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Coin Forger"
  },
  {
   "id": "colosseum-c-001",
@@ -213,7 +230,8 @@
   "slug": "bloodhound",
   "repo": "SpecterOps/BloodHound",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Estate Hound"
  },
  {
   "id": "colosseum-c-002",
@@ -225,7 +243,8 @@
   "slug": "impacket",
   "repo": "fortra/impacket",
   "license": "Apache-2.0 (modified; GitHub field: NOASSERTION)",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Many-Roads Smith"
  },
  {
   "id": "colosseum-c-003",
@@ -237,7 +256,8 @@
   "slug": "certipy",
   "repo": "ly4k/Certipy",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Seal Gatekeeper"
  },
  {
   "id": "colosseum-c-004",
@@ -249,7 +269,8 @@
   "slug": "rubeus",
   "repo": "GhostPack/Rubeus",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Ticket Gatekeeper"
  },
  {
   "id": "colosseum-c-005",
@@ -261,7 +282,8 @@
   "slug": null,
   "repo": "Dec0ne/KrbRelayUp",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Relay Blade"
  },
  {
   "id": "colosseum-c-006",
@@ -273,7 +295,8 @@
   "slug": "krbrelayx",
   "repo": "dirkjanm/krbrelayx",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Relay Smith"
  },
  {
   "id": "colosseum-c-007",
@@ -285,7 +308,8 @@
   "slug": null,
   "repo": "GhostPack/ForgeCert",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Seal Forger"
  },
  {
   "id": "colosseum-c-008",
@@ -297,7 +321,8 @@
   "slug": "pkinittools",
   "repo": "dirkjanm/PKINITtools",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Dawn Gatekeeper"
  },
  {
   "id": "colosseum-c-009",
@@ -309,7 +334,8 @@
   "slug": "pywhisker",
   "repo": "eladshamir/Whisker",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-c.md"
+  "via": "weigh-in:weigh-in-c.md",
+  "roninName": "Ronin Shadow Keykeeper"
  },
  {
   "id": "colosseum-d-001",
@@ -321,7 +347,8 @@
   "slug": "mitm6",
   "repo": "dirkjanm/mitm6",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Sixth-Road Ferryman"
  },
  {
   "id": "colosseum-d-002",
@@ -333,7 +360,8 @@
   "slug": "coercer",
   "repo": "p0dalirius/Coercer",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Gate Summoner"
  },
  {
   "id": "colosseum-d-003",
@@ -345,7 +373,8 @@
   "slug": "webclientservicescanner",
   "repo": "Hackndo/WebclientServiceScanner",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Webroad Scout"
  },
  {
   "id": "colosseum-d-004",
@@ -357,7 +386,8 @@
   "slug": "donpapi",
   "repo": "login-securite/DonPAPI",
   "license": "None found",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Vault Reaper"
  },
  {
   "id": "colosseum-d-005",
@@ -369,7 +399,8 @@
   "slug": "gmsadumper",
   "repo": "micahvandeusen/gMSADumper",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Service Reaper"
  },
  {
   "id": "colosseum-d-006",
@@ -381,7 +412,8 @@
   "slug": "pylaps",
   "repo": "leoloobeek/LAPSToolkit",
   "license": "None found",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Steward Keykeeper"
  },
  {
   "id": "colosseum-d-007",
@@ -393,7 +425,8 @@
   "slug": "mssqlpwner",
   "repo": "NetSPI/PowerUpSQL",
   "license": "None found",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Storehouse Blade"
  },
  {
   "id": "colosseum-d-008",
@@ -405,7 +438,8 @@
   "slug": "snaffler",
   "repo": "SnaffCon/Snaffler",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Share Harvester"
  },
  {
   "id": "colosseum-d-009",
@@ -417,7 +451,8 @@
   "slug": "manspider",
   "repo": "blacklanternsecurity/MANSPIDER",
   "license": "AGPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Wide-Web Harvester"
  },
  {
   "id": "colosseum-d-010",
@@ -429,7 +464,8 @@
   "slug": "powerview",
   "repo": "aniqfakhrul/powerview.py",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Estate Scout"
  },
  {
   "id": "colosseum-d-011",
@@ -441,7 +477,8 @@
   "slug": "bloodyad",
   "repo": "CravateRouge/bloodyAD",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Estate Blade"
  },
  {
   "id": "colosseum-d-012",
@@ -453,7 +490,8 @@
   "slug": "pygpoabuse",
   "repo": "ReversecLabs/SharpGPOAbuse",
   "license": "None found",
-  "via": "weigh-in:weigh-in-d1.md"
+  "via": "weigh-in:weigh-in-d1.md",
+  "roninName": "Ronin Edict Blade"
  },
  {
   "id": "colosseum-d-013",
@@ -465,7 +503,8 @@
   "slug": "grouper2",
   "repo": "l0ss/Grouper",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Edict Scout"
  },
  {
   "id": "colosseum-d-014",
@@ -477,7 +516,8 @@
   "slug": "sharpsccm",
   "repo": "Mayyhem/SharpSCCM",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Provisioner Huntsman"
  },
  {
   "id": "colosseum-d-015",
@@ -489,7 +529,8 @@
   "slug": "pxethief",
   "repo": "MWR-CyberSec/PXEThief",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Boot Reaper"
  },
  {
   "id": "colosseum-d-016",
@@ -501,7 +542,8 @@
   "slug": null,
   "repo": "0xthirteen/SharpStay",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Quiet Squatter"
  },
  {
   "id": "colosseum-d-017",
@@ -513,7 +555,8 @@
   "slug": "godpotato",
   "repo": "BeichenDream/GodPotato",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Humble Blade"
  },
  {
   "id": "colosseum-d-018",
@@ -525,7 +568,8 @@
   "slug": "juicypotatong",
   "repo": "antonioCoco/JuicyPotatoNG",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Token Blade"
  },
  {
   "id": "colosseum-d-019",
@@ -537,7 +581,8 @@
   "slug": null,
   "repo": "itm4n/PrintSpoofer",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Press Blade"
  },
  {
   "id": "colosseum-d-020",
@@ -549,7 +594,8 @@
   "slug": "privesccheck",
   "repo": "itm4n/PrivescCheck",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Ladder Scout"
  },
  {
   "id": "colosseum-d-021",
@@ -561,7 +607,8 @@
   "slug": null,
   "repo": "GhostPack/SharpUp",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Ladder Blade"
  },
  {
   "id": "colosseum-d-022",
@@ -573,7 +620,8 @@
   "slug": "nanodump",
   "repo": "fortra/nanodump",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Whisper Reaper"
  },
  {
   "id": "colosseum-d-023",
@@ -585,7 +633,8 @@
   "slug": "pypykatz",
   "repo": "skelsec/pypykatz",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Memory Reaper"
  },
  {
   "id": "colosseum-d-024",
@@ -597,7 +646,8 @@
   "slug": "lsassy",
   "repo": "login-securite/lsassy",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Far Reaper"
  },
  {
   "id": "colosseum-d-025",
@@ -609,7 +659,8 @@
   "slug": null,
   "repo": "GhostPack/SafetyKatz",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Careful Reaper"
  },
  {
   "id": "colosseum-d-026",
@@ -621,7 +672,8 @@
   "slug": "seatbelt",
   "repo": "GhostPack/Seatbelt",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Hearth Scout"
  },
  {
   "id": "colosseum-d-027",
@@ -633,7 +685,8 @@
   "slug": "sharpview",
   "repo": "tevora-threat/SharpView",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Lens Scout"
  },
  {
   "id": "colosseum-d-028",
@@ -645,7 +698,8 @@
   "slug": "syswhispers3",
   "repo": "klezVirus/SysWhispers3",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Whisper Smith"
  },
  {
   "id": "colosseum-d-029",
@@ -657,7 +711,8 @@
   "slug": "invoke-obfuscation",
   "repo": "danielbohannon/Invoke-Obfuscation",
   "license": "Apache-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Script Veiler"
  },
  {
   "id": "colosseum-d-030",
@@ -669,7 +724,8 @@
   "slug": null,
   "repo": "vicc/chameleon",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Skin Veiler"
  },
  {
   "id": "colosseum-d-031",
@@ -681,7 +737,8 @@
   "slug": null,
   "repo": "GetRektBoy724/SharpUnhooker",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Hook Blade"
  },
  {
   "id": "colosseum-d-032",
@@ -693,7 +750,8 @@
   "slug": "art",
   "repo": "plackyhacker/Peruns-Fart",
   "license": "None found",
-  "via": "weigh-in:weigh-in-d2.md"
+  "via": "weigh-in:weigh-in-d2.md",
+  "roninName": "Ronin Thunder Veiler"
  },
  {
   "id": "colosseum-d-033",
@@ -705,7 +763,8 @@
   "slug": null,
   "repo": "Flangvik/AMSI.fail",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Inspector Blade"
  },
  {
   "id": "colosseum-d-034",
@@ -717,7 +776,8 @@
   "slug": null,
   "repo": "swiru95/etwPatcher",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Eye Veiler"
  },
  {
   "id": "colosseum-d-035",
@@ -729,7 +789,8 @@
   "slug": "edrsandblast",
   "repo": "wavestone-cdt/EDRSandblast",
   "license": "CC BY 4.0",
-  "via": "weigh-in:weigh-in-d3.md"
+  "via": "weigh-in:weigh-in-d3.md",
+  "roninName": "Ronin Sandstorm Blade"
  },
  {
   "id": "colosseum-d-036",
@@ -741,7 +802,8 @@
   "slug": null,
   "repo": "Yaxser/Backstab",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Rear Blade"
  },
  {
   "id": "colosseum-d-037",
@@ -753,7 +815,8 @@
   "slug": "terminus",
   "repo": "terminusdb/terminusdb",
   "license": "Apache-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Ledger Smith"
  },
  {
   "id": "colosseum-d-038",
@@ -765,7 +828,8 @@
   "slug": "art",
   "repo": "Accenture/Spartacus",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-d3.md"
+  "via": "weigh-in:weigh-in-d3.md",
+  "roninName": "Ronin Doorway Scout"
  },
  {
   "id": "colosseum-d-039",
@@ -777,7 +841,8 @@
   "slug": "robber",
   "repo": "MojtabaTajik/Robber",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d3.md"
+  "via": "weigh-in:weigh-in-d3.md",
+  "roninName": "Ronin Quiet Thief"
  },
  {
   "id": "colosseum-d-040",
@@ -789,7 +854,8 @@
   "slug": "pipeviewer",
   "repo": "cyberark/PipeViewer",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-d3.md"
+  "via": "weigh-in:weigh-in-d3.md",
+  "roninName": "Ronin Pipe Scout"
  },
  {
   "id": "colosseum-d-041",
@@ -801,7 +867,8 @@
   "slug": "prowler",
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Deep-Pipe Scout"
  },
  {
   "id": "colosseum-d-042",
@@ -813,7 +880,8 @@
   "slug": "ssh-snake",
   "repo": "MegaManSec/SSH-Snake",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-d3.md"
+  "via": "weigh-in:weigh-in-d3.md",
+  "roninName": "Ronin Serpent Ferryman"
  },
  {
   "id": "colosseum-d-043",
@@ -825,7 +893,8 @@
   "slug": null,
   "repo": "ioncodes/ssh-agent-hijacker",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Keychain Thief"
  },
  {
   "id": "colosseum-d-044",
@@ -837,7 +906,8 @@
   "slug": "showmount",
   "repo": "bonsaiviking/NfSpy",
   "license": "MIT",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Granary Scout"
  },
  {
   "id": "colosseum-e-001",
@@ -849,7 +919,8 @@
   "slug": "roadtools",
   "repo": "dirkjanm/ROADtools",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Cloud Cartographer"
  },
  {
   "id": "colosseum-e-002",
@@ -861,7 +932,8 @@
   "slug": "graphrunner",
   "repo": "dafthack/GraphRunner",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Graph Ferryman"
  },
  {
   "id": "colosseum-e-003",
@@ -873,7 +945,8 @@
   "slug": "aadinternals",
   "repo": "Gerenios/AADInternals",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Cloud Smith"
  },
  {
   "id": "colosseum-e-004",
@@ -885,7 +958,8 @@
   "slug": "tokentactics",
   "repo": "rvrsh3ll/TokenTactics",
   "license": "BSD-3-Clause",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Token Gatekeeper"
  },
  {
   "id": "colosseum-e-005",
@@ -897,7 +971,8 @@
   "slug": "mailsniper",
   "repo": "dafthack/MailSniper",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Letter Reaper"
  },
  {
   "id": "colosseum-e-006",
@@ -909,7 +984,8 @@
   "slug": "ruler",
   "repo": "sensepost/ruler",
   "license": "CC BY-NC-SA 4.0 (GitHub field: Other/NOASSERTION)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Letter Blade"
  },
  {
   "id": "colosseum-e-007",
@@ -921,7 +997,8 @@
   "slug": "maad-af",
   "repo": "vectra-ai-research/MAAD-AF",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Cloud Standard"
  },
  {
   "id": "colosseum-e-008",
@@ -933,7 +1010,8 @@
   "slug": "o365spray",
   "repo": "0xZDH/o365spray",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Fine-Rain Scout"
  },
  {
   "id": "colosseum-e-009",
@@ -945,7 +1023,8 @@
   "slug": "mfasweep",
   "repo": "dafthack/MFASweep",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Second-Gate Scout"
  },
  {
   "id": "colosseum-e-010",
@@ -957,7 +1036,8 @@
   "slug": "skyark",
   "repo": "cyberark/SkyArk",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Sky Scout"
  },
  {
   "id": "colosseum-e-011",
@@ -969,7 +1049,8 @@
   "slug": "pacu",
   "repo": "RhinoSecurityLabs/pacu",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin River Standard"
  },
  {
   "id": "colosseum-e-012",
@@ -981,7 +1062,8 @@
   "slug": "scoutsuite",
   "repo": "nccgroup/ScoutSuite",
   "license": "GPL-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Many-Clouds Scout"
  },
  {
   "id": "colosseum-e-013",
@@ -993,7 +1075,8 @@
   "slug": "cloudfox",
   "repo": "BishopFox/cloudfox",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Cloud Hound"
  },
  {
   "id": "colosseum-e-014",
@@ -1005,7 +1088,8 @@
   "slug": "prowler",
   "repo": "prowler-cloud/prowler",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Cloud Watchman"
  },
  {
   "id": "colosseum-e-015",
@@ -1017,7 +1101,8 @@
   "slug": "aws-consoler",
   "repo": "NetSPI/aws_consoler",
   "license": "BSD-3-Clause",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Console Gatekeeper"
  },
  {
   "id": "colosseum-e-016",
@@ -1029,7 +1114,8 @@
   "slug": "cloudenum",
   "repo": "initstring/cloud_enum",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Open-Sky Scout"
  },
  {
   "id": "colosseum-e-017",
@@ -1041,7 +1127,8 @@
   "slug": "s3scanner",
   "repo": "sa7mon/S3Scanner",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Bucket Harvester"
  },
  {
   "id": "colosseum-f-001",
@@ -1053,7 +1140,8 @@
   "slug": "clairvoyance",
   "repo": "swisskyrepo/GraphQLmap",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Query Blade"
  },
  {
   "id": "colosseum-f-002",
@@ -1065,7 +1153,8 @@
   "slug": "inql",
   "repo": "doyensec/inql",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Query Scout"
  },
  {
   "id": "colosseum-f-003",
@@ -1077,7 +1166,8 @@
   "slug": null,
   "repo": "assetnote/batchql",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Volley Blade"
  },
  {
   "id": "colosseum-f-004",
@@ -1089,7 +1179,8 @@
   "slug": "graphql-cop",
   "repo": "dolevf/graphql-cop",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Query Watchman"
  },
  {
   "id": "colosseum-f-005",
@@ -1101,7 +1192,8 @@
   "slug": "jwt-tool",
   "repo": "ticarpi/jwt_tool",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Token Locksmith"
  },
  {
   "id": "colosseum-f-006",
@@ -1113,7 +1205,8 @@
   "slug": "kiterunner",
   "repo": "assetnote/kiterunner",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Hidden-Road Scout"
  },
  {
   "id": "colosseum-f-007",
@@ -1125,7 +1218,8 @@
   "slug": "arjun",
   "repo": "s0md3v/Arjun",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Hidden-Param Scout"
  },
  {
   "id": "colosseum-f-008",
@@ -1137,7 +1231,8 @@
   "slug": "commix",
   "repo": "commixproject/commix",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Command Blade"
  },
  {
   "id": "colosseum-f-009",
@@ -1149,7 +1244,8 @@
   "slug": null,
   "repo": "D35m0nd142/LFISuite",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Filepath Blade"
  },
  {
   "id": "colosseum-f-010",
@@ -1161,7 +1257,8 @@
   "slug": "xsstrike",
   "repo": "s0md3v/XSStrike",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Script Blade"
  },
  {
   "id": "colosseum-f-011",
@@ -1173,7 +1270,8 @@
   "slug": "autorize",
   "repo": "Quitten/Autorize",
   "license": "None (no license file found)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Permission Scout"
  },
  {
   "id": "colosseum-f-012",
@@ -1185,7 +1283,8 @@
   "slug": "turbo-intruder",
   "repo": "PortSwigger/turbo-intruder",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Storm Blade"
  },
  {
   "id": "colosseum-f-013",
@@ -1197,7 +1296,8 @@
   "slug": "sstimap",
   "repo": "vladko312/SSTImap",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Template Blade"
  },
  {
   "id": "colosseum-f-014",
@@ -1209,7 +1309,8 @@
   "slug": "nosqlmap",
   "repo": "codingo/NoSQLMap",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Loose-Cellar Blade"
  },
  {
   "id": "colosseum-f-015",
@@ -1221,7 +1322,8 @@
   "slug": "ldapfragger",
   "repo": "fox-it/LDAPFragger",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Directory Blade"
  },
  {
   "id": "colosseum-f-016",
@@ -1233,7 +1335,8 @@
   "slug": "xxeinjector",
   "repo": "enjoiz/XXEinjector",
   "license": "None (no license file found)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Scroll Blade"
  },
  {
   "id": "colosseum-f-017",
@@ -1245,7 +1348,8 @@
   "slug": "ppfuzz",
   "repo": "dwisiswant0/ppfuzz",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Branch Shaker"
  },
  {
   "id": "colosseum-f-018",
@@ -1257,7 +1361,8 @@
   "slug": "ssrfmap",
   "repo": "tarunkant/Gopherus",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Borrowed Ferryman"
  },
  {
   "id": "colosseum-f-019",
@@ -1269,7 +1374,8 @@
   "slug": "http-request-smuggler",
   "repo": "PortSwigger/http-request-smuggler",
   "license": "NOASSERTION (no standard license detected by GitHub)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Hidden-Cargo Ferryman"
  },
  {
   "id": "colosseum-f-020",
@@ -1281,7 +1387,8 @@
   "slug": "samlraider",
   "repo": "CompassSecurity/SAMLRaider",
   "license": "Not confirmed in search results",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Passport Gatekeeper"
  },
  {
   "id": "colosseum-f-021",
@@ -1293,7 +1400,8 @@
   "slug": "burp-oauth-scanner",
   "repo": "PortSwigger/oauth-scan",
   "license": null,
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Covenant Gatekeeper"
  },
  {
   "id": "colosseum-f-022",
@@ -1305,7 +1413,8 @@
   "slug": null,
   "repo": "s0md3v/Corsy",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Crossroads Scout"
  },
  {
   "id": "colosseum-f-023",
@@ -1317,7 +1426,8 @@
   "slug": "postmessage-tracker",
   "repo": "fransr/postMessage-tracker",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Messenger Watchman"
  },
  {
   "id": "colosseum-f-024",
@@ -1329,7 +1439,8 @@
   "slug": "git-dumper",
   "repo": "arthaud/git-dumper",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Exposed-Store Harvester"
  },
  {
   "id": "colosseum-f-025",
@@ -1341,7 +1452,8 @@
   "slug": null,
   "repo": "lijiejie/ds_store_exp",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Leavings Harvester"
  },
  {
   "id": "colosseum-f-026",
@@ -1353,7 +1465,8 @@
   "slug": "subjack",
   "repo": "LukaSikic/subzy",
   "license": "Not confirmed in search results",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Vacant-Lot Blade"
  },
  {
   "id": "colosseum-f-027",
@@ -1365,7 +1478,8 @@
   "slug": null,
   "repo": "pureqh/bypasswaf",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Wall Veiler"
  },
  {
   "id": "colosseum-f-028",
@@ -1377,7 +1491,8 @@
   "slug": "wafw00f",
   "repo": "EnableSecurity/wafw00f",
   "license": "Not confirmed in search results",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Wall Scout"
  },
  {
   "id": "colosseum-f-029",
@@ -1389,7 +1504,8 @@
   "slug": "paramminer",
   "repo": "PortSwigger/param-miner",
   "license": "None stated (no standard license detected)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Deep-Well Harvester"
  },
  {
   "id": "colosseum-f-030",
@@ -1401,7 +1517,8 @@
   "slug": "singularity",
   "repo": "nccgroup/singularity",
   "license": "Not confirmed in search results",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Rebinding Ferryman"
  },
  {
   "id": "colosseum-f-031",
@@ -1413,7 +1530,8 @@
   "slug": null,
   "repo": "ksugiyama009/shadowworkers_icons",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Shadow Servant"
  },
  {
   "id": "colosseum-f-032",
@@ -1425,7 +1543,8 @@
   "slug": "ysoserial",
   "repo": "frohoff/ysoserial",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Gadget Smith"
  },
  {
   "id": "colosseum-f-033",
@@ -1437,7 +1556,8 @@
   "slug": "ysoserial-net",
   "repo": "pwntester/ysoserial.net",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Chain Smith"
  },
  {
   "id": "colosseum-f-034",
@@ -1449,7 +1569,8 @@
   "slug": "phpggc",
   "repo": "ambionics/phpggc",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Pearl-Chain Smith"
  },
  {
   "id": "colosseum-f-035",
@@ -1461,7 +1582,8 @@
   "slug": "marshalsec",
   "repo": "mbechler/marshalsec",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Marshal Smith"
  },
  {
   "id": "colosseum-f-036",
@@ -1473,7 +1595,8 @@
   "slug": "blacklist3r",
   "repo": "NotSoSecure/Blacklist3r",
   "license": "Not confirmed in search results",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin State Locksmith"
  },
  {
   "id": "colosseum-f-037",
@@ -1485,7 +1608,8 @@
   "slug": null,
   "repo": "n0b0dyCN/redis-rogue-server",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Rogue-Host Blade"
  },
  {
   "id": "colosseum-g-001",
@@ -1497,7 +1621,8 @@
   "slug": "trufflehog",
   "repo": "trufflesecurity/trufflehog",
   "license": "AGPL-3.0 (v3)",
-  "via": "weigh-in:weigh-in-batch2.md"
+  "via": "weigh-in:weigh-in-batch2.md",
+  "roninName": "Ronin Deep-Digging Harvester"
  },
  {
   "id": "colosseum-g-002",
@@ -1509,7 +1634,8 @@
   "slug": "gitleaks",
   "repo": "gitleaks/gitleaks",
   "license": "MIT",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Leak Watchman"
  },
  {
   "id": "colosseum-g-003",
@@ -1521,7 +1647,8 @@
   "slug": "gitrob",
   "repo": "michenriksen/gitrob",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Forge Scout"
  },
  {
   "id": "colosseum-g-004",
@@ -1533,7 +1660,8 @@
   "slug": "confused",
   "repo": "visma-prodsec/confused",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Namesake Blade"
  },
  {
   "id": "colosseum-h-001",
@@ -1545,7 +1673,8 @@
   "slug": "peirates",
   "repo": "inguardians/peirates",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Harbor Blade"
  },
  {
   "id": "colosseum-h-002",
@@ -1557,7 +1686,8 @@
   "slug": "cdk",
   "repo": "cdk-team/CDK",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Crate Smith"
  },
  {
   "id": "colosseum-h-003",
@@ -1569,7 +1699,8 @@
   "slug": "kube-hunter",
   "repo": "aquasecurity/kube-hunter",
   "license": "Apache-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Harbor Huntsman"
  },
  {
   "id": "colosseum-h-004",
@@ -1581,7 +1712,8 @@
   "slug": "deepce",
   "repo": "stealthcopter/deepce",
   "license": "Apache-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Deep-Crate Scout"
  },
  {
   "id": "colosseum-h-005",
@@ -1593,7 +1725,8 @@
   "slug": "cdk",
   "repo": "cdk-team/CDK",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Crate Watchman"
  },
  {
   "id": "colosseum-h-006",
@@ -1605,7 +1738,8 @@
   "slug": "trivy-operator",
   "repo": "aquasecurity/trivy-operator",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Harbor Watchman"
  },
  {
   "id": "colosseum-h-007",
@@ -1617,7 +1751,8 @@
   "slug": "kubescape",
   "repo": "kubescape/kubescape",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Cluster Watchman"
  },
  {
   "id": "colosseum-h-008",
@@ -1629,7 +1764,8 @@
   "slug": "oras",
   "repo": "oras-project/oras",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Registry Ferryman"
  },
  {
   "id": "colosseum-h-009",
@@ -1641,7 +1777,8 @@
   "slug": "crane",
   "repo": "google/go-containerregistry",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Image Smith"
  },
  {
   "id": "colosseum-h-010",
@@ -1653,7 +1790,8 @@
   "slug": "gato-x",
   "repo": "praetorian-inc/gato",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Runner Blade"
  },
  {
   "id": "colosseum-h-011",
@@ -1665,7 +1803,8 @@
   "slug": null,
   "repo": "cider-security-research/cicd-goat",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Cache Blade"
  },
  {
   "id": "colosseum-h-012",
@@ -1677,7 +1816,8 @@
   "slug": "dependency-check",
   "repo": "dependency-check/DependencyCheck",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Stores Watchman"
  },
  {
   "id": "colosseum-h-013",
@@ -1689,7 +1829,8 @@
   "slug": "cosign",
   "repo": "sigstore/cosign",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Honest Sealer"
  },
  {
   "id": "colosseum-i-001",
@@ -1701,7 +1842,8 @@
   "slug": "peass-ng",
   "repo": "peass-ng/PEASS-ng",
   "license": "NOASSERTION (MIT-based LICENSE with added conditions)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Whole-Estate Scout"
  },
  {
   "id": "colosseum-i-002",
@@ -1713,7 +1855,8 @@
   "slug": "linenum",
   "repo": "rebootuser/LinEnum",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Field Scout"
  },
  {
   "id": "colosseum-i-003",
@@ -1725,7 +1868,8 @@
   "slug": "marshalsec",
   "repo": "diego-treitos/linux-smart-enumeration",
   "license": "GPL-3.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Smart Field Scout"
  },
  {
   "id": "colosseum-i-004",
@@ -1737,7 +1881,8 @@
   "slug": "pspy",
   "repo": "DominicBreuker/pspy",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Patient Watchman"
  },
  {
   "id": "colosseum-i-005",
@@ -1749,7 +1894,8 @@
   "slug": "traitor",
   "repo": "liamg/traitor",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Inside Blade"
  },
  {
   "id": "colosseum-i-006",
@@ -1761,7 +1907,8 @@
   "slug": "sudo-killer",
   "repo": "screetsec/Sudomy",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Master's-Key Blade"
  },
  {
   "id": "colosseum-i-007",
@@ -1773,7 +1920,8 @@
   "slug": "chainbreaker",
   "repo": "n0fate/chainbreaker",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Chain Locksmith"
  },
  {
   "id": "colosseum-i-008",
@@ -1785,7 +1933,8 @@
   "slug": "swiftbelt",
   "repo": "cedowens/SwiftBelt",
   "license": "BSD-3-Clause",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Orchard Smith"
  },
  {
   "id": "colosseum-i-009",
@@ -1797,7 +1946,8 @@
   "slug": "lazagne",
   "repo": "AlessandroZ/LaZagne",
   "license": "LGPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Hearth Reaper"
  },
  {
   "id": "colosseum-i-010",
@@ -1809,7 +1959,8 @@
   "slug": "hackbrowserdata",
   "repo": "moonD4rk/HackBrowserData",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Browser Reaper"
  },
  {
   "id": "colosseum-i-011",
@@ -1821,7 +1972,8 @@
   "slug": null,
   "repo": "GhostPack/KeeThief",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Strongbox Reaper"
  },
  {
   "id": "colosseum-i-012",
@@ -1832,8 +1984,9 @@
   "toolPath": "tools/colosseum/foldable/sharpdpapi",
   "slug": "sharpdpapi",
   "repo": "orlyjamie/mimikittenz",
-  "license": "CC-BY-4.0 (per README \u2014 a content license on code)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "license": "CC-BY-4.0 (per README — a content license on code)",
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Gentle Reaper"
  },
  {
   "id": "colosseum-i-013",
@@ -1845,7 +1998,8 @@
   "slug": "dlinject",
   "repo": "gaffe23/linux-inject",
   "license": "NOASSERTION",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Needle Blade"
  },
  {
   "id": "colosseum-i-014",
@@ -1857,7 +2011,8 @@
   "slug": "diamorphine",
   "repo": "m0nad/Diamorphine",
   "license": "NOASSERTION",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Root Veiler"
  },
  {
   "id": "colosseum-i-015",
@@ -1869,7 +2024,8 @@
   "slug": "bpftool",
   "repo": "libbpf/bpftool",
   "license": "NOASSERTION (dual BSD/GPL upstream)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Kernel Watchman"
  },
  {
   "id": "colosseum-j-001",
@@ -1881,7 +2037,8 @@
   "slug": "ligolo-ng",
   "repo": "nicocha30/ligolo-ng",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Tunnel Ferryman"
  },
  {
   "id": "colosseum-j-002",
@@ -1893,7 +2050,8 @@
   "slug": "chisel",
   "repo": "jpillora/chisel",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Stone Ferryman"
  },
  {
   "id": "colosseum-j-003",
@@ -1905,7 +2063,8 @@
   "slug": "sshuttle",
   "repo": "sshuttle/sshuttle",
   "license": "LGPL-2.1",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Loom Ferryman"
  },
  {
   "id": "colosseum-j-004",
@@ -1917,7 +2076,8 @@
   "slug": "yersinia",
   "repo": "tomac/yersinia",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Low-Road Blade"
  },
  {
   "id": "colosseum-j-005",
@@ -1929,7 +2089,8 @@
   "slug": "bettercap",
   "repo": "bettercap/bettercap",
   "license": "NOASSERTION (GPL-3.0 family; GitHub cannot classify)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin River Ferryman"
  },
  {
   "id": "colosseum-j-006",
@@ -1941,7 +2102,8 @@
   "slug": "bettercap",
   "repo": "Ettercap/ettercap",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Net Ferryman"
  },
  {
   "id": "colosseum-j-007",
@@ -1953,7 +2115,8 @@
   "slug": "macchanger",
   "repo": "alobbs/macchanger",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Face Veiler"
  },
  {
   "id": "colosseum-j-008",
@@ -1965,7 +2128,8 @@
   "slug": null,
   "repo": "secdev/scapy",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Packet Smith"
  },
  {
   "id": "colosseum-j-009",
@@ -1977,7 +2141,8 @@
   "slug": "ike-scan",
   "repo": "royhills/ike-scan",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Gate-Road Scout"
  },
  {
   "id": "colosseum-j-010",
@@ -1989,7 +2154,8 @@
   "slug": "onesixtyone",
   "repo": "hatlord/snmpwn",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Quiet-String Scout"
  },
  {
   "id": "colosseum-j-011",
@@ -2001,7 +2167,8 @@
   "slug": "arp-scan",
   "repo": "royhills/arp-scan",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Village Scout"
  },
  {
   "id": "colosseum-j-012",
@@ -2013,7 +2180,8 @@
   "slug": "fierce",
   "repo": "mschwager/fierce",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Name Scout"
  },
  {
   "id": "colosseum-j-013",
@@ -2025,7 +2193,8 @@
   "slug": "dnsrecon",
   "repo": "darkoperator/dnsrecon",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Deep-Name Scout"
  },
  {
   "id": "colosseum-j-014",
@@ -2037,7 +2206,8 @@
   "slug": "thc-ipv6",
   "repo": "vanhauser-thc/thc-ipv6",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Sixth-Road Smith"
  },
  {
   "id": "colosseum-j-015",
@@ -2049,7 +2219,8 @@
   "slug": "dnschef",
   "repo": "iphelix/dnschef",
   "license": "BSD-3-Clause",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin False-Signpost Ferryman"
  },
  {
   "id": "colosseum-j-016",
@@ -2061,7 +2232,8 @@
   "slug": "bgpsim",
   "repo": "nsg-ethz/bgpsim",
   "license": "None detected (no LICENSE in repo)",
-  "via": "weigh-in:weigh-in-batch3.md"
+  "via": "weigh-in:weigh-in-batch3.md",
+  "roninName": "Ronin Border Cartographer"
  },
  {
   "id": "colosseum-k-001",
@@ -2073,7 +2245,8 @@
   "slug": "aircrack-ng",
   "repo": "aircrack-ng/aircrack-ng",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Air Locksmith"
  },
  {
   "id": "colosseum-k-002",
@@ -2085,7 +2258,8 @@
   "slug": "hcxdumptool",
   "repo": "ZerBea/hcxdumptool",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Handshake Harvester"
  },
  {
   "id": "colosseum-k-003",
@@ -2097,7 +2271,8 @@
   "slug": "wifiphisher",
   "repo": "wifiphisher/wifiphisher",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin False-Beacon Herald"
  },
  {
   "id": "colosseum-k-004",
@@ -2109,7 +2284,8 @@
   "slug": "gnuradio",
   "repo": "gnuradio/gnuradio",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Wave Smith"
  },
  {
   "id": "colosseum-k-005",
@@ -2121,7 +2297,8 @@
   "slug": null,
   "repo": "jopohl/urh",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Wave Scout"
  },
  {
   "id": "colosseum-k-006",
@@ -2133,7 +2310,8 @@
   "slug": "tempestsdr",
   "repo": "martinmarinov/TempestSDR",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Emanation Watchman"
  },
  {
   "id": "colosseum-k-007",
@@ -2145,7 +2323,8 @@
   "slug": "satdump",
   "repo": "SatDump/SatDump",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Sky-Fall Harvester"
  },
  {
   "id": "colosseum-k-008",
@@ -2157,7 +2336,8 @@
   "slug": "dump1090",
   "repo": "flightaware/dump1090",
   "license": "GPL-2.0-or-later",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Sky-Lane Watchman"
  },
  {
   "id": "colosseum-k-009",
@@ -2169,7 +2349,8 @@
   "slug": "gr-iridium",
   "repo": "muccc/gr-iridium",
   "license": "GPL-3.0-or-later (source headers / COPYING; GitHub license field: none detected)",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin High-Orbit Harvester"
  },
  {
   "id": "colosseum-k-010",
@@ -2181,7 +2362,8 @@
   "slug": "ais-catcher",
   "repo": "jvde-github/AIS-catcher",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Sea-Lane Watchman"
  },
  {
   "id": "colosseum-k-011",
@@ -2193,7 +2375,8 @@
   "slug": "rtlamr",
   "repo": "bemasher/rtlamr",
   "license": "AGPL-3.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Meter Watchman"
  },
  {
   "id": "colosseum-k-012",
@@ -2205,7 +2388,8 @@
   "slug": "gps-sdr-sim",
   "repo": "osqzss/gps-sdr-sim",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin False-Star Smith"
  },
  {
   "id": "colosseum-l-001",
@@ -2217,7 +2401,8 @@
   "slug": "mobsf",
   "repo": "MobSF/Mobile-Security-Framework-MobSF",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Pocket Examiner"
  },
  {
   "id": "colosseum-l-002",
@@ -2229,7 +2414,8 @@
   "slug": "frida",
   "repo": "frida/frida",
   "license": "LGPL-2.0-or-later WITH WxWindows-exception-3.1 (COPYING file; GitHub field: NOASSERTION / \"Other\")",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Deft Needle"
  },
  {
   "id": "colosseum-l-003",
@@ -2241,7 +2427,8 @@
   "slug": "objection",
   "repo": "sensepost/objection",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Pocket Scout"
  },
  {
   "id": "colosseum-m-001",
@@ -2253,7 +2440,8 @@
   "slug": "isf",
   "repo": "dark-lbp/isf",
   "license": "BSD-2-Clause",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Mill Blade"
  },
  {
   "id": "colosseum-m-002",
@@ -2265,7 +2453,8 @@
   "slug": "plcscan",
   "repo": "meeas/plcscan",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Mill Scout"
  },
  {
   "id": "colosseum-m-003",
@@ -2277,7 +2466,8 @@
   "slug": "bac0",
   "repo": "ChristianTremblay/BAC0",
   "license": "LGPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Hall Smith"
  },
  {
   "id": "colosseum-m-004",
@@ -2289,7 +2479,8 @@
   "slug": "knxmap",
   "repo": "takeshixx/knxmap",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-klm.md"
+  "via": "weigh-in:weigh-in-batch4-klm.md",
+  "roninName": "Ronin Hall Scout"
  },
  {
   "id": "colosseum-o-001",
@@ -2301,7 +2492,8 @@
   "slug": null,
   "repo": "sensepost/DET",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Many-Doors Ferryman"
  },
  {
   "id": "colosseum-o-002",
@@ -2313,7 +2505,8 @@
   "slug": "pyexfil",
   "repo": "ytisf/PyExfil",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Parcel Ferryman"
  },
  {
   "id": "colosseum-o-003",
@@ -2325,7 +2518,8 @@
   "slug": "dnscat2",
   "repo": "iagox86/dnscat2",
   "license": "BSD-3-Clause",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Name-Road Ferryman"
  },
  {
   "id": "colosseum-o-004",
@@ -2337,7 +2531,8 @@
   "slug": "godoh",
   "repo": "sensepost/godoh",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Sealed-Name Ferryman"
  },
  {
   "id": "colosseum-o-005",
@@ -2349,7 +2544,8 @@
   "slug": "steghide",
   "repo": "StegHigh/steghide",
   "license": "GPL-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Ink Veiler"
  },
  {
   "id": "colosseum-o-006",
@@ -2361,7 +2557,8 @@
   "slug": "cloakify",
   "repo": "TryCatchHCF/Cloakify",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Cloak Veiler"
  },
  {
   "id": "colosseum-o-007",
@@ -2373,7 +2570,8 @@
   "slug": "quiet",
   "repo": "s1dashu/quiet-md",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Soundless Ferryman"
  },
  {
   "id": "colosseum-o-008",
@@ -2385,7 +2583,8 @@
   "slug": "ggwave",
   "repo": "ggerganov/ggwave",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Sound Ferryman"
  },
  {
   "id": "colosseum-p-001",
@@ -2397,7 +2596,8 @@
   "slug": "aflplusplus",
   "repo": "AFLplusplus/AFLplusplus",
   "license": "AGPL-3.0-or-later (parts Apache-2.0; harness code Apache-2.0)",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Tireless Shaker"
  },
  {
   "id": "colosseum-p-002",
@@ -2409,7 +2609,8 @@
   "slug": "honggfuzz",
   "repo": "google/honggfuzz",
   "license": "Apache-2.0",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Patient Shaker"
  },
  {
   "id": "colosseum-p-003",
@@ -2421,7 +2622,8 @@
   "slug": "libafl",
   "repo": "AFLplusplus/LibAFL",
   "license": "MIT OR Apache-2.0",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Shaker Smith"
  },
  {
   "id": "colosseum-q-001",
@@ -2433,7 +2635,8 @@
   "slug": "spiderfoot",
   "repo": "smicallef/spiderfoot",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Wide Harvester"
  },
  {
   "id": "colosseum-q-002",
@@ -2445,7 +2648,8 @@
   "slug": "maltego-ce",
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Web Cartographer"
  },
  {
   "id": "colosseum-q-003",
@@ -2457,7 +2661,8 @@
   "slug": "maigret",
   "repo": "soxoj/maigret",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-opq.md"
+  "via": "weigh-in:weigh-in-batch4-opq.md",
+  "roninName": "Ronin Alias Hound"
  },
  {
   "id": "colosseum-q-004",
@@ -2469,7 +2674,8 @@
   "slug": "sherlock",
   "repo": "sherlock-project/sherlock",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Patient Hound"
  },
  {
   "id": "colosseum-r-001",
@@ -2481,7 +2687,8 @@
   "slug": "evilginx",
   "repo": "kgretzky/evilginx2",
   "license": "BSD-3-Clause (LICENSE file; README still says GPL3)",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin False-Gate Herald"
  },
  {
   "id": "colosseum-r-002",
@@ -2493,7 +2700,8 @@
   "slug": "gophish",
   "repo": "gophish/gophish",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Campaign Herald"
  },
  {
   "id": "colosseum-r-003",
@@ -2505,7 +2713,8 @@
   "slug": "facefusion",
   "repo": "facefusion/facefusion",
   "license": "OpenRAIL-AS",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Face Maskmaker"
  },
  {
   "id": "colosseum-r-004",
@@ -2517,7 +2726,8 @@
   "slug": "rvc",
   "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Voice Maskmaker"
  },
  {
   "id": "colosseum-r-005",
@@ -2529,7 +2739,8 @@
   "slug": null,
   "repo": "iperov/DeepFaceLive",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Living Maskmaker"
  },
  {
   "id": "colosseum-r-006",
@@ -2541,7 +2752,8 @@
   "slug": null,
   "repo": "ripperhe/Bob",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Road Interpreter"
  },
  {
   "id": "colosseum-s-001",
@@ -2553,7 +2765,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Herd Shepherd"
  },
  {
   "id": "colosseum-s-002",
@@ -2565,7 +2778,8 @@
   "slug": "ipmitool",
   "repo": "ipmitool/ipmitool",
   "license": "BSD-3-Clause",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Basement Gatekeeper"
  },
  {
   "id": "colosseum-s-003",
@@ -2577,7 +2791,8 @@
   "slug": "pret",
   "repo": "RUB-NDS/PRET",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Paper Blade"
  },
  {
   "id": "colosseum-s-004",
@@ -2589,7 +2804,8 @@
   "slug": "sipvicious",
   "repo": "EnableSecurity/sipvicious",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Voice-Road Scout"
  },
  {
   "id": "colosseum-s-005",
@@ -2601,7 +2817,8 @@
   "slug": "pydicom",
   "repo": "pydicom/pydicom",
   "license": "MIT",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Image Examiner"
  },
  {
   "id": "colosseum-s-006",
@@ -2613,7 +2830,8 @@
   "slug": "hl7apy",
   "repo": "crs4/hl7apy",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Clinic Interpreter"
  },
  {
   "id": "colosseum-s-007",
@@ -2625,7 +2843,8 @@
   "slug": null,
   "repo": "SAP-archive/PyRFC",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Counting-House Blade"
  },
  {
   "id": "colosseum-s-008",
@@ -2637,7 +2856,8 @@
   "slug": "pyiso8583",
   "repo": "knovichikhin/pyiso8583",
   "license": "MIT",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Coin-Road Interpreter"
  },
  {
   "id": "colosseum-s-009",
@@ -2649,7 +2869,8 @@
   "slug": "nmap-nse-mainframe",
   "repo": "nmap/nmap",
   "license": "Nmap Public Source License",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Iron-Hall Scout"
  },
  {
   "id": "colosseum-s-010",
@@ -2661,7 +2882,8 @@
   "slug": "tshocker",
   "repo": "mainframed/TShOcker",
   "license": "No license file in repo",
-  "via": "weigh-in:weigh-in-batch4-rs.md"
+  "via": "weigh-in:weigh-in-batch4-rs.md",
+  "roninName": "Ronin Iron-Hall Blade"
  },
  {
   "id": "colosseum-t-001",
@@ -2673,7 +2895,8 @@
   "slug": null,
   "repo": "RfidResearchGroup/proxmark3",
   "license": "GPL-3.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Badge Locksmith"
  },
  {
   "id": "colosseum-t-002",
@@ -2685,7 +2908,8 @@
   "slug": "chipwhisperer",
   "repo": "newaetech/chipwhisperer",
   "license": "not verified in this run",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Pulse Watchman"
  },
  {
   "id": "colosseum-t-003",
@@ -2697,7 +2921,8 @@
   "slug": "openocd",
   "repo": "openocd-org/openocd",
   "license": "not verified in this run",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Chip Smith"
  },
  {
   "id": "colosseum-t-004",
@@ -2709,7 +2934,8 @@
   "slug": "flashrom",
   "repo": "flashrom/flashrom",
   "license": "GPL-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Firmware Smith"
  },
  {
   "id": "colosseum-t-005",
@@ -2721,7 +2947,8 @@
   "slug": "pulseview-sigrok",
   "repo": "sigrokproject/pulseview",
   "license": "not verified in this run",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Signal Watchman"
  },
  {
   "id": "colosseum-t-006",
@@ -2733,7 +2960,8 @@
   "slug": "bus-pirate",
   "repo": "DangerousPrototypes/BusPirate5-firmware",
   "license": null,
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Bench Ferryman"
  },
  {
   "id": "colosseum-t-007",
@@ -2745,7 +2973,8 @@
   "slug": "pcileech",
   "repo": "ufrisk/pcileech",
   "license": "AGPL-3.0 (per LinuxLinks listing of the repo; repo LICENSE file not opened in this run)",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Direct Blade"
  },
  {
   "id": "colosseum-t-008",
@@ -2757,7 +2986,8 @@
   "slug": "p4wnp1",
   "repo": "RoganDawes/P4wnP1_aloa",
   "license": null,
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Plug Blade"
  },
  {
   "id": "colosseum-t-009",
@@ -2769,7 +2999,8 @@
   "slug": "hak5",
   "repo": "davidbombal/hak5",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Keystroke Blade"
  },
  {
   "id": "colosseum-t-010",
@@ -2781,7 +3012,8 @@
   "slug": null,
   "repo": "samyk/poisontap",
   "license": null,
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Poison-Plug Blade"
  },
  {
   "id": "colosseum-t-011",
@@ -2793,7 +3025,8 @@
   "slug": null,
   "repo": "AdamLaurie/RFIDler",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Tag Locksmith"
  },
  {
   "id": "colosseum-t-012",
@@ -2805,7 +3038,8 @@
   "slug": "nfcgate",
   "repo": "nfcgate/nfcgate",
   "license": "Apache-2.0 (Ecosyste.ms / GitHub license field)",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Touch Ferryman"
  },
  {
   "id": "colosseum-t-013",
@@ -2817,7 +3051,8 @@
   "slug": "mavproxy",
   "repo": "ArduPilot/MAVProxy",
   "license": "not verified in this run",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Kite Shepherd"
  },
  {
   "id": "colosseum-t-014",
@@ -2829,7 +3064,8 @@
   "slug": "dji-droneid-receiver",
   "repo": "RUB-SysSec/DroneSecurity",
   "license": null,
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Kite Watchman"
  },
  {
   "id": "colosseum-t-015",
@@ -2840,8 +3076,9 @@
   "toolPath": null,
   "slug": "can-utils",
   "repo": "linux-can/can-utils",
-  "license": "not verified in this run (repo carries a `LICENSES/` directory \u2014 per-file licenses; no single GitHub license field captured)",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "license": "not verified in this run (repo carries a `LICENSES/` directory — per-file licenses; no single GitHub license field captured)",
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Cart Smith"
  },
  {
   "id": "colosseum-t-016",
@@ -2853,7 +3090,8 @@
   "slug": "caringcaribou",
   "repo": "CaringCaribou/caringcaribou",
   "license": "GPL-3.0 (GitHub license field in search result)",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Cart Scout"
  },
  {
   "id": "colosseum-t-017",
@@ -2865,7 +3103,8 @@
   "slug": null,
   "repo": "dschanoeh/Kayak",
   "license": "not verified in this run",
-  "via": "weigh-in:weigh-in-batch4-t.md"
+  "via": "weigh-in:weigh-in-batch4-t.md",
+  "roninName": "Ronin Practice-Cart Smith"
  },
  {
   "id": "colosseum-t-018",
@@ -2877,7 +3116,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Hammer Blade"
  },
  {
   "id": "colosseum-u-001",
@@ -2889,7 +3129,8 @@
   "slug": "detectionlab",
   "repo": "clong/DetectionLab",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Trial-House Mason"
  },
  {
   "id": "colosseum-u-002",
@@ -2900,8 +3141,9 @@
   "toolPath": null,
   "slug": "security-onion",
   "repo": "Security-Onion-Solutions/securityonion",
-  "license": "Elastic License 2.0 (ELv2) \u2014 GitHub license field reports NOASSERTION / \"Other\"; project docs state Security Onion components are ELv2",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "license": "Elastic License 2.0 (ELv2) — GitHub license field reports NOASSERTION / \"Other\"; project docs state Security Onion components are ELv2",
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Layered Watchman"
  },
  {
   "id": "colosseum-u-003",
@@ -2913,7 +3155,8 @@
   "slug": "open5gs",
   "repo": "srsran/srsRAN_Project",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Tower Mason"
  },
  {
   "id": "colosseum-u-004",
@@ -2925,7 +3168,8 @@
   "slug": "sigploit",
   "repo": "SigPloiter/SigPloit",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Signal Blade"
  },
  {
   "id": "colosseum-u-005",
@@ -2937,7 +3181,8 @@
   "slug": null,
   "repo": "ros2/sros2",
   "license": "Apache-2.0",
-  "via": "verdict-files-2026-11-19/20"
+  "via": "verdict-files-2026-11-19/20",
+  "roninName": "Ronin Servant Scout"
  },
  {
   "id": "colosseum-u-006",
@@ -2949,7 +3194,8 @@
   "slug": "gridlab-d",
   "repo": "gridlab-d/gridlab-d",
   "license": "BSD-style (repo LICENSE is the custom \"GridLAB-D License\", v5.2 Oct 2023, described by the project/Wikipedia as a BSD license)",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Grid Mason"
  },
  {
   "id": "colosseum-v-001",
@@ -2961,7 +3207,8 @@
   "slug": "rsactftool",
   "repo": "RsaCtfTool/RsaCtfTool",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Seal-Number Locksmith"
  },
  {
   "id": "colosseum-v-002",
@@ -2973,7 +3220,8 @@
   "slug": "padbuster",
   "repo": "strozfriedberg/PadBuster",
   "license": "Apache-2.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Padding Locksmith"
  },
  {
   "id": "colosseum-v-003",
@@ -2985,7 +3233,8 @@
   "slug": "untwister",
   "repo": "altf4/untwister",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Dice Locksmith"
  },
  {
   "id": "colosseum-v-004",
@@ -2997,7 +3246,8 @@
   "slug": null,
   "repo": "Z3Prover/z3",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Logic Smith"
  },
  {
   "id": "colosseum-v-005",
@@ -3009,7 +3259,8 @@
   "slug": null,
   "repo": "igorbarshteyn/oqs-openssl-quic",
   "license": "NOASSERTION",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Post-Quantum Gatekeeper"
  },
  {
   "id": "colosseum-v-006",
@@ -3021,7 +3272,8 @@
   "slug": "chipsec",
   "repo": "chipsec/chipsec",
   "license": "GPL-2.0",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Foundation Examiner"
  },
  {
   "id": "colosseum-v-007",
@@ -3033,7 +3285,8 @@
   "slug": "honeyscanner",
   "repo": "honeynet/honeyscanner",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-uv1.md"
+  "via": "weigh-in:weigh-in-batch4-uv1.md",
+  "roninName": "Ronin Honey Scout"
  },
  {
   "id": "colosseum-v-008",
@@ -3045,7 +3298,8 @@
   "slug": "slither",
   "repo": "crytic/slither",
   "license": "AGPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Contract Examiner"
  },
  {
   "id": "colosseum-v-009",
@@ -3057,7 +3311,8 @@
   "slug": "foundry",
   "repo": "foundry-rs/foundry",
   "license": "MIT OR Apache-2.0",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Contract Smith"
  },
  {
   "id": "colosseum-v-010",
@@ -3069,7 +3324,8 @@
   "slug": "mythril",
   "repo": "ConsenSysDiligence/mythril",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Deep Contract Examiner"
  },
  {
   "id": "colosseum-v-011",
@@ -3081,7 +3337,8 @@
   "slug": "crxcavator",
   "repo": "msgpo/crxcavator",
   "license": "MIT",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Extension Examiner"
  },
  {
   "id": "colosseum-v-012",
@@ -3093,7 +3350,8 @@
   "slug": "extanalysis",
   "repo": "Tuhinshubhra/ExtAnalysis",
   "license": "GPL-3.0",
-  "via": "phase2-ledger"
+  "via": "phase2-ledger",
+  "roninName": "Ronin Extension Anatomist"
  },
  {
   "id": "colosseum-v-013",
@@ -3105,7 +3363,8 @@
   "slug": "dnspyex",
   "repo": "dnSpyEx/dnSpy",
   "license": "GPL-3.0",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Assembly Dismantler"
  },
  {
   "id": "colosseum-v-014",
@@ -3117,7 +3376,8 @@
   "slug": "asar",
   "repo": "electron/asar",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Bundle Smith"
  },
  {
   "id": "colosseum-v-015",
@@ -3129,7 +3389,8 @@
   "slug": "volatility3",
   "repo": "volatilityfoundation/volatility3",
   "license": "Volatility Software License (VSL-1.0, custom)",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Memory Diver"
  },
  {
   "id": "colosseum-v-016",
@@ -3141,7 +3402,8 @@
   "slug": "regripper",
   "repo": "keydet89/RegRipper3.0",
   "license": "MIT",
-  "via": "weigh-in:weigh-in-batch4-v2.md"
+  "via": "weigh-in:weigh-in-batch4-v2.md",
+  "roninName": "Ronin Registry Diver"
  },
  {
   "id": "colosseum-v-017",
@@ -3153,7 +3415,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Moat Ferryman"
  },
  {
   "id": "colosseum-v-018",
@@ -3165,7 +3428,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Lamp Watchman"
  },
  {
   "id": "colosseum-v-019",
@@ -3177,7 +3441,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Canvas Diver"
  },
  {
   "id": "colosseum-v-020",
@@ -3189,7 +3454,8 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Ward Interpreter"
  },
  {
   "id": "colosseum-v-021",
@@ -3201,6 +3467,7 @@
   "slug": null,
   "repo": null,
   "license": null,
-  "via": null
+  "via": null,
+  "roninName": "Ronin Quantum-Key Smith"
  }
 ]
