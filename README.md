@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 213, "DEFERRED": 1, "HOUSED-IN-PALACE": 46, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 56 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 213, "DEFERRED": 1, "HOUSED-IN-PALACE": 47, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 57 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -349,6 +349,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 ## Wing: companions
 
 - [Ronin Inner-Crate Watchman (amicontained (companion of CDK-Zero slot))](companions/extra-amicontained-amicontained/) — `extra-amicontained` — PENDING
+- [Ronin Quarry Examiner (open·kritt)](companions/extra-openkritt-open-kritt/) — `extra-openkritt` — HOUSED-IN-PALACE
 - [Ronin Many-Hammer Blade (TRRespass (companion of rowhammer-test slot))](companions/extra-trrespass-trrespass/) — `extra-trrespass` — PENDING
 
 Snapshots are HEAD trees via the Git Data API (byte-identical, verified per room); full commit history remains at each upstream. The 19 individual mirror repos created earlier under ronininc remain untouched pending the owner's ruling.
