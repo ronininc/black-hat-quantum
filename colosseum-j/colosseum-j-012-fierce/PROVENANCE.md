@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-j-012`
 - Wing: `colosseum-j`
 - Upstream: https://github.com/mschwager/fierce
-- Upstream HEAD: —
+- Upstream HEAD: `965840d516102bc71157d256b708b96d45a1368d`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

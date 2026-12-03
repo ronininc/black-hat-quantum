@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-c-008`
 - Wing: `colosseum-c`
 - Upstream: https://github.com/dirkjanm/PKINITtools
-- Upstream HEAD: —
+- Upstream HEAD: `0f0cfa542b0348609ad494713e84744234b2d3b0`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

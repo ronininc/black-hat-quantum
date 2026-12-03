@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-j-007`
 - Wing: `colosseum-j`
 - Upstream: https://github.com/alobbs/macchanger
-- Upstream HEAD: —
+- Upstream HEAD: `f4f66e1eba1f5154a365d3323088050d0f75a168`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

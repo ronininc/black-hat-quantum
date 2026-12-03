@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-m-001`
 - Wing: `colosseum-m`
 - Upstream: https://github.com/dark-lbp/isf
-- Upstream HEAD: —
+- Upstream HEAD: `5228865757fd48f26970da5217a4c88d81f6597e`
 - License: BSD-2-Clause
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

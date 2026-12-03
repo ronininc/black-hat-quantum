@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-v-002`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/strozfriedberg/PadBuster
-- Upstream HEAD: —
+- Upstream HEAD: `50e4a3e2bf5dfff5699440b3ebc61ed1b5c49bbe`
 - License: Apache-2.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

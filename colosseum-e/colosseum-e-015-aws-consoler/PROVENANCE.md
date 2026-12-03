@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-e-015`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/NetSPI/aws_consoler
-- Upstream HEAD: —
+- Upstream HEAD: `cbd99010c248aef0f24afcbdf9219e85d36f5213`
 - License: BSD-3-Clause
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

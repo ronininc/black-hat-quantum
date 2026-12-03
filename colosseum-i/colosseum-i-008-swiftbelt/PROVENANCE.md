@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-i-008`
 - Wing: `colosseum-i`
 - Upstream: https://github.com/cedowens/SwiftBelt
-- Upstream HEAD: —
+- Upstream HEAD: `b84c0ed5d993f1628e9776c0ea8cef81aaf8bfe5`
 - License: BSD-3-Clause
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

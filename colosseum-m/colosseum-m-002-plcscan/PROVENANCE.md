@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-m-002`
 - Wing: `colosseum-m`
 - Upstream: https://github.com/meeas/plcscan
-- Upstream HEAD: —
+- Upstream HEAD: `c3ade101195fb9a8b67eb7b906a61f4329b5e18c`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

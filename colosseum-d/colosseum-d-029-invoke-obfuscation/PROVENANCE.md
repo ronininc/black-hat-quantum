@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-d-029`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/danielbohannon/Invoke-Obfuscation
-- Upstream HEAD: —
+- Upstream HEAD: `f20e7f843edd0a3a7716736e9eddfa423395dd26`
 - License: Apache-2.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

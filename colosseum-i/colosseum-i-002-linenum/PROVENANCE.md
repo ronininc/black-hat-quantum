@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-i-002`
 - Wing: `colosseum-i`
 - Upstream: https://github.com/rebootuser/LinEnum
-- Upstream HEAD: —
+- Upstream HEAD: `c47f9b226d3ce2848629f25fe142c1b2986bc427`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-g-004`
 - Wing: `colosseum-g`
 - Upstream: https://github.com/visma-prodsec/confused
-- Upstream HEAD: —
+- Upstream HEAD: `96fb2e46047e9c0c4b7dfa29d03f36463fd54b2b`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-v-011`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/msgpo/crxcavator
-- Upstream HEAD: —
+- Upstream HEAD: `1d658f03078308bc28df575d99a418a9db54c869`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

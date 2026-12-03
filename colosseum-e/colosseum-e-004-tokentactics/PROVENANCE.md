@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-e-004`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/rvrsh3ll/TokenTactics
-- Upstream HEAD: —
+- Upstream HEAD: `598d56d6ed88d904032ab88c341327ac0efdff8d`
 - License: BSD-3-Clause
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

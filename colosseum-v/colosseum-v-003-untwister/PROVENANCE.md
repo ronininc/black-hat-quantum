@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-v-003`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/altf4/untwister
-- Upstream HEAD: —
+- Upstream HEAD: `a42b8f8481b80fefc79d020bdf10fb062e76a232`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

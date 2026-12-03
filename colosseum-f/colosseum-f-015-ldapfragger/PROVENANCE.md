@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-f-015`
 - Wing: `colosseum-f`
 - Upstream: https://github.com/fox-it/LDAPFragger
-- Upstream HEAD: —
+- Upstream HEAD: `d027ac566284408427c25cd24dce63533be29b0e`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-d-009`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/blacklanternsecurity/MANSPIDER
-- Upstream HEAD: —
+- Upstream HEAD: `9b46dc9de4de22bb9f56ad17f1f94ed1e35fb1f4`
 - License: AGPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

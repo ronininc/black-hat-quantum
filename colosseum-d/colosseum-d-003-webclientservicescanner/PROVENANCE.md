@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-d-003`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/Hackndo/WebclientServiceScanner
-- Upstream HEAD: —
+- Upstream HEAD: `f0a73e67a35402d1dc7d342ed8889d129c96a48c`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

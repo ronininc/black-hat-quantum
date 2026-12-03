@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-o-004`
 - Wing: `colosseum-o`
 - Upstream: https://github.com/sensepost/godoh
-- Upstream HEAD: —
+- Upstream HEAD: `f1edcfc473f4571f23af4f9c7df5ae3a5c976133`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-e-010`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/cyberark/SkyArk
-- Upstream HEAD: —
+- Upstream HEAD: `66b9cdfdeb6047065ad4f3bcbe7d87282a3bf1ec`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

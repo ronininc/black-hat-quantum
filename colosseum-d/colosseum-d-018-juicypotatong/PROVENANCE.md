@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-d-018`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/antonioCoco/JuicyPotatoNG
-- Upstream HEAD: —
+- Upstream HEAD: `a3ca4f3cffdb72fc4a9762e93e96bffd10140d12`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

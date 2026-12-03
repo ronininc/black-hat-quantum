@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-h-004`
 - Wing: `colosseum-h`
 - Upstream: https://github.com/stealthcopter/deepce
-- Upstream HEAD: —
+- Upstream HEAD: `420b1d1ddb636f6bd277a105f580cd09b03517cc`
 - License: Apache-2.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

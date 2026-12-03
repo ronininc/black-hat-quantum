@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-f-010`
 - Wing: `colosseum-f`
 - Upstream: https://github.com/s0md3v/XSStrike
-- Upstream HEAD: —
+- Upstream HEAD: `ab27955d367432f944d8f29897e09c15356e76f7`
 - License: GPL-3.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 

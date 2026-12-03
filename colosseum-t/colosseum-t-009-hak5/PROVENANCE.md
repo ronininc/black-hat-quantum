@@ -4,7 +4,7 @@
 - Registry slot: `colosseum-t-009`
 - Wing: `colosseum-t`
 - Upstream: https://github.com/davidbombal/hak5
-- Upstream HEAD: —
+- Upstream HEAD: `e1b598845e7e9830ad7df71cfd13a77e31df7bb8`
 - License: MIT
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 
