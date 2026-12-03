@@ -1,1 +1,54 @@
-77u/dXNpbmcgTWljcm9zb2Z0LldpbjMyOwp1c2luZyBTaGFycFVwLkNsYXNzZXM7CnVzaW5nIFN5c3RlbTsKdXNpbmcgU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWM7CnVzaW5nIFN5c3RlbS5MaW5xOwp1c2luZyBTeXN0ZW0uTWFuYWdlbWVudDsKdXNpbmcgU3lzdGVtLlNlY3VyaXR5LkFjY2Vzc0NvbnRyb2w7CnVzaW5nIFN5c3RlbS5TZWN1cml0eS5QcmluY2lwYWw7CnVzaW5nIFN5c3RlbS5TZXJ2aWNlUHJvY2VzczsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5SZWdpc3RyeVV0aWxzOwoKbmFtZXNwYWNlIFNoYXJwVXAuQ2hlY2tzCnsKICAgIHB1YmxpYyBjbGFzcyBNb2RpZmlhYmxlU2VydmljZVJlZ2lzdHJ5S2V5cyA6IFZ1bG5lcmFiaWxpdHlDaGVjawogICAgewogICAgICAgIHB1YmxpYyBNb2RpZmlhYmxlU2VydmljZVJlZ2lzdHJ5S2V5cygpCiAgICAgICAgewogICAgICAgICAgICBfbmFtZSA9ICJTZXJ2aWNlcyB3aXRoIE1vZGlmaWFibGUgUmVnaXN0cnkgS2V5cyI7CiAgICAgICAgICAgIC8vIGNoZWNrcyBpZiB0aGUgY3VycmVudCB1c2VyIGhhcyByaWdodHMgdG8gbW9kaWZ5IHRoZSBnaXZlbiByZWdpc3RyeQoKICAgICAgICAgICAgU2VydmljZUNvbnRyb2xsZXJbXSBzY1NlcnZpY2VzOwogICAgICAgICAgICBzY1NlcnZpY2VzID0gU2VydmljZUNvbnRyb2xsZXIuR2V0U2VydmljZXMoKTsKCiAgICAgICAgICAgIFdpbmRvd3NJZGVudGl0eSBpZGVudGl0eSA9IFdpbmRvd3NJZGVudGl0eS5HZXRDdXJyZW50KCk7CgogICAgICAgICAgICBmb3JlYWNoIChTZXJ2aWNlQ29udHJvbGxlciBzYyBpbiBzY1NlcnZpY2VzKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB0cnkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBSZWdpc3RyeUtleSBrZXkgPSBSZWdpc3RyeS5Mb2NhbE1hY2hpbmUuT3BlblN1YktleSgiU1lTVEVNXFxDdXJyZW50Q29udHJvbFNldFxcU2VydmljZXNcXCIgKyBzYy5TZXJ2aWNlTmFtZSk7CiAgICAgICAgICAgICAgICAgICAgaWYgKElzTW9kaWZpYWJsZUtleShrZXkpKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTWFuYWdlbWVudE9iamVjdFNlYXJjaGVyIHdtaURhdGEgPSBuZXcgTWFuYWdlbWVudE9iamVjdFNlYXJjaGVyKEAicm9vdFxjaW12MiIsIFN0cmluZy5Gb3JtYXQoIlNFTEVDVCAqIEZST00gd2luMzJfc2VydmljZSBXSEVSRSBOYW1lIExJS0UgJ3swfSciLCBzYy5TZXJ2aWNlTmFtZSkpOwogICAgICAgICAgICAgICAgICAgICAgICBNYW5hZ2VtZW50T2JqZWN0Q29sbGVjdGlvbiBkYXRhID0gd21pRGF0YS5HZXQoKTsKCiAgICAgICAgICAgICAgICAgICAgICAgIGZvcmVhY2ggKE1hbmFnZW1lbnRPYmplY3QgcmVzdWx0IGluIGRhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIF9pc1Z1bG5lcmFibGUgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKCQiU2VydmljZSAne3Jlc3VsdFsiTmFtZSJdfScgKFN0YXRlOiB7cmVzdWx0WyJTdGF0ZSJdfSwgIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJCJTdGFydE1vZGU6IHtyZXN1bHRbIlN0YXJ0TW9kZSJdfSkgOiAiICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAkInsiU1lTVEVNXFxDdXJyZW50Q29udHJvbFNldFxcU2VydmljZXNcXCIgKyBzYy5TZXJ2aWNlTmFtZX0iKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKCQiW1hdIEV4Y2VwdGlvbjoge2V4Lk1lc3NhZ2V9Iik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgfQogICAgfQp9Cg==
+﻿using Microsoft.Win32;
+using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Management;
+using System.Security.AccessControl;
+using System.Security.Principal;
+using System.ServiceProcess;
+using System.Text;
+using static SharpUp.Utilities.RegistryUtils;
+
+namespace SharpUp.Checks
+{
+    public class ModifiableServiceRegistryKeys : VulnerabilityCheck
+    {
+        public ModifiableServiceRegistryKeys()
+        {
+            _name = "Services with Modifiable Registry Keys";
+            // checks if the current user has rights to modify the given registry
+
+            ServiceController[] scServices;
+            scServices = ServiceController.GetServices();
+
+            WindowsIdentity identity = WindowsIdentity.GetCurrent();
+
+            foreach (ServiceController sc in scServices)
+            {
+                try
+                {
+                    RegistryKey key = Registry.LocalMachine.OpenSubKey("SYSTEM\\CurrentControlSet\\Services\\" + sc.ServiceName);
+                    if (IsModifiableKey(key))
+                    {
+                        ManagementObjectSearcher wmiData = new ManagementObjectSearcher(@"root\cimv2", String.Format("SELECT * FROM win32_service WHERE Name LIKE '{0}'", sc.ServiceName));
+                        ManagementObjectCollection data = wmiData.Get();
+
+                        foreach (ManagementObject result in data)
+                        {
+                            _isVulnerable = true;
+                            _details.Add($"Service '{result["Name"]}' (State: {result["State"]}, " +
+                                         $"StartMode: {result["StartMode"]}) : " +
+                                         $"{"SYSTEM\\CurrentControlSet\\Services\\" + sc.ServiceName}");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    _details.Add($"[X] Exception: {ex.Message}");
+                }
+            }
+
+        }
+    }
+}

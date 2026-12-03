@@ -1,1 +1,66 @@
-77u/dXNpbmcgTWljcm9zb2Z0LldpbjMyOwp1c2luZyBTaGFycFVwLkNsYXNzZXM7CnVzaW5nIFN5c3RlbTsKdXNpbmcgU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWM7CnVzaW5nIFN5c3RlbS5MaW5xOwp1c2luZyBTeXN0ZW0uVGV4dDsKdXNpbmcgc3RhdGljIFNoYXJwVXAuVXRpbGl0aWVzLkZpbGVVdGlsczsKCm5hbWVzcGFjZSBTaGFycFVwLkNoZWNrcwp7CiAgICBwdWJsaWMgY2xhc3MgVW5xdW90ZWRTZXJ2aWNlUGF0aCA6IFZ1bG5lcmFiaWxpdHlDaGVjawogICAgewogICAgICAgIHB1YmxpYyBVbnF1b3RlZFNlcnZpY2VQYXRoKCkKICAgICAgICB7CiAgICAgICAgICAgIF9uYW1lID0gIlNlcnZpY2VzIHdpdGggVW5xdW90ZWQgUGF0aHMiOwoKICAgICAgICAgICAgUmVnaXN0cnlLZXkgc2VydmljZXMgPSBSZWdpc3RyeS5Mb2NhbE1hY2hpbmUuT3BlblN1YktleShAIlNZU1RFTVxDdXJyZW50Q29udHJvbFNldFxTZXJ2aWNlcyIpOwogICAgICAgICAgICBmb3JlYWNoIChzdHJpbmcgc3Via2V5IGluIHNlcnZpY2VzLkdldFN1YktleU5hbWVzKCkpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIFJlZ2lzdHJ5S2V5IHNlcnZpY2VLZXkgPSBSZWdpc3RyeS5Mb2NhbE1hY2hpbmUuT3BlblN1YktleShzdHJpbmcuRm9ybWF0KEAiU1lTVEVNXEN1cnJlbnRDb250cm9sU2V0XFNlcnZpY2VzXHswfSIsIHN1YmtleSkpOwogICAgICAgICAgICAgICAgc3RyaW5nIHBhdGggPSAoKHN0cmluZylzZXJ2aWNlS2V5LkdldFZhbHVlKCJJbWFnZVBhdGgiLCAiIikpLlRyaW0oKTsKICAgICAgICAgICAgICAgIGlmIChwYXRoICE9ICIiICYmIAogICAgICAgICAgICAgICAgICAgICFwYXRoLlN0YXJ0c1dpdGgoIlwiIikgJiYgCiAgICAgICAgICAgICAgICAgICAgIXBhdGguU3RhcnRzV2l0aCgiJyIpICYmIAogICAgICAgICAgICAgICAgICAgIHBhdGguU3Vic3RyaW5nKDAsIHBhdGguVG9Mb3dlcigpLkluZGV4T2YoIi5leGUiKSArIDQpLkNvbnRhaW5zKCIgIikpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgc3RyaW5nIHN0YXJ0VHlwZSA9ICJEaXNhYmxlZCI7CiAgICAgICAgICAgICAgICAgICAgc3dpdGNoICgoaW50KXNlcnZpY2VLZXkuR2V0VmFsdWUoIlN0YXJ0IiwgMCkpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBjYXNlIDI6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydFR5cGUgPSAiQXV0b21hdGljIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgICAgICBjYXNlIDM6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydFR5cGUgPSAiTWFudWFsIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgICAgICBjYXNlIDQ6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydFR5cGUgPSAiRGlzYWJsZWQiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydFR5cGUgPSAiVW5rbm93biI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgTGlzdDxzdHJpbmc+IG1vZFBhdGhzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICAgICAgICAgIHN0cmluZyBleGVjdXRhYmxlX3BhdGggPSBwYXRoLlN1YnN0cmluZygwLCBwYXRoLlRvTG93ZXIoKS5JbmRleE9mKCIuZXhlIikgKyA0KTsKICAgICAgICAgICAgICAgICAgICBpbnQgbnVtX3NwYWNlcyA9IGV4ZWN1dGFibGVfcGF0aC5TcGxpdCgnICcpLkxlbmd0aCAtIDE7CiAgICAgICAgICAgICAgICAgICAgaW50IGxhc3RGb3VuZCA9IDA7CiAgICAgICAgICAgICAgICAgICAgZm9yIChpbnQgeCA9IDA7IHggPCBudW1fc3BhY2VzOyArK3gpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmcgbmV3X3BhdGggPSBwYXRoLlN1YnN0cmluZygwLCBwYXRoLlRvTG93ZXIoKS5JbmRleE9mKCcgJywgbGFzdEZvdW5kKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGxhc3RGb3VuZCA9IHBhdGguVG9Mb3dlcigpLkluZGV4T2YoJyAnLCBsYXN0Rm91bmQpICsgMTsKICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIGNoZWNrX3BhdGggPSBuZXdfcGF0aC5TdWJzdHJpbmcoMCwgbmV3X3BhdGguTGFzdEluZGV4T2YoJ1xcJykpICsgIlxcIjsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKENoZWNrTW9kaWZpYWJsZUFjY2VzcyhjaGVja19wYXRoLCB0cnVlKSkKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFtb2RQYXRocy5Db250YWlucyhuZXdfcGF0aCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX2lzVnVsbmVyYWJsZSA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKCQiU2VydmljZSAne3N1YmtleX0nIChTdGFydE1vZGU6IHtzdGFydFR5cGV9KSBoYXMgZXhlY3V0YWJsZSAne3BhdGh9JywgYnV0ICd7bmV3X3BhdGh9JyBpcyBtb2RpZmFibGUuIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+﻿using Microsoft.Win32;
+using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using static SharpUp.Utilities.FileUtils;
+
+namespace SharpUp.Checks
+{
+    public class UnquotedServicePath : VulnerabilityCheck
+    {
+        public UnquotedServicePath()
+        {
+            _name = "Services with Unquoted Paths";
+
+            RegistryKey services = Registry.LocalMachine.OpenSubKey(@"SYSTEM\CurrentControlSet\Services");
+            foreach (string subkey in services.GetSubKeyNames())
+            {
+                RegistryKey serviceKey = Registry.LocalMachine.OpenSubKey(string.Format(@"SYSTEM\CurrentControlSet\Services\{0}", subkey));
+                string path = ((string)serviceKey.GetValue("ImagePath", "")).Trim();
+                if (path != "" && 
+                    !path.StartsWith("\"") && 
+                    !path.StartsWith("'") && 
+                    path.Substring(0, path.ToLower().IndexOf(".exe") + 4).Contains(" "))
+                {
+                    string startType = "Disabled";
+                    switch ((int)serviceKey.GetValue("Start", 0))
+                    {
+                        case 2:
+                            startType = "Automatic";
+                            break;
+                        case 3:
+                            startType = "Manual";
+                            break;
+                        case 4:
+                            startType = "Disabled";
+                            break;
+                        default:
+                            startType = "Unknown";
+                            break;
+                    }
+                    List<string> modPaths = new List<string>();
+                    string executable_path = path.Substring(0, path.ToLower().IndexOf(".exe") + 4);
+                    int num_spaces = executable_path.Split(' ').Length - 1;
+                    int lastFound = 0;
+                    for (int x = 0; x < num_spaces; ++x)
+                    {
+                        string new_path = path.Substring(0, path.ToLower().IndexOf(' ', lastFound));
+                        lastFound = path.ToLower().IndexOf(' ', lastFound) + 1;
+                        string check_path = new_path.Substring(0, new_path.LastIndexOf('\\')) + "\\";
+                        if (CheckModifiableAccess(check_path, true))
+                        {
+                            if (!modPaths.Contains(new_path))
+                            {
+                                _isVulnerable = true;
+                                _details.Add($"Service '{subkey}' (StartMode: {startType}) has executable '{path}', but '{new_path}' is modifable.");
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}

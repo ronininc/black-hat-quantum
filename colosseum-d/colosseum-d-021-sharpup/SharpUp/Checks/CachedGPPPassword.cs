@@ -1,1 +1,53 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlNlY3VyaXR5LkNyeXB0b2dyYXBoeTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIFN5c3RlbS5YbWw7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5GaWxlVXRpbHM7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIENhY2hlZEdQUFBhc3N3b3JkIDogVnVsbmVyYWJpbGl0eUNoZWNrCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIGFsbFVzZXJzID0gU3lzdGVtLkVudmlyb25tZW50LkdldEVudmlyb25tZW50VmFyaWFibGUoIkFMTFVTRVJTUFJPRklMRSIpOwogICAgICAgIHB1YmxpYyBDYWNoZWRHUFBQYXNzd29yZCgpCiAgICAgICAgewogICAgICAgICAgICBfbmFtZSA9ICJDYWNoZWQgR1BQIFBhc3N3b3JkIjsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmICghYWxsVXNlcnMuQ29udGFpbnMoIlByb2dyYW1EYXRhIikpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgLy8gQmVmb3JlIFdpbmRvd3MgVmlzdGEsIHRoZSBkZWZhdWx0IHZhbHVlIG9mIEFsbFVzZXJzUHJvZmlsZSB3YXMgIkM6XERvY3VtZW50cyBhbmQgU2V0dGluZ3NcQWxsIFVzZXJzIgogICAgICAgICAgICAgICAgICAgIC8vIEFuZCBhZnRlciwgIkM6XFByb2dyYW1EYXRhIgogICAgICAgICAgICAgICAgICAgIGFsbFVzZXJzICs9ICJcXEFwcGxpY2F0aW9uIERhdGEiOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYWxsVXNlcnMgKz0gIlxcTWljcm9zb2Z0XFxHcm91cCBQb2xpY3lcXEhpc3RvcnkiOyAvLyBsb29rIG9ubHkgaW4gdGhlIEdQTyBjYWNoZSBmb2xkZXIKCiAgICAgICAgICAgICAgICBMaXN0PFN0cmluZz4gZmlsZXMgPSBGaW5kRmlsZXMoYWxsVXNlcnMsICIqLnhtbCIpOwoKICAgICAgICAgICAgICAgIC8vIGZpbGVzIHdpbGwgY29udGFpbiBhbGwgWE1MIGZpbGVzCiAgICAgICAgICAgICAgICBmb3JlYWNoIChzdHJpbmcgZmlsZSBpbiBmaWxlcykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpZiAoIShmaWxlLkNvbnRhaW5zKCJHcm91cHMueG1sIikgfHwgZmlsZS5Db250YWlucygiU2VydmljZXMueG1sIikKICAgICAgICAgICAgICAgICAgICAgICAgfHwgZmlsZS5Db250YWlucygiU2NoZWR1bGVkdGFza3MueG1sIikgfHwgZmlsZS5Db250YWlucygiRGF0YVNvdXJjZXMueG1sIikKICAgICAgICAgICAgICAgICAgICAgICAgfHwgZmlsZS5Db250YWlucygiUHJpbnRlcnMueG1sIikgfHwgZmlsZS5Db250YWlucygiRHJpdmVzLnhtbCIpKQogICAgICAgICAgICAgICAgICAgICAgICB8fCBmaWxlLkNvbnRhaW5zKCJSZWdpc3RyeS54bWwiKSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOyAvLyB1bmludGVyZXN0aW5nIFhNTCBmaWxlcywgbW92ZSB0byBuZXh0CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChQYXJzZUdQUFBhc3N3b3JkRnJvbVhtbChmaWxlLCBvdXQgR1BQUGFzc3dvcmQgcmVzdWx0KSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIF9pc1Z1bG5lcmFibGUgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQocmVzdWx0LlRvU3RyaW5nKCkpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoJCJbWF0gRXhjZXB0aW9uOiB7ZXguTWVzc2FnZX0iKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text;
+using System.Xml;
+using static SharpUp.Utilities.FileUtils;
+
+namespace SharpUp.Checks
+{
+    public class CachedGPPPassword : VulnerabilityCheck
+    {
+        private static string allUsers = System.Environment.GetEnvironmentVariable("ALLUSERSPROFILE");
+        public CachedGPPPassword()
+        {
+            _name = "Cached GPP Password";
+            try
+            {
+                if (!allUsers.Contains("ProgramData"))
+                {
+                    // Before Windows Vista, the default value of AllUsersProfile was "C:\Documents and Settings\All Users"
+                    // And after, "C:\ProgramData"
+                    allUsers += "\\Application Data";
+                }
+                allUsers += "\\Microsoft\\Group Policy\\History"; // look only in the GPO cache folder
+
+                List<String> files = FindFiles(allUsers, "*.xml");
+
+                // files will contain all XML files
+                foreach (string file in files)
+                {
+                    if (!(file.Contains("Groups.xml") || file.Contains("Services.xml")
+                        || file.Contains("Scheduledtasks.xml") || file.Contains("DataSources.xml")
+                        || file.Contains("Printers.xml") || file.Contains("Drives.xml"))
+                        || file.Contains("Registry.xml"))
+                    {
+                        continue; // uninteresting XML files, move to next
+                    }
+                    if (ParseGPPPasswordFromXml(file, out GPPPassword result))
+                    {
+                        _isVulnerable = true;
+                        _details.Add(result.ToString());
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                _details.Add($"[X] Exception: {ex.Message}");
+            }
+        }
+    }
+}

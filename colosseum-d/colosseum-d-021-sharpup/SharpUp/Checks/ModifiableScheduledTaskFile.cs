@@ -1,1 +1,70 @@
-dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5JTzsKdXNpbmcgU3lzdGVtLlhtbDsKdXNpbmcgc3RhdGljIFNoYXJwVXAuVXRpbGl0aWVzLkZpbGVVdGlsczsKdXNpbmcgU3lzdGVtLlNlY3VyaXR5LkFjY2Vzc0NvbnRyb2w7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIE1vZGlmaWFibGVTY2hlZHVsZWRUYXNrRmlsZSA6IFZ1bG5lcmFiaWxpdHlDaGVjawogICAgewogICAgICAgIHB1YmxpYyBNb2RpZmlhYmxlU2NoZWR1bGVkVGFza0ZpbGUoKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHN0cmluZyB0YXNrc0RpciA9IEVudmlyb25tZW50LkdldEVudmlyb25tZW50VmFyaWFibGUoIlN5c3RlbVJvb3QiKTsKICAgICAgICAgICAgICAgIHRhc2tzRGlyICs9IEludFB0ci5TaXplID09IDggPyAiXFxTeXN0ZW0zMlxcVGFza3MiIDogIlxcU3lzV09XNjRcXFRhc2tzIjsKICAgICAgICAgICAgICAgIHN0cmluZ1tdIGFsbGZpbGVzID0gRGlyZWN0b3J5LkdldEZpbGVzKHRhc2tzRGlyKTsKCiAgICAgICAgICAgICAgICBmb3JlYWNoIChzdHJpbmcgZmlsZSBpbiBhbGxmaWxlcykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBib29sIHRhc2tQZXJtcyA9IGZhbHNlOwogICAgICAgICAgICAgICAgICAgIGJvb2wgYmluUGVybXMgPSBmYWxzZTsKICAgICAgICAgICAgICAgICAgICAvLyBDaGVjayBpZiB0YXNrIGZpbGUgaXMgd3JpdGFibGUKICAgICAgICAgICAgICAgICAgICB0YXNrUGVybXMgPSBDaGVja0FjY2VzcyhmaWxlLCBGaWxlU3lzdGVtUmlnaHRzLldyaXRlKTsKCiAgICAgICAgICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBMb2FkIFhNTCBkb2N1bWVudAogICAgICAgICAgICAgICAgICAgICAgICBYbWxEb2N1bWVudCB4bWxEb2N1bWVudCA9IG5ldyBYbWxEb2N1bWVudCgpOwogICAgICAgICAgICAgICAgICAgICAgICB4bWxEb2N1bWVudC5Mb2FkKGZpbGUpOwogICAgICAgICAgICAgICAgICAgICAgICAvLyBHZXQgdGhlIHRhc2sgbmFtZSAKICAgICAgICAgICAgICAgICAgICAgICAgWG1sTm9kZUxpc3QgdGFzayA9IHhtbERvY3VtZW50LkdldEVsZW1lbnRzQnlUYWdOYW1lKCJVUkkiKTsKICAgICAgICAgICAgICAgICAgICAgICAgLy8gR2V0IHRoZSBjb21tYW5kICh0aGlzIGlzIHdoYXQgd2lsbCBiZSBleGVjdXRlZCkgCiAgICAgICAgICAgICAgICAgICAgICAgIFhtbE5vZGVMaXN0IGNvbW1hbmQgPSB4bWxEb2N1bWVudC5HZXRFbGVtZW50c0J5VGFnTmFtZSgiQ29tbWFuZCIpOwogICAgICAgICAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGNvbW1hbmQuQ291bnQ7IGkrKykKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIGNvbW1hbmRwYXRoID0gY29tbWFuZFtpXS5Jbm5lclhtbDsKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBDaGVjayBiaW5hcnkgZmlsZSBwZXJtaXNzaW9ucwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluUGVybXMgPSBDaGVja0FjY2Vzcyhjb21tYW5kcGF0aCwgRmlsZVN5c3RlbVJpZ2h0cy5Xcml0ZSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoYmluUGVybXMgfHwgdGFza1Blcm1zKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciAoaW50IGEgPSAwOyBhIDwgdGFzay5Db3VudDsgYSsrKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIFVSSXBhdGggPSB0YXNrW2FdLklubmVyWG1sOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBVUklwYXRoID0gdGFza1thXS5Jbm5lclhtbDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ29uc29sZS5Xcml0ZUxpbmUoIlx0VGFzayBOYW1lICAgICAgICAgICAgICA6IHswfSIsIFVSSXBhdGgpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgiXHRUYXNrIFBhdGggICAgICAgICAgICAgIDogezB9IiwgZmlsZSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbnNvbGUuV3JpdGVMaW5lKCJcdENvbW1hbmQgICAgICAgICAgICAgICAgOiB7MH0iLCBjb21tYW5kcGF0aCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbnNvbGUuV3JpdGVMaW5lKCJcdFRhc2sgWE1MIE1vZGlmaWFibGUgICAgOiB7MH0iLCB0YXNrUGVybXMpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgiXHRUYXNrIEJpbmFyeSBNb2RpZmlhYmxlIDogezB9IiwgYmluUGVybXMpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXRjaAogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIENvbnNvbGUuV3JpdGVMaW5lKCJbIV0gTW9kaWZpYWxiZSBzY2hlZHVsZWQgdGFza3Mgd2VyZSBub3QgZXZhbHVhdGVkIGR1ZSB0byBwZXJtaXNzaW9ucy4iKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQ==
+using SharpUp.Classes;
+using System;
+using System.IO;
+using System.Xml;
+using static SharpUp.Utilities.FileUtils;
+using System.Security.AccessControl;
+
+namespace SharpUp.Checks
+{
+    public class ModifiableScheduledTaskFile : VulnerabilityCheck
+    {
+        public ModifiableScheduledTaskFile()
+        {
+            try
+            {
+                string tasksDir = Environment.GetEnvironmentVariable("SystemRoot");
+                tasksDir += IntPtr.Size == 8 ? "\\System32\\Tasks" : "\\SysWOW64\\Tasks";
+                string[] allfiles = Directory.GetFiles(tasksDir);
+
+                foreach (string file in allfiles)
+                {
+                    bool taskPerms = false;
+                    bool binPerms = false;
+                    // Check if task file is writable
+                    taskPerms = CheckAccess(file, FileSystemRights.Write);
+
+                    try
+                    {
+                        // Load XML document
+                        XmlDocument xmlDocument = new XmlDocument();
+                        xmlDocument.Load(file);
+                        // Get the task name 
+                        XmlNodeList task = xmlDocument.GetElementsByTagName("URI");
+                        // Get the command (this is what will be executed) 
+                        XmlNodeList command = xmlDocument.GetElementsByTagName("Command");
+                        for (int i = 0; i < command.Count; i++)
+                        {
+                            string commandpath = command[i].InnerXml;
+
+                            // Check binary file permissions
+                            binPerms = CheckAccess(commandpath, FileSystemRights.Write);
+                            if (binPerms || taskPerms)
+                            {
+                                for (int a = 0; a < task.Count; a++)
+                                {
+                                    string URIpath = task[a].InnerXml;
+                                    URIpath = task[a].InnerXml;
+                                    Console.WriteLine("\tTask Name              : {0}", URIpath);
+                                    Console.WriteLine("\tTask Path              : {0}", file);
+                                    Console.WriteLine("\tCommand                : {0}", commandpath);
+                                    Console.WriteLine("\tTask XML Modifiable    : {0}", taskPerms);
+                                    Console.WriteLine("\tTask Binary Modifiable : {0}", binPerms);
+                                    Console.WriteLine();
+                                }
+                            }
+                        }
+                    }
+                    catch
+                    {
+                        continue;
+                    }
+                }
+            }
+            catch
+            {
+                Console.WriteLine("[!] Modifialbe scheduled tasks were not evaluated due to permissions.");
+            }
+        }
+    }
+}

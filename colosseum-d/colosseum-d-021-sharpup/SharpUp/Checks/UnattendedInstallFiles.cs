@@ -1,1 +1,38 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIFVuYXR0ZW5kZWRJbnN0YWxsRmlsZXMgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgX3dpbmRpciA9IFN5c3RlbS5FbnZpcm9ubWVudC5HZXRFbnZpcm9ubWVudFZhcmlhYmxlKCJ3aW5kaXIiKTsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmdbXSBfc2VhcmNoTG9jYXRpb25zID0KICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXHN5c3ByZXBcXHN5c3ByZXAueG1sIiwgX3dpbmRpciksCiAgICAgICAgICAgICAgICAgICAgU3RyaW5nLkZvcm1hdCgiezB9XFxzeXNwcmVwXFxzeXNwcmVwLmluZiIsIF93aW5kaXIpLAogICAgICAgICAgICAgICAgICAgIFN0cmluZy5Gb3JtYXQoInswfVxcc3lzcHJlcC5pbmYiLCBfd2luZGlyKSwKICAgICAgICAgICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXFBhbnRoZXJcXFVuYXR0ZW5kZWQueG1sIiwgX3dpbmRpciksCiAgICAgICAgICAgICAgICAgICAgU3RyaW5nLkZvcm1hdCgiezB9XFxQYW50aGVyXFxVbmF0dGVuZC54bWwiLCBfd2luZGlyKSwKICAgICAgICAgICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXFBhbnRoZXJcXFVuYXR0ZW5kXFxVbmF0dGVuZC54bWwiLCBfd2luZGlyKSwKICAgICAgICAgICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXFBhbnRoZXJcXFVuYXR0ZW5kXFxVbmF0dGVuZGVkLnhtbCIsIF93aW5kaXIpLAogICAgICAgICAgICAgICAgICAgIFN0cmluZy5Gb3JtYXQoInswfVxcU3lzdGVtMzJcXFN5c3ByZXBcXHVuYXR0ZW5kLnhtbCIsIF93aW5kaXIpLAogICAgICAgICAgICAgICAgICAgIFN0cmluZy5Gb3JtYXQoInswfVxcU3lzdGVtMzJcXFN5c3ByZXBcXFBhbnRoZXJcXHVuYXR0ZW5kLnhtbCIsIF93aW5kaXIpCiAgICAgICAgICAgICAgICB9OwogICAgICAgIHB1YmxpYyBVbmF0dGVuZGVkSW5zdGFsbEZpbGVzKCkKICAgICAgICB7CiAgICAgICAgICAgIF9uYW1lID0gIlVuYXR0ZW5kZWQgSW5zdGFsbCBGaWxlcyI7CgogICAgICAgICAgICBmb3JlYWNoIChzdHJpbmcgX3NlYXJjaExvY2F0aW9uIGluIF9zZWFyY2hMb2NhdGlvbnMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChTeXN0ZW0uSU8uRmlsZS5FeGlzdHMoX3NlYXJjaExvY2F0aW9uKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBfaXNWdWxuZXJhYmxlID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoX3NlYXJjaExvY2F0aW9uKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace SharpUp.Checks
+{
+    public class UnattendedInstallFiles : VulnerabilityCheck
+    {
+        private static string _windir = System.Environment.GetEnvironmentVariable("windir");
+        private static string[] _searchLocations =
+                {
+                    String.Format("{0}\\sysprep\\sysprep.xml", _windir),
+                    String.Format("{0}\\sysprep\\sysprep.inf", _windir),
+                    String.Format("{0}\\sysprep.inf", _windir),
+                    String.Format("{0}\\Panther\\Unattended.xml", _windir),
+                    String.Format("{0}\\Panther\\Unattend.xml", _windir),
+                    String.Format("{0}\\Panther\\Unattend\\Unattend.xml", _windir),
+                    String.Format("{0}\\Panther\\Unattend\\Unattended.xml", _windir),
+                    String.Format("{0}\\System32\\Sysprep\\unattend.xml", _windir),
+                    String.Format("{0}\\System32\\Sysprep\\Panther\\unattend.xml", _windir)
+                };
+        public UnattendedInstallFiles()
+        {
+            _name = "Unattended Install Files";
+
+            foreach (string _searchLocation in _searchLocations)
+            {
+                if (System.IO.File.Exists(_searchLocation))
+                {
+                    _isVulnerable = true;
+                    _details.Add(_searchLocation);
+                }
+            }
+        }
+    }
+}

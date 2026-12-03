@@ -1,1 +1,32 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5SZWdpc3RyeVV0aWxzOwoKbmFtZXNwYWNlIFNoYXJwVXAuQ2hlY2tzCnsKICAgIHB1YmxpYyBjbGFzcyBBbHdheXNJbnN0YWxsRWxldmF0ZWQgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgX3JlZ1BhdGggPSAiU29mdHdhcmVcXFBvbGljaWVzXFxNaWNyb3NvZnRcXFdpbmRvd3NcXEluc3RhbGxlciI7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIF9yZWdOYW1lID0gIkFsd2F5c0luc3RhbGxFbGV2YXRlZCI7CiAgICAgICAgCiAgICAgICAgcHVibGljIEFsd2F5c0luc3RhbGxFbGV2YXRlZCgpCiAgICAgICAgewogICAgICAgICAgICBfbmFtZSA9ICJBbHdheXMgSW5zdGFsbCBFbGV2YXRlZCI7CiAgICAgICAgICAgIHN0cmluZyBBbHdheXNJbnN0YWxsRWxldmF0ZWRIS0xNID0gR2V0UmVnVmFsdWUoIkhLTE0iLCBfcmVnUGF0aCwgX3JlZ05hbWUpOwogICAgICAgICAgICBzdHJpbmcgQWx3YXlzSW5zdGFsbEVsZXZhdGVkSEtDVSA9IEdldFJlZ1ZhbHVlKCJIS0NVIiwgX3JlZ1BhdGgsIF9yZWdOYW1lKTsKICAgICAgICAgICAgaWYgKCFzdHJpbmcuSXNOdWxsT3JFbXB0eShBbHdheXNJbnN0YWxsRWxldmF0ZWRIS0NVKSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKCQiSEtDVToge0Fsd2F5c0luc3RhbGxFbGV2YXRlZEhLQ1V9Iik7CiAgICAgICAgICAgICAgICBfaXNWdWxuZXJhYmxlID0gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KEFsd2F5c0luc3RhbGxFbGV2YXRlZEhLTE0pKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoJCJIS0xNOiB7QWx3YXlzSW5zdGFsbEVsZXZhdGVkSEtMTX0iKTsKICAgICAgICAgICAgICAgIF9pc1Z1bG5lcmFibGUgPSB0cnVlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using static SharpUp.Utilities.RegistryUtils;
+
+namespace SharpUp.Checks
+{
+    public class AlwaysInstallElevated : VulnerabilityCheck
+    {
+        private static string _regPath = "Software\\Policies\\Microsoft\\Windows\\Installer";
+        private static string _regName = "AlwaysInstallElevated";
+        
+        public AlwaysInstallElevated()
+        {
+            _name = "Always Install Elevated";
+            string AlwaysInstallElevatedHKLM = GetRegValue("HKLM", _regPath, _regName);
+            string AlwaysInstallElevatedHKCU = GetRegValue("HKCU", _regPath, _regName);
+            if (!string.IsNullOrEmpty(AlwaysInstallElevatedHKCU))
+            {
+                _details.Add($"HKCU: {AlwaysInstallElevatedHKCU}");
+                _isVulnerable = true;
+            }
+            if (!string.IsNullOrEmpty(AlwaysInstallElevatedHKLM))
+            {
+                _details.Add($"HKLM: {AlwaysInstallElevatedHKLM}");
+                _isVulnerable = true;
+            }
+        }
+    }
+}

@@ -1,1 +1,57 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIFN5c3RlbS5YbWw7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5GaWxlVXRpbHM7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIERvbWFpbkdQUFBhc3N3b3JkIDogVnVsbmVyYWJpbGl0eUNoZWNrCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIEROU0RvbWFpbiA9IFN5c3RlbS5FbnZpcm9ubWVudC5HZXRFbnZpcm9ubWVudFZhcmlhYmxlKCJVU0VSRE5TRE9NQUlOIik7CiAgICAgICAgcHVibGljIERvbWFpbkdQUFBhc3N3b3JkKCkKICAgICAgICB7CiAgICAgICAgICAgIF9uYW1lID0gIkdQUCBQYXNzd29yZCBpbiBTWVNWT0wiOwogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaWYgKEROU0RvbWFpbi5MZW5ndGggPiAxKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIExpc3Q8U3RyaW5nPiBmaWxlcyA9IEZpbmRGaWxlcygiXFxcXCIgKyBETlNEb21haW4gKyAiXFxTWVNWT0wiLCAiKi54bWwiKTsKCiAgICAgICAgICAgICAgICAgICAgLy8gZmlsZXMgd2lsbCBjb250YWluIAogICAgICAgICAgICAgICAgICAgIGZvcmVhY2ggKHN0cmluZyBmaWxlIGluIGZpbGVzKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGZpbGUuQ29udGFpbnMoIlJlZ2lzdHJ5LnhtbCIpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlLkNvbnRhaW5zKCJHcm91cHMueG1sIikgfHwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbGUuQ29udGFpbnMoIlNlcnZpY2VzLnhtbCIpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlLkNvbnRhaW5zKCJTY2hlZHVsZWRUYXNrcy54bWwiKSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmlsZS5Db250YWlucygiRGF0YVNvdXJjZXMueG1sIikgfHwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZpbGUuQ29udGFpbnMoIlByaW50ZXJzLnhtbCIpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlLkNvbnRhaW5zKCJEcml2ZXMueG1sIikpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChQYXJzZUdQUFBhc3N3b3JkRnJvbVhtbChmaWxlLCBvdXQgR1BQUGFzc3dvcmQgcmVzdWx0KSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBfaXNWdWxuZXJhYmxlID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQocmVzdWx0LlRvU3RyaW5nKCkpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoIkVycm9yOiBNYWNoaW5lIGlzIG5vdCBhIGRvbWFpbiBtZW1iZXIgb3IgVXNlciBpcyBub3QgYSBtZW1iZXIgb2YgdGhlIGRvbWFpbi4iKTsKICAgICAgICAgICAgICAgIH0KCgoKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoU3RyaW5nLkZvcm1hdCgiW1hdIEV4Y2VwdGlvbjogezB9IiwgZXguTWVzc2FnZSkpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Xml;
+using static SharpUp.Utilities.FileUtils;
+
+namespace SharpUp.Checks
+{
+    public class DomainGPPPassword : VulnerabilityCheck
+    {
+        private static string DNSDomain = System.Environment.GetEnvironmentVariable("USERDNSDOMAIN");
+        public DomainGPPPassword()
+        {
+            _name = "GPP Password in SYSVOL";
+            try
+            {
+                if (DNSDomain.Length > 1)
+                {
+                    List<String> files = FindFiles("\\\\" + DNSDomain + "\\SYSVOL", "*.xml");
+
+                    // files will contain 
+                    foreach (string file in files)
+                    {
+                        if (file.Contains("Registry.xml") ||
+                            file.Contains("Groups.xml") ||
+                            file.Contains("Services.xml") ||
+                            file.Contains("ScheduledTasks.xml") ||
+                            file.Contains("DataSources.xml") ||
+                            file.Contains("Printers.xml") ||
+                            file.Contains("Drives.xml"))
+                        {
+                            if (ParseGPPPasswordFromXml(file, out GPPPassword result))
+                            {
+                                _isVulnerable = true;
+                                _details.Add(result.ToString());
+                            }
+                        }
+                    }
+
+                }
+                else
+                {
+                    _details.Add("Error: Machine is not a domain member or User is not a member of the domain.");
+                }
+
+
+
+            }
+            catch (Exception ex)
+            {
+                _details.Add(String.Format("[X] Exception: {0}", ex.Message));
+            }
+        }
+    }
+}

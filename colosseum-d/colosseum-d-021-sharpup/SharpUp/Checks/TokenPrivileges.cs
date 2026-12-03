@@ -1,1 +1,57 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlJ1bnRpbWUuSW50ZXJvcFNlcnZpY2VzOwp1c2luZyBTeXN0ZW0uU2VjdXJpdHkuUHJpbmNpcGFsOwp1c2luZyBTeXN0ZW0uVGV4dDsKdXNpbmcgc3RhdGljIFNoYXJwVXAuTmF0aXZlLldpbjMyOwoKbmFtZXNwYWNlIFNoYXJwVXAuQ2hlY2tzCnsKICAgIHB1YmxpYyBjbGFzcyBUb2tlblByaXZpbGVnZXMgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmdbXSBfc3BlY2lhbFByaXZpbGVnZXMgPSB7CiAgICAgICAgICAgICAgICAiU2VTZWN1cml0eVByaXZpbGVnZSIsICJTZVRha2VPd25lcnNoaXBQcml2aWxlZ2UiLCAiU2VMb2FkRHJpdmVyUHJpdmlsZWdlIiwKICAgICAgICAgICAgICAgICJTZUJhY2t1cFByaXZpbGVnZSIsICJTZVJlc3RvcmVQcml2aWxlZ2UiLCAiU2VEZWJ1Z1ByaXZpbGVnZSIsCiAgICAgICAgICAgICAgICAiU2VTeXN0ZW1FbnZpcm9ubWVudFByaXZpbGVnZSIsICJTZUltcGVyc29uYXRlUHJpdmlsZWdlIiwgIlNlVGNiUHJpdmlsZWdlIgogICAgICAgICAgICB9OwogICAgICAgIHB1YmxpYyBUb2tlblByaXZpbGVnZXMoKQogICAgICAgIHsKICAgICAgICAgICAgX25hbWUgPSAiQWJ1c2FibGUgVG9rZW4gUHJpdmlsZWdlcyI7CgogICAgICAgICAgICBpbnQgVG9rZW5JbmZMZW5ndGggPSAwOwogICAgICAgICAgICBJbnRQdHIgVGhpc0hhbmRsZSA9IFdpbmRvd3NJZGVudGl0eS5HZXRDdXJyZW50KCkuVG9rZW47CiAgICAgICAgICAgIEdldFRva2VuSW5mb3JtYXRpb24oVGhpc0hhbmRsZSwgVE9LRU5fSU5GT1JNQVRJT05fQ0xBU1MuVG9rZW5Qcml2aWxlZ2VzLCBJbnRQdHIuWmVybywgVG9rZW5JbmZMZW5ndGgsIG91dCBUb2tlbkluZkxlbmd0aCk7CiAgICAgICAgICAgIEludFB0ciBUb2tlbkluZm9ybWF0aW9uID0gTWFyc2hhbC5BbGxvY0hHbG9iYWwoVG9rZW5JbmZMZW5ndGgpOwogICAgICAgICAgICBpZiAoR2V0VG9rZW5JbmZvcm1hdGlvbihXaW5kb3dzSWRlbnRpdHkuR2V0Q3VycmVudCgpLlRva2VuLCBUT0tFTl9JTkZPUk1BVElPTl9DTEFTUy5Ub2tlblByaXZpbGVnZXMsIFRva2VuSW5mb3JtYXRpb24sIFRva2VuSW5mTGVuZ3RoLCBvdXQgVG9rZW5JbmZMZW5ndGgpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBUT0tFTl9QUklWSUxFR0VTIFRoaXNQcml2aWxlZ2VTZXQgPSAoVE9LRU5fUFJJVklMRUdFUylNYXJzaGFsLlB0clRvU3RydWN0dXJlKFRva2VuSW5mb3JtYXRpb24sIHR5cGVvZihUT0tFTl9QUklWSUxFR0VTKSk7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpbmRleCA9IDA7IGluZGV4IDwgVGhpc1ByaXZpbGVnZVNldC5Qcml2aWxlZ2VDb3VudDsgaW5kZXgrKykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBMVUlEX0FORF9BVFRSSUJVVEVTIGxhYSA9IFRoaXNQcml2aWxlZ2VTZXQuUHJpdmlsZWdlc1tpbmRleF07CiAgICAgICAgICAgICAgICAgICAgU3lzdGVtLlRleHQuU3RyaW5nQnVpbGRlciBTdHJCdWlsZGVyID0gbmV3IFN5c3RlbS5UZXh0LlN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgICAgICAgICBpbnQgTHVpZE5hbWVMZW4gPSAwOwogICAgICAgICAgICAgICAgICAgIEludFB0ciBMdWlkUG9pbnRlciA9IE1hcnNoYWwuQWxsb2NIR2xvYmFsKE1hcnNoYWwuU2l6ZU9mKGxhYS5MdWlkKSk7CiAgICAgICAgICAgICAgICAgICAgTWFyc2hhbC5TdHJ1Y3R1cmVUb1B0cihsYWEuTHVpZCwgTHVpZFBvaW50ZXIsIHRydWUpOwogICAgICAgICAgICAgICAgICAgIExvb2t1cFByaXZpbGVnZU5hbWUobnVsbCwgTHVpZFBvaW50ZXIsIG51bGwsIHJlZiBMdWlkTmFtZUxlbik7CiAgICAgICAgICAgICAgICAgICAgU3RyQnVpbGRlci5FbnN1cmVDYXBhY2l0eShMdWlkTmFtZUxlbiArIDEpOwogICAgICAgICAgICAgICAgICAgIGlmIChMb29rdXBQcml2aWxlZ2VOYW1lKG51bGwsIEx1aWRQb2ludGVyLCBTdHJCdWlsZGVyLCByZWYgTHVpZE5hbWVMZW4pKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIHByaXZpbGVnZSA9IFN0ckJ1aWxkZXIuVG9TdHJpbmcoKTsKICAgICAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAoc3RyaW5nIFNwZWNpYWxQcml2aWxlZ2UgaW4gX3NwZWNpYWxQcml2aWxlZ2VzKQogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocHJpdmlsZWdlID09IFNwZWNpYWxQcml2aWxlZ2UpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX2lzVnVsbmVyYWJsZSA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKCQie3ByaXZpbGVnZX06IHsoTHVpZEF0dHJpYnV0ZXMpbGFhLkF0dHJpYnV0ZXN9Iik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgTWFyc2hhbC5GcmVlSEdsb2JhbChMdWlkUG9pbnRlcik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTWFyc2hhbC5GcmVlSEdsb2JhbChUb2tlbkluZm9ybWF0aW9uKTsKICAgICAgICB9CiAgICB9Cn0K
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Security.Principal;
+using System.Text;
+using static SharpUp.Native.Win32;
+
+namespace SharpUp.Checks
+{
+    public class TokenPrivileges : VulnerabilityCheck
+    {
+        private static string[] _specialPrivileges = {
+                "SeSecurityPrivilege", "SeTakeOwnershipPrivilege", "SeLoadDriverPrivilege",
+                "SeBackupPrivilege", "SeRestorePrivilege", "SeDebugPrivilege",
+                "SeSystemEnvironmentPrivilege", "SeImpersonatePrivilege", "SeTcbPrivilege"
+            };
+        public TokenPrivileges()
+        {
+            _name = "Abusable Token Privileges";
+
+            int TokenInfLength = 0;
+            IntPtr ThisHandle = WindowsIdentity.GetCurrent().Token;
+            GetTokenInformation(ThisHandle, TOKEN_INFORMATION_CLASS.TokenPrivileges, IntPtr.Zero, TokenInfLength, out TokenInfLength);
+            IntPtr TokenInformation = Marshal.AllocHGlobal(TokenInfLength);
+            if (GetTokenInformation(WindowsIdentity.GetCurrent().Token, TOKEN_INFORMATION_CLASS.TokenPrivileges, TokenInformation, TokenInfLength, out TokenInfLength))
+            {
+                TOKEN_PRIVILEGES ThisPrivilegeSet = (TOKEN_PRIVILEGES)Marshal.PtrToStructure(TokenInformation, typeof(TOKEN_PRIVILEGES));
+                for (int index = 0; index < ThisPrivilegeSet.PrivilegeCount; index++)
+                {
+                    LUID_AND_ATTRIBUTES laa = ThisPrivilegeSet.Privileges[index];
+                    System.Text.StringBuilder StrBuilder = new System.Text.StringBuilder();
+                    int LuidNameLen = 0;
+                    IntPtr LuidPointer = Marshal.AllocHGlobal(Marshal.SizeOf(laa.Luid));
+                    Marshal.StructureToPtr(laa.Luid, LuidPointer, true);
+                    LookupPrivilegeName(null, LuidPointer, null, ref LuidNameLen);
+                    StrBuilder.EnsureCapacity(LuidNameLen + 1);
+                    if (LookupPrivilegeName(null, LuidPointer, StrBuilder, ref LuidNameLen))
+                    {
+                        string privilege = StrBuilder.ToString();
+                        foreach (string SpecialPrivilege in _specialPrivileges)
+                        {
+                            if (privilege == SpecialPrivilege)
+                            {
+                                _isVulnerable = true;
+                                _details.Add($"{privilege}: {(LuidAttributes)laa.Attributes}");
+                            }
+                        }
+                    }
+                    Marshal.FreeHGlobal(LuidPointer);
+                }
+            }
+            Marshal.FreeHGlobal(TokenInformation);
+        }
+    }
+}

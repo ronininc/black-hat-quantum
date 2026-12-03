@@ -1,1 +1,13 @@
-IyBTaGFycFVwCgotIFJvbmluIG5hbWU6ICoqUm9uaW4gTGFkZGVyIEJsYWRlKioKLSBSZWdpc3RyeSBzbG90OiBgY29sb3NzZXVtLWQtMDIxYAotIFdpbmc6IGBjb2xvc3NldW0tZGAKLSBVcHN0cmVhbTogaHR0cHM6Ly9naXRodWIuY29tL0dob3N0UGFjay9TaGFycFVwCi0gVXBzdHJlYW0gSEVBRDogYDhhNzU3OTE3NGVkNDQ3MTgxODM1Y2I4MmJmMmVjMDI3OWU5MTEwZDBgCi0gTGljZW5zZTogTk9BU1NFUlRJT04KLSBIb3VzZWQ6IDIwMjYtMTItMDIgKEJsYWNrIEhhdCBRdWFudHVtIHBhbGFjZSwgcm9uaW5pbmMvYmxhY2staGF0LXF1YW50dW0pCgpGaWxlcyBpbiB0aGlzIHJvb206IDI4ICh1cHN0cmVhbSBIRUFEIHRyZWUsIGJ5dGUtaWRlbnRpY2FsKS4KClNuYXBzaG90IG1ldGhvZDogdXBzdHJlYW0gSEVBRCB0cmVlIHZpYSB0aGUgR2l0IERhdGEgQVBJLCBmaWxlcyBieXRlLWlkZW50aWNhbDsgZnVsbCBjb21taXQgaGlzdG9yeSByZW1haW5zIGF0IHRoZSB1cHN0cmVhbSBVUkwgYWJvdmUuIEF0dHJpYnV0aW9uIGFuZCBsaWNlbnNlIGZpbGVzIGFyZSBwcmVzZXJ2ZWQgYXMtaXMgaW4gdGhpcyByb29tLgo=
+# SharpUp
+
+- Ronin name: **Ronin Ladder Blade**
+- Registry slot: `colosseum-d-021`
+- Wing: `colosseum-d`
+- Upstream: https://github.com/GhostPack/SharpUp
+- Upstream HEAD: `8a7579174ed447181835cb82bf2ec0279e9110d0`
+- License: NOASSERTION
+- Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
+
+Files in this room: 28 (upstream HEAD tree, byte-identical).
+
+Snapshot method: upstream HEAD tree via the Git Data API, files byte-identical; full commit history remains at the upstream URL above. Attribution and license files are preserved as-is in this room.

@@ -1,1 +1,70 @@
-IyBTaGFycFVwDQoNCi0tLS0NCg0KU2hhcnBVcCBpcyBhIEMjIHBvcnQgb2YgdmFyaW91cyBbUG93ZXJVcF0oaHR0cHM6Ly9naXRodWIuY29tL1Bvd2VyU2hlbGxNYWZpYS9Qb3dlclNwbG9pdC9ibG9iL2Rldi9Qcml2ZXNjL1Bvd2VyVXAucHMxKSBmdW5jdGlvbmFsaXR5LiBDdXJyZW50bHksIG9ubHkgdGhlIG1vc3QgY29tbW9uIGNoZWNrcyBoYXZlIGJlZW4gcG9ydGVkOyBubyB3ZWFwb25pemF0aW9uIGZ1bmN0aW9ucyBoYXZlIHlldCBiZWVuIGltcGxlbWVudGVkLg0KDQpbQGhhcm1qMHldKGh0dHBzOi8vdHdpdHRlci5jb20vaGFybWoweSkgaXMgdGhlIHByaW1hcnkgYXV0aG9yLg0KDQpTaGFycFVwIGlzIGxpY2Vuc2VkIHVuZGVyIHRoZSBCU0QgMy1DbGF1c2UgbGljZW5zZS4NCg0KIyMgVXNhZ2UNCg0KYGBgDQpTaGFycFVwLmV4ZSBbYXVkaXRdIFtjaGVjazFdIFtjaGVjazJdLi4uDQoNCiAgICBhdWRpdCAgIC0gU3BlY2lmaWVzIHdoZXRoZXIgb3Igbm90IHRvIGVuYWJsZSBhdWRpdCBtb2RlLiBJZiBlbmFibGVkLCBTaGFycFVwIHdpbGwgcnVuIHZ1bGVucmFiaWxpdHkgY2hlY2tzDQogICAgICAgICAgICAgIHJlZ2FyZGxlc3MgaWYgdGhlIHByb2Nlc3MgaXMgaW4gaGlnaCBpbnRlZ3JpdHkgb3IgdGhlIHVzZXIgaXMgaW4gdGhlIGxvY2FsIGFkbWluaXN0cmF0b3IncyBncm91cC4NCiAgICAgICAgICAgICAgSWYgbm8gY2hlY2tzIGFyZSBzcGVjaWZpZWQsIGF1ZGl0IHdpbGwgcnVuIGFsbCBjaGVja3MuIE90aGVyd2lzZSwgZWFjaCBjaGVjayBmb2xsb3dpbmcgYXVkaXQgd2lsbA0KICAgICAgICAgICAgICBiZSByYW4uDQoNCiAgICBjaGVjayogIC0gVGhlIGluZGl2aWR1YWwgdnVsbmVyYWJpbGl0eSBjaGVjayB0byBiZSByYW4uIE11c3QgYmUgb25lIG9mIHRoZSBmb2xsb3dpbmc6DQoNCiAgICAgICAgICAgICAgLSBBbHdheXNJbnN0YWxsRWxldmF0ZWQNCiAgICAgICAgICAgICAgLSBDYWNoZWRHUFBQYXNzd29yZA0KICAgICAgICAgICAgICAtIERvbWFpbkdQUFBhc3N3b3JkDQogICAgICAgICAgICAgIC0gSGlqYWNrYWJsZVBhdGhzDQogICAgICAgICAgICAgIC0gTWNBZmVlU2l0ZWxpc3RGaWxlcw0KICAgICAgICAgICAgICAtIE1vZGlmaWFibGVTY2hlZHVsZWRUYXNrDQogICAgICAgICAgICAgIC0gTW9kaWZpYWJsZVNlcnZpY2VCaW5hcmllcw0KICAgICAgICAgICAgICAtIE1vZGlmaWFibGVTZXJ2aWNlUmVnaXN0cnlLZXlzDQogICAgICAgICAgICAgIC0gTW9kaWZpYWJsZVNlcnZpY2VzDQogICAgICAgICAgICAgIC0gUHJvY2Vzc0RMTEhpamFjaw0KICAgICAgICAgICAgICAtIFJlZ2lzdHJ5QXV0b0xvZ29ucw0KICAgICAgICAgICAgICAtIFJlZ2lzdHJ5QXV0b3J1bnMNCiAgICAgICAgICAgICAgLSBUb2tlblByaXZpbGVnZXMNCiAgICAgICAgICAgICAgLSBVbmF0dGVuZGVkSW5zdGFsbEZpbGVzDQogICAgICAgICAgICAgIC0gVW5xdW90ZWRTZXJ2aWNlUGF0aA0KICAgICAgICAgICAgDQoNCiAgICBFeGFtcGxlczoNCiAgICAgICAgU2hhcnBVcC5leGUgYXVkaXQNCiAgICAgICAgICAgIC0+IFJ1bnMgYWxsIHZ1bG5lcmFiaWxpdHkgY2hlY2tzIHJlZ2FyZGxlc3Mgb2YgaW50ZWdyaXR5IGxldmVsIG9yIGdyb3VwIG1lbWJlcnNoaXAuDQogICAgICAgIA0KICAgICAgICBTaGFycFVwLmV4ZSBIaWphY2thYmxlUGF0aHMNCiAgICAgICAgICAgIC0+IENoZWNrIG9ubHkgaWYgdGhlcmUgYXJlIG1vZGlmaWFibGUgcGF0aHMgaW4gdGhlIHVzZXIncyAlUEFUSCUgdmFyaWFibGUuDQoNCiAgICAgICAgU2hhcnBVcC5leGUgYXVkaXQgSGlqYWNrYWJsZVBhdGhzDQogICAgICAgICAgICAtPiBDaGVjayBvbmx5IGZvciBtb2RpZmlhYmxlIHBhdGhzIGluIHRoZSB1c2VyJ3MgJVBBVEglIHJlZ2FyZGxlc3Mgb2YgaW50ZWdyaXR5IGxldmVsIG9yIGdyb3VwIG1lbWJlcnNoaXAuIA0KYGBgDQoNCiMjIENvbXBpbGUgSW5zdHJ1Y3Rpb25zDQoNCldlIGFyZSBub3QgcGxhbm5pbmcgb24gcmVsZWFzaW5nIGJpbmFyaWVzIGZvciBTaGFycFVwLCBzbyB5b3Ugd2lsbCBoYXZlIHRvIGNvbXBpbGUgeW91cnNlbGYgOikNCg0KU2hhcnBVcCBoYXMgYmVlbiBidWlsdCBhZ2FpbnN0IC5ORVQgMy41IGFuZCBpcyBjb21wYXRpYmxlIHdpdGggW1Zpc3VhbCBTdHVkaW8gMjAxNSBDb21tdW5pdHkgRWRpdGlvbl0oaHR0cHM6Ly9nby5taWNyb3NvZnQuY29tL2Z3bGluay8/TGlua0lkPTUzMjYwNiZjbGNpZD0weDQwOSkuIFNpbXBseSBvcGVuIHVwIHRoZSBwcm9qZWN0IC5zbG4sIGNob29zZSAicmVsZWFzZSIsIGFuZCBidWlsZC4NCg0KIyMgQWNrbm93bGVkZ21lbnRzDQoNClNoYXJwVXAgaW5jb3Jwb3JhdGVzIHZhcmlvdXMgY29kZSBDIyBzbmlwcGV0cyBhbmQgYml0cyBvZiBQb0NzIGZvdW5kIHRocm91Z2hvdXQgcmVzZWFyY2ggZm9yIGl0cyBjYXBhYmlsaXRpZXMuIFRoZXNlIHNuaXBwZXRzIGFuZCBhdXRob3JzIGFyZSBoaWdobGlnaHRlZCBpbiB0aGUgYXBwcm9wcmlhdGUgbG9jYXRpb25zIGluIHRoZSBzb3VyY2UgY29kZSwgYW5kIGluY2x1ZGU6DQoNCiogW0lnb3IgS29ya2hvdidzIGNvZGUgdG8gcmV0cmlldmUgY3VycmVudCB0b2tlbiBncm91cCBpbmZvcm1hdGlvbl0oaHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvMjE0NjE1My9ob3ctdG8tZ2V0LXRoZS1sb2dvbi1zaWQtaW4tYy1zaGFycC8yMTQ2NDE4IzIxNDY0MTgpDQoqIFtKR1UncyBzbmlwcGV0IG9uIGZpbGUvZm9sZGVyIEFDTCByaWdodCBjb21wYXJpc29uXShodHRwczovL3N0YWNrb3ZlcmZsb3cuY29tL3F1ZXN0aW9ucy8xNDEwMTI3L2Mtc2hhcnAtdGVzdC1pZi11c2VyLWhhcy13cml0ZS1hY2Nlc3MtdG8tYS1mb2xkZXIvMjE5OTYzNDUjMjE5OTYzNDUpDQoqIFtSb2QgU3RlcGhlbnMnIHBhdHRlcm4gZm9yIHJlY3Vyc2l2ZSBmaWxlIGVudW1lcmF0aW9uXShodHRwOi8vY3NoYXJwaGVscGVyLmNvbS9ibG9nLzIwMTUvMDYvZmluZC1maWxlcy10aGF0LW1hdGNoLW11bHRpcGxlLXBhdHRlcm5zLWluLWMvKQ0KKiBbU3dEZXZNYW44MSdzIHNuaXBwZXQgZm9yIGVudW1lcmF0aW5nIGN1cnJlbnQgdG9rZW4gcHJpdmlsZWdlc10oaHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvNDM0OTc0My9zZXR0aW5nLXNpemUtb2YtdG9rZW4tcHJpdmlsZWdlcy1sdWlkLWFuZC1hdHRyaWJ1dGVzLWFycmF5LXJldHVybmVkLWJ5LWdldHRva2VuaSkNCiogW05pa2tpIExvY2tlJ3MgY29kZSBmb3IgcXVlcnlpbmcgc2VydmljZSBzZWN1cml0eSBkZXNjcmlwdG9yc10oaHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvMTU3NzE5OTgvaG93LXRvLWdpdmUtYS11c2VyLXBlcm1pc3Npb24tdG8tc3RhcnQtYW5kLXN0b3AtYS1wYXJ0aWN1bGFyLXNlcnZpY2UtdXNpbmctYy1zaGEvMTU3OTYzNTIjMTU3OTYzNTIpDQoqIFtSYWlrYV0oaHR0cHM6Ly9naXRodWIuY29tL1JhaWtpYSkgZm9yIHByb3ZpZGluZyBleGFtcGxlIHVucXVvdGVkIHNlcnZpY2UgcGF0aCBzZWFyY2ggY29kZS4NCiogW1JlbWlFc2NvdXJyb3VdKGh0dHBzOi8vZ2l0aHViLmNvbS9SZW1pRXNjb3Vycm91KSBmb3IgY29udHJpYnV0aW5nIGFkZGl0aW9uYWwgQUNFIGNoZWNraW5nIGNvZGUgYW5kIGV4YW1wbGUgbW9kaWZpYWJsZSBzZXJ2aWNlIHJlZ2lzdHJ5IGtleSBjb2RlLg0KKiBbQ29kZXI2NjZdKGh0dHBzOi8vZ2l0aHViLmNvbS9Db2RlcjY2NikgZm9yIGFkZGluZyBBQ0UgZmlsdGVyaW5nIGNvZGUgdG8gZmlsdGVyIG9ubHkgQUNFcyB3aXRoIGFjY2VzcyBhbGxvd2VkLg0KKiBbdnlzZWN1cml0eV0oaHR0cHM6Ly9naXRodWIuY29tL3Z5c2VjdXJpdHkpIGZvciBwcm92aWRpbmcgUmVnaXN0cnkgQXV0byBMb2dvbiBhbmQgRG9tYWluIEdQUCBQYXNzd29yZCBleGFtcGxlIGNvZGUuDQoqIFtkamhvaG5zdGVpbl0oaHR0cHM6Ly9naXRodWIuY29tL2RqaG9obnN0ZWluKSBmb3IgbWVyZ2luZyBpbiBzZXZlcmFsIG91dGRhdGVkIFBScyBhbmQgcmVmYWN0b3JpbmcgdGhlIGVudGlyZSBjb2RlIGJhc2Uu
+# SharpUp
+
+----
+
+SharpUp is a C# port of various [PowerUp](https://github.com/PowerShellMafia/PowerSploit/blob/dev/Privesc/PowerUp.ps1) functionality. Currently, only the most common checks have been ported; no weaponization functions have yet been implemented.
+
+[@harmj0y](https://twitter.com/harmj0y) is the primary author.
+
+SharpUp is licensed under the BSD 3-Clause license.
+
+## Usage
+
+```
+SharpUp.exe [audit] [check1] [check2]...
+
+    audit   - Specifies whether or not to enable audit mode. If enabled, SharpUp will run vulenrability checks
+              regardless if the process is in high integrity or the user is in the local administrator's group.
+              If no checks are specified, audit will run all checks. Otherwise, each check following audit will
+              be ran.
+
+    check*  - The individual vulnerability check to be ran. Must be one of the following:
+
+              - AlwaysInstallElevated
+              - CachedGPPPassword
+              - DomainGPPPassword
+              - HijackablePaths
+              - McAfeeSitelistFiles
+              - ModifiableScheduledTask
+              - ModifiableServiceBinaries
+              - ModifiableServiceRegistryKeys
+              - ModifiableServices
+              - ProcessDLLHijack
+              - RegistryAutoLogons
+              - RegistryAutoruns
+              - TokenPrivileges
+              - UnattendedInstallFiles
+              - UnquotedServicePath
+            
+
+    Examples:
+        SharpUp.exe audit
+            -> Runs all vulnerability checks regardless of integrity level or group membership.
+        
+        SharpUp.exe HijackablePaths
+            -> Check only if there are modifiable paths in the user's %PATH% variable.
+
+        SharpUp.exe audit HijackablePaths
+            -> Check only for modifiable paths in the user's %PATH% regardless of integrity level or group membership. 
+```
+
+## Compile Instructions
+
+We are not planning on releasing binaries for SharpUp, so you will have to compile yourself :)
+
+SharpUp has been built against .NET 3.5 and is compatible with [Visual Studio 2015 Community Edition](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409). Simply open up the project .sln, choose "release", and build.
+
+## Acknowledgments
+
+SharpUp incorporates various code C# snippets and bits of PoCs found throughout research for its capabilities. These snippets and authors are highlighted in the appropriate locations in the source code, and include:
+
+* [Igor Korkhov's code to retrieve current token group information](https://stackoverflow.com/questions/2146153/how-to-get-the-logon-sid-in-c-sharp/2146418#2146418)
+* [JGU's snippet on file/folder ACL right comparison](https://stackoverflow.com/questions/1410127/c-sharp-test-if-user-has-write-access-to-a-folder/21996345#21996345)
+* [Rod Stephens' pattern for recursive file enumeration](http://csharphelper.com/blog/2015/06/find-files-that-match-multiple-patterns-in-c/)
+* [SwDevMan81's snippet for enumerating current token privileges](https://stackoverflow.com/questions/4349743/setting-size-of-token-privileges-luid-and-attributes-array-returned-by-gettokeni)
+* [Nikki Locke's code for querying service security descriptors](https://stackoverflow.com/questions/15771998/how-to-give-a-user-permission-to-start-and-stop-a-particular-service-using-c-sha/15796352#15796352)
+* [Raika](https://github.com/Raikia) for providing example unquoted service path search code.
+* [RemiEscourrou](https://github.com/RemiEscourrou) for contributing additional ACE checking code and example modifiable service registry key code.
+* [Coder666](https://github.com/Coder666) for adding ACE filtering code to filter only ACEs with access allowed.
+* [vysecurity](https://github.com/vysecurity) for providing Registry Auto Logon and Domain GPP Password example code.
+* [djhohnstein](https://github.com/djhohnstein) for merging in several outdated PRs and refactoring the entire code base.

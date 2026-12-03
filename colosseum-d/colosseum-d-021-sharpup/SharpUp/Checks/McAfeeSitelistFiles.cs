@@ -1,1 +1,35 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5GaWxlVXRpbHM7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIE1jQWZlZVNpdGVsaXN0RmlsZXMgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgX2RyaXZlID0gU3lzdGVtLkVudmlyb25tZW50LkdldEVudmlyb25tZW50VmFyaWFibGUoIlN5c3RlbURyaXZlIik7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nW10gX3NlYXJjaExvY2F0aW9ucyA9CiAgICAgICAgewogICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXFByb2dyYW0gRmlsZXNcXCIsIF9kcml2ZSksCiAgICAgICAgICAgIFN0cmluZy5Gb3JtYXQoInswfVxcUHJvZ3JhbSBGaWxlcyAoeDg2KVxcIiwgX2RyaXZlKSwKICAgICAgICAgICAgU3RyaW5nLkZvcm1hdCgiezB9XFxEb2N1bWVudHMgYW5kIFNldHRpbmdzXFwiLCBfZHJpdmUpLAogICAgICAgICAgICBTdHJpbmcuRm9ybWF0KCJ7MH1cXFVzZXJzXFwiLCBfZHJpdmUpCiAgICAgICAgfTsKICAgICAgICBwdWJsaWMgTWNBZmVlU2l0ZWxpc3RGaWxlcygpCiAgICAgICAgewogICAgICAgICAgICBfbmFtZSA9ICJNY0FmZWUgU2l0ZUxpc3QueG1sIEZpbGVzIjsKICAgICAgICAgICAgZm9yZWFjaCAoc3RyaW5nIFNlYXJjaExvY2F0aW9uIGluIF9zZWFyY2hMb2NhdGlvbnMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIExpc3Q8c3RyaW5nPiBmaWxlcyA9IEZpbmRGaWxlcyhTZWFyY2hMb2NhdGlvbiwgIlNpdGVMaXN0LnhtbCIpOwoKICAgICAgICAgICAgICAgIGZvcmVhY2ggKHN0cmluZyBmaWxlIGluIGZpbGVzKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIF9pc1Z1bG5lcmFibGUgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZChmaWxlKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using static SharpUp.Utilities.FileUtils;
+
+namespace SharpUp.Checks
+{
+    public class McAfeeSitelistFiles : VulnerabilityCheck
+    {
+        private static string _drive = System.Environment.GetEnvironmentVariable("SystemDrive");
+        private static string[] _searchLocations =
+        {
+            String.Format("{0}\\Program Files\\", _drive),
+            String.Format("{0}\\Program Files (x86)\\", _drive),
+            String.Format("{0}\\Documents and Settings\\", _drive),
+            String.Format("{0}\\Users\\", _drive)
+        };
+        public McAfeeSitelistFiles()
+        {
+            _name = "McAfee SiteList.xml Files";
+            foreach (string SearchLocation in _searchLocations)
+            {
+                List<string> files = FindFiles(SearchLocation, "SiteList.xml");
+
+                foreach (string file in files)
+                {
+                    _isVulnerable = true;
+                    _details.Add(file);
+                }
+            }
+        }
+    }
+}

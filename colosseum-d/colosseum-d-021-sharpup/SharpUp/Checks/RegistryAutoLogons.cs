@@ -1,1 +1,51 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIHN0YXRpYyBTaGFycFVwLlV0aWxpdGllcy5SZWdpc3RyeVV0aWxzOwoKbmFtZXNwYWNlIFNoYXJwVXAuQ2hlY2tzCnsKICAgIHB1YmxpYyBjbGFzcyBSZWdpc3RyeUF1dG9Mb2dvbnMgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgX3JlZ1dpbmxvZ29uID0gIlNvZnR3YXJlXFxNaWNyb3NvZnRcXFdpbmRvd3MgTlRcXEN1cnJlbnRWZXJzaW9uXFxXaW5sb2dvbiI7CiAgICAgICAgcHVibGljIFJlZ2lzdHJ5QXV0b0xvZ29ucygpCiAgICAgICAgewogICAgICAgICAgICBfbmFtZSA9ICJSZWdpc3RyeSBBdXRvTG9nb25zIjsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKCiAgICAgICAgICAgICAgICBzdHJpbmcgQXV0b0FkbWluTG9nb24gPSBHZXRSZWdWYWx1ZSgiSEtMTSIsIF9yZWdXaW5sb2dvbiwgIkF1dG9BZG1pbkxvZ29uIik7CgogICAgICAgICAgICAgICAgaWYgKEF1dG9BZG1pbkxvZ29uLkVxdWFscygiMSIpKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIENvbnNvbGUuV3JpdGVMaW5lKCJSZWdpc3RyeSBBdXRvTG9nb24gRm91bmRcclxuIik7CiAgICAgICAgICAgICAgICAgICAgc3RyaW5nIERlZmF1bHREb21haW5OYW1lID0gR2V0UmVnVmFsdWUoIkhLTE0iLCBfcmVnV2lubG9nb24sICJEZWZhdWx0RG9tYWluTmFtZSIpOwogICAgICAgICAgICAgICAgICAgIHN0cmluZyBEZWZhdWx0VXNlck5hbWUgPSBHZXRSZWdWYWx1ZSgiSEtMTSIsIF9yZWdXaW5sb2dvbiwgIkRlZmF1bHRVc2VyTmFtZSIpOwogICAgICAgICAgICAgICAgICAgIHN0cmluZyBEZWZhdWx0UGFzc3dvcmQgPSBHZXRSZWdWYWx1ZSgiSEtMTSIsIF9yZWdXaW5sb2dvbiwgIkRlZmF1bHRQYXNzd29yZCIpOwogICAgICAgICAgICAgICAgICAgIHN0cmluZyBBbHREZWZhdWx0RG9tYWluTmFtZSA9IEdldFJlZ1ZhbHVlKCJIS0xNIiwgX3JlZ1dpbmxvZ29uLCAiQWx0RGVmYXVsdERvbWFpbk5hbWUiKTsKICAgICAgICAgICAgICAgICAgICBzdHJpbmcgQWx0RGVmYXVsdFVzZXJOYW1lID0gR2V0UmVnVmFsdWUoIkhLTE0iLCBfcmVnV2lubG9nb24sICJBbHREZWZhdWx0VXNlck5hbWUiKTsKICAgICAgICAgICAgICAgICAgICBzdHJpbmcgQWx0RGVmYXVsdFBhc3N3b3JkID0gR2V0UmVnVmFsdWUoIkhLTE0iLCBfcmVnV2lubG9nb24sICJBbHREZWZhdWx0UGFzc3dvcmQiKTsKCiAgICAgICAgICAgICAgICAgICAgaWYgKCFEZWZhdWx0VXNlck5hbWUuRXF1YWxzKCIiKSB8fCAhQWx0RGVmYXVsdFVzZXJOYW1lLkVxdWFscygiIikpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBfaXNWdWxuZXJhYmxlID0gdHJ1ZTsKCiAgICAgICAgICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZChzdHJpbmcuRm9ybWF0KCJEZWZhdWx0RG9tYWluTmFtZTogezB9IiwgRGVmYXVsdERvbWFpbk5hbWUpKTsKICAgICAgICAgICAgICAgICAgICAgICAgX2RldGFpbHMuQWRkKHN0cmluZy5Gb3JtYXQoIkRlZmF1bHRVc2VyTmFtZTogezB9IiwgRGVmYXVsdFVzZXJOYW1lKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZChzdHJpbmcuRm9ybWF0KCJEZWZhdWx0UGFzc3dvcmQ6IHswfSIsIERlZmF1bHRQYXNzd29yZCkpOwogICAgICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoc3RyaW5nLkZvcm1hdCgiQWx0RGVmYXVsdERvbWFpbk5hbWU6IHswfSIsIEFsdERlZmF1bHREb21haW5OYW1lKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZChzdHJpbmcuRm9ybWF0KCJBbHREZWZhdWx0VXNlck5hbWU6IHswfSIsIEFsdERlZmF1bHRVc2VyTmFtZSkpOwogICAgICAgICAgICAgICAgICAgICAgICBfZGV0YWlscy5BZGQoc3RyaW5nLkZvcm1hdCgiQWx0RGVmYXVsdFBhc3N3b3JkOiB7MH0iLCBBbHREZWZhdWx0UGFzc3dvcmQpKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZChTdHJpbmcuRm9ybWF0KCJbWF0gRXhjZXB0aW9uOiB7MH0iLCBleC5NZXNzYWdlKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using static SharpUp.Utilities.RegistryUtils;
+
+namespace SharpUp.Checks
+{
+    public class RegistryAutoLogons : VulnerabilityCheck
+    {
+        private static string _regWinlogon = "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon";
+        public RegistryAutoLogons()
+        {
+            _name = "Registry AutoLogons";
+            try
+            {
+
+                string AutoAdminLogon = GetRegValue("HKLM", _regWinlogon, "AutoAdminLogon");
+
+                if (AutoAdminLogon.Equals("1"))
+                {
+                    Console.WriteLine("Registry AutoLogon Found\r\n");
+                    string DefaultDomainName = GetRegValue("HKLM", _regWinlogon, "DefaultDomainName");
+                    string DefaultUserName = GetRegValue("HKLM", _regWinlogon, "DefaultUserName");
+                    string DefaultPassword = GetRegValue("HKLM", _regWinlogon, "DefaultPassword");
+                    string AltDefaultDomainName = GetRegValue("HKLM", _regWinlogon, "AltDefaultDomainName");
+                    string AltDefaultUserName = GetRegValue("HKLM", _regWinlogon, "AltDefaultUserName");
+                    string AltDefaultPassword = GetRegValue("HKLM", _regWinlogon, "AltDefaultPassword");
+
+                    if (!DefaultUserName.Equals("") || !AltDefaultUserName.Equals(""))
+                    {
+                        _isVulnerable = true;
+
+                        _details.Add(string.Format("DefaultDomainName: {0}", DefaultDomainName));
+                        _details.Add(string.Format("DefaultUserName: {0}", DefaultUserName));
+                        _details.Add(string.Format("DefaultPassword: {0}", DefaultPassword));
+                        _details.Add(string.Format("AltDefaultDomainName: {0}", AltDefaultDomainName));
+                        _details.Add(string.Format("AltDefaultUserName: {0}", AltDefaultUserName));
+                        _details.Add(string.Format("AltDefaultPassword: {0}", AltDefaultPassword));
+                    }
+                }
+
+            }
+            catch (Exception ex)
+            {
+                _details.Add(String.Format("[X] Exception: {0}", ex.Message));
+            }
+        }
+    }
+}

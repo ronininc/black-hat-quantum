@@ -1,1 +1,48 @@
-77u/dXNpbmcgU2hhcnBVcC5DbGFzc2VzOwp1c2luZyBTeXN0ZW07CnVzaW5nIFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIFN5c3RlbS5UZXh0LlJlZ3VsYXJFeHByZXNzaW9uczsKdXNpbmcgc3RhdGljIFNoYXJwVXAuVXRpbGl0aWVzLkZpbGVVdGlsczsKdXNpbmcgc3RhdGljIFNoYXJwVXAuVXRpbGl0aWVzLlJlZ2lzdHJ5VXRpbHM7CgpuYW1lc3BhY2UgU2hhcnBVcC5DaGVja3MKewogICAgcHVibGljIGNsYXNzIFJlZ2lzdHJ5QXV0b3J1bnMgOiBWdWxuZXJhYmlsaXR5Q2hlY2sKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmdbXSBfYXV0b3J1bkxvY2F0aW9ucyA9IG5ldyBzdHJpbmdbXSB7CiAgICAgICAgICAgICAgICAiU09GVFdBUkVcXE1pY3Jvc29mdFxcV2luZG93c1xcQ3VycmVudFZlcnNpb25cXFJ1biIsCiAgICAgICAgICAgICAgICAiU09GVFdBUkVcXE1pY3Jvc29mdFxcV2luZG93c1xcQ3VycmVudFZlcnNpb25cXFJ1bk9uY2UiLAogICAgICAgICAgICAgICAgIlNPRlRXQVJFXFxXb3c2NDMyTm9kZVxcTWljcm9zb2Z0XFxXaW5kb3dzXFxDdXJyZW50VmVyc2lvblxcUnVuIiwKICAgICAgICAgICAgICAgICJTT0ZUV0FSRVxcV293NjQzMk5vZGVcXE1pY3Jvc29mdFxcV2luZG93c1xcQ3VycmVudFZlcnNpb25cXFJ1bk9uY2UiLAogICAgICAgICAgICAgICAgIlNPRlRXQVJFXFxNaWNyb3NvZnRcXFdpbmRvd3NcXEN1cnJlbnRWZXJzaW9uXFxSdW5TZXJ2aWNlIiwKICAgICAgICAgICAgICAgICJTT0ZUV0FSRVxcTWljcm9zb2Z0XFxXaW5kb3dzXFxDdXJyZW50VmVyc2lvblxcUnVuT25jZVNlcnZpY2UiLAogICAgICAgICAgICAgICAgIlNPRlRXQVJFXFxXb3c2NDMyTm9kZVxcTWljcm9zb2Z0XFxXaW5kb3dzXFxDdXJyZW50VmVyc2lvblxcUnVuU2VydmljZSIsCiAgICAgICAgICAgICAgICAiU09GVFdBUkVcXFdvdzY0MzJOb2RlXFxNaWNyb3NvZnRcXFdpbmRvd3NcXEN1cnJlbnRWZXJzaW9uXFxSdW5PbmNlU2VydmljZSIKICAgICAgICAgICAgfTsKCiAgICAgICAgcHVibGljIFJlZ2lzdHJ5QXV0b3J1bnMoKQogICAgICAgIHsKICAgICAgICAgICAgX25hbWUgPSAiTW9kaWZpYWJsZSBSZWdpc3RyeSBBdXRvUnVuIEZpbGVzIjsKICAgICAgICAgICAgZm9yZWFjaCAoc3RyaW5nIGF1dG9ydW5Mb2NhdGlvbiBpbiBfYXV0b3J1bkxvY2F0aW9ucykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gc2V0dGluZ3MgPSBHZXRSZWdWYWx1ZXMoIkhLTE0iLCBhdXRvcnVuTG9jYXRpb24pOwogICAgICAgICAgICAgICAgaWYgKChzZXR0aW5ncyAhPSBudWxsKSAmJiAoc2V0dGluZ3MuQ291bnQgIT0gMCkpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAoS2V5VmFsdWVQYWlyPHN0cmluZywgb2JqZWN0PiBrdnAgaW4gc2V0dGluZ3MpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBNYXRjaCBwYXRoID0gUmVnZXguTWF0Y2goa3ZwLlZhbHVlLlRvU3RyaW5nKCksIEAiXlxXKihbYS16XTpcXC4rPyhcLmV4ZXxcLmJhdHxcLnBzMXxcLnZicykpXFcqIiwgUmVnZXhPcHRpb25zLklnbm9yZUNhc2UpOwogICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgYmluYXJ5UGF0aCA9IHBhdGguR3JvdXBzWzFdLlRvU3RyaW5nKCk7CgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoQ2hlY2tNb2RpZmlhYmxlQWNjZXNzKGJpbmFyeVBhdGgpKQogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBfaXNWdWxuZXJhYmxlID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIF9kZXRhaWxzLkFkZCgkIkhLTE06XFx7YXV0b3J1bkxvY2F0aW9ufSA6IHtiaW5hcnlQYXRofSIpOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+﻿using SharpUp.Classes;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using static SharpUp.Utilities.FileUtils;
+using static SharpUp.Utilities.RegistryUtils;
+
+namespace SharpUp.Checks
+{
+    public class RegistryAutoruns : VulnerabilityCheck
+    {
+        private static string[] _autorunLocations = new string[] {
+                "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+                "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+                "SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+                "SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+                "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunService",
+                "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnceService",
+                "SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunService",
+                "SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnceService"
+            };
+
+        public RegistryAutoruns()
+        {
+            _name = "Modifiable Registry AutoRun Files";
+            foreach (string autorunLocation in _autorunLocations)
+            {
+                Dictionary<string, object> settings = GetRegValues("HKLM", autorunLocation);
+                if ((settings != null) && (settings.Count != 0))
+                {
+                    foreach (KeyValuePair<string, object> kvp in settings)
+                    {
+                        Match path = Regex.Match(kvp.Value.ToString(), @"^\W*([a-z]:\\.+?(\.exe|\.bat|\.ps1|\.vbs))\W*", RegexOptions.IgnoreCase);
+                        String binaryPath = path.Groups[1].ToString();
+
+                        if (CheckModifiableAccess(binaryPath))
+                        {
+                            _isVulnerable = true;
+                            _details.Add($"HKLM:\\{autorunLocation} : {binaryPath}");
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,1 +1,73 @@
-77u/dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkxpbnE7CnVzaW5nIFN5c3RlbS5SdW50aW1lLkludGVyb3BTZXJ2aWNlczsKdXNpbmcgU3lzdGVtLlNlY3VyaXR5LlByaW5jaXBhbDsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIHN0YXRpYyBTaGFycFVwLk5hdGl2ZS5XaW4zMjsKCm5hbWVzcGFjZSBTaGFycFVwLlV0aWxpdGllcwp7CiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIElkZW50aXR5VXRpbHMKICAgIHsKICAgICAgICBwdWJsaWMgc3RhdGljIGJvb2wgSXNIaWdoSW50ZWdyaXR5KCkKICAgICAgICB7CiAgICAgICAgICAgIC8vIHJldHVybnMgdHJ1ZSBpZiB0aGUgY3VycmVudCBwcm9jZXNzIGlzIHJ1bm5pbmcgd2l0aCBhZG1pbnN0cmF0aXZlIHByaXZzIGluIGEgaGlnaCBpbnRlZ3JpdHkgY29udGV4dAogICAgICAgICAgICBXaW5kb3dzSWRlbnRpdHkgaWRlbnRpdHkgPSBXaW5kb3dzSWRlbnRpdHkuR2V0Q3VycmVudCgpOwogICAgICAgICAgICBXaW5kb3dzUHJpbmNpcGFsIHByaW5jaXBhbCA9IG5ldyBXaW5kb3dzUHJpbmNpcGFsKGlkZW50aXR5KTsKICAgICAgICAgICAgcmV0dXJuIHByaW5jaXBhbC5Jc0luUm9sZShXaW5kb3dzQnVpbHRJblJvbGUuQWRtaW5pc3RyYXRvcik7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIGJvb2wgSXNMb2NhbEFkbWluKCkKICAgICAgICB7CiAgICAgICAgICAgIC8vIGNoZWNrcyBpZiB0aGUgIlMtMS01LTMyLTU0NCIgaW4gdGhlIGN1cnJlbnQgdG9rZW4gZ3JvdXBzIHNldCwgbWVhbmluZyB0aGUgdXNlciBpcyBhIGxvY2FsIGFkbWluaXN0cmF0b3IKICAgICAgICAgICAgc3RyaW5nW10gU0lEcyA9IEdldFRva2VuR3JvdXBTSURzKCk7CgogICAgICAgICAgICBmb3JlYWNoIChzdHJpbmcgU0lEIGluIFNJRHMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChTSUQgPT0gIlMtMS01LTMyLTU0NCIpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmdbXSBHZXRUb2tlbkdyb3VwU0lEcygpCiAgICAgICAgewogICAgICAgICAgICAvLyBSZXR1cm5zIGFsbCBTSURzIHRoYXQgdGhlIGN1cnJlbnQgdXNlciBpcyBhIHBhcnQgb2YsIHdoZXRoZXIgdGhleSBhcmUgZGlzYWJsZWQgb3Igbm90LgoKICAgICAgICAgICAgLy8gYWRhcHRlZCBhbG1vc3QgZGlyZWN0bHkgZnJvbSBodHRwczovL3N0YWNrb3ZlcmZsb3cuY29tL3F1ZXN0aW9ucy8yMTQ2MTUzL2hvdy10by1nZXQtdGhlLWxvZ29uLXNpZC1pbi1jLXNoYXJwLzIxNDY0MTgjMjE0NjQxOAoKICAgICAgICAgICAgaW50IFRva2VuSW5mTGVuZ3RoID0gMDsKCiAgICAgICAgICAgIC8vIGZpcnN0IGNhbGwgZ2V0cyBsZW5ndGggb2YgVG9rZW5JbmZvcm1hdGlvbgogICAgICAgICAgICBib29sIFJlc3VsdCA9IEdldFRva2VuSW5mb3JtYXRpb24oV2luZG93c0lkZW50aXR5LkdldEN1cnJlbnQoKS5Ub2tlbiwgVE9LRU5fSU5GT1JNQVRJT05fQ0xBU1MuVG9rZW5Hcm91cHMsIEludFB0ci5aZXJvLCBUb2tlbkluZkxlbmd0aCwgb3V0IFRva2VuSW5mTGVuZ3RoKTsKICAgICAgICAgICAgSW50UHRyIFRva2VuSW5mb3JtYXRpb24gPSBNYXJzaGFsLkFsbG9jSEdsb2JhbChUb2tlbkluZkxlbmd0aCk7CiAgICAgICAgICAgIFJlc3VsdCA9IEdldFRva2VuSW5mb3JtYXRpb24oV2luZG93c0lkZW50aXR5LkdldEN1cnJlbnQoKS5Ub2tlbiwgVE9LRU5fSU5GT1JNQVRJT05fQ0xBU1MuVG9rZW5Hcm91cHMsIFRva2VuSW5mb3JtYXRpb24sIFRva2VuSW5mTGVuZ3RoLCBvdXQgVG9rZW5JbmZMZW5ndGgpOwoKICAgICAgICAgICAgaWYgKCFSZXN1bHQpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIE1hcnNoYWwuRnJlZUhHbG9iYWwoVG9rZW5JbmZvcm1hdGlvbik7CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgVE9LRU5fR1JPVVBTIGdyb3VwcyA9IChUT0tFTl9HUk9VUFMpTWFyc2hhbC5QdHJUb1N0cnVjdHVyZShUb2tlbkluZm9ybWF0aW9uLCB0eXBlb2YoVE9LRU5fR1JPVVBTKSk7CiAgICAgICAgICAgIHN0cmluZ1tdIHVzZXJTSURTID0gbmV3IHN0cmluZ1tncm91cHMuR3JvdXBDb3VudF07CiAgICAgICAgICAgIGludCBzaWRBbmRBdHRyU2l6ZSA9IE1hcnNoYWwuU2l6ZU9mKG5ldyBTSURfQU5EX0FUVFJJQlVURVMoKSk7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgZ3JvdXBzLkdyb3VwQ291bnQ7IGkrKykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgU0lEX0FORF9BVFRSSUJVVEVTIHNpZEFuZEF0dHJpYnV0ZXMgPSAoU0lEX0FORF9BVFRSSUJVVEVTKU1hcnNoYWwuUHRyVG9TdHJ1Y3R1cmUoCiAgICAgICAgICAgICAgICAgICAgbmV3IEludFB0cihUb2tlbkluZm9ybWF0aW9uLlRvSW50NjQoKSArIGkgKiBzaWRBbmRBdHRyU2l6ZSArIEludFB0ci5TaXplKSwgdHlwZW9mKFNJRF9BTkRfQVRUUklCVVRFUykpOwoKICAgICAgICAgICAgICAgIEludFB0ciBwc3RyID0gSW50UHRyLlplcm87CiAgICAgICAgICAgICAgICBDb252ZXJ0U2lkVG9TdHJpbmdTaWQoc2lkQW5kQXR0cmlidXRlcy5TaWQsIG91dCBwc3RyKTsKICAgICAgICAgICAgICAgIHVzZXJTSURTW2ldID0gTWFyc2hhbC5QdHJUb1N0cmluZ0F1dG8ocHN0cik7CiAgICAgICAgICAgICAgICBMb2NhbEZyZWUocHN0cik7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE1hcnNoYWwuRnJlZUhHbG9iYWwoVG9rZW5JbmZvcm1hdGlvbik7CiAgICAgICAgICAgIHJldHVybiB1c2VyU0lEUzsKICAgICAgICB9CiAgICB9Cn0K
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Security.Principal;
+using System.Text;
+using static SharpUp.Native.Win32;
+
+namespace SharpUp.Utilities
+{
+    public static class IdentityUtils
+    {
+        public static bool IsHighIntegrity()
+        {
+            // returns true if the current process is running with adminstrative privs in a high integrity context
+            WindowsIdentity identity = WindowsIdentity.GetCurrent();
+            WindowsPrincipal principal = new WindowsPrincipal(identity);
+            return principal.IsInRole(WindowsBuiltInRole.Administrator);
+        }
+
+        public static bool IsLocalAdmin()
+        {
+            // checks if the "S-1-5-32-544" in the current token groups set, meaning the user is a local administrator
+            string[] SIDs = GetTokenGroupSIDs();
+
+            foreach (string SID in SIDs)
+            {
+                if (SID == "S-1-5-32-544")
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        public static string[] GetTokenGroupSIDs()
+        {
+            // Returns all SIDs that the current user is a part of, whether they are disabled or not.
+
+            // adapted almost directly from https://stackoverflow.com/questions/2146153/how-to-get-the-logon-sid-in-c-sharp/2146418#2146418
+
+            int TokenInfLength = 0;
+
+            // first call gets length of TokenInformation
+            bool Result = GetTokenInformation(WindowsIdentity.GetCurrent().Token, TOKEN_INFORMATION_CLASS.TokenGroups, IntPtr.Zero, TokenInfLength, out TokenInfLength);
+            IntPtr TokenInformation = Marshal.AllocHGlobal(TokenInfLength);
+            Result = GetTokenInformation(WindowsIdentity.GetCurrent().Token, TOKEN_INFORMATION_CLASS.TokenGroups, TokenInformation, TokenInfLength, out TokenInfLength);
+
+            if (!Result)
+            {
+                Marshal.FreeHGlobal(TokenInformation);
+                return null;
+            }
+
+            TOKEN_GROUPS groups = (TOKEN_GROUPS)Marshal.PtrToStructure(TokenInformation, typeof(TOKEN_GROUPS));
+            string[] userSIDS = new string[groups.GroupCount];
+            int sidAndAttrSize = Marshal.SizeOf(new SID_AND_ATTRIBUTES());
+            for (int i = 0; i < groups.GroupCount; i++)
+            {
+                SID_AND_ATTRIBUTES sidAndAttributes = (SID_AND_ATTRIBUTES)Marshal.PtrToStructure(
+                    new IntPtr(TokenInformation.ToInt64() + i * sidAndAttrSize + IntPtr.Size), typeof(SID_AND_ATTRIBUTES));
+
+                IntPtr pstr = IntPtr.Zero;
+                ConvertSidToStringSid(sidAndAttributes.Sid, out pstr);
+                userSIDS[i] = Marshal.PtrToStringAuto(pstr);
+                LocalFree(pstr);
+            }
+
+            Marshal.FreeHGlobal(TokenInformation);
+            return userSIDS;
+        }
+    }
+}
