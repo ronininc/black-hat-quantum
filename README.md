@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 225, "HOUSED-IN-PALACE": 32, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 44 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 223, "HOUSED-IN-PALACE": 34, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 46 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -74,7 +74,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Press Blade (PrintSpoofer)](colosseum-d/colosseum-d-019-printspoofer/) — `colosseum-d-019` — PENDING
 - [Ronin Ladder Scout (PrivescCheck)](colosseum-d/colosseum-d-020-privesccheck/) — `colosseum-d-020` — PENDING
 - [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — HOUSED-IN-PALACE
-- [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — PENDING
+- [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — HOUSED-IN-PALACE
 - [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — PENDING
 - [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
 - [Ronin Careful Reaper (SafetyKatz)](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — PENDING
@@ -111,7 +111,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Second-Gate Scout (MFASweep)](colosseum-e/colosseum-e-009-mfasweep/) — `colosseum-e-009` — PENDING
 - [Ronin Sky Scout (SkyArk)](colosseum-e/colosseum-e-010-skyark/) — `colosseum-e-010` — HOUSED-IN-PALACE
 - [Ronin River Standard (Pacu)](colosseum-e/colosseum-e-011-pacu/) — `colosseum-e-011` — PENDING
-- [Ronin Many-Clouds Scout (ScoutSuite)](colosseum-e/colosseum-e-012-scoutsuite/) — `colosseum-e-012` — PENDING
+- [Ronin Many-Clouds Scout (ScoutSuite)](colosseum-e/colosseum-e-012-scoutsuite/) — `colosseum-e-012` — HOUSED-IN-PALACE
 - [Ronin Cloud Hound (CloudFox)](colosseum-e/colosseum-e-013-cloudfox/) — `colosseum-e-013` — PENDING
 - [Ronin Cloud Watchman (Prowler)](colosseum-e/colosseum-e-014-prowler/) — `colosseum-e-014` — PENDING
 - [Ronin Console Gatekeeper (aws_consoler)](colosseum-e/colosseum-e-015-aws-consoler/) — `colosseum-e-015` — HOUSED-IN-PALACE
