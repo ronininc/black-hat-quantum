@@ -3,13 +3,13 @@
 - Ronin name: **Ronin Moat Ferryman**
 - Registry slot: `colosseum-v-017`
 - Wing: `colosseum-v`
-- Upstream: none — no upstream repo
+- Upstream: none — research publications / project of record (see SOURCE.md)
 - Upstream HEAD: —
 - License: license unverified
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 
-Disposition: No source — no canonical upstream repo exists for this entry (verified in the catalog weigh-ins). This room is the registry record.
+Disposition: SOURCED — owner order 2026-12-02 ("these should have a source"): this entry no longer stands source-less. The verified sources of record are in SOURCE.md in this room; where a code repository exists but was not mirrored in this pass, SOURCE.md records the measured reason.
 
-Note: research category (air-gap covert-channel PoCs), no single upstream repo
+Note: SOURCED 2026-12-02 (owner order): lab of record is the Air-Gap Research group, Cyber Security Research Center, Ben-Gurion University of the Negev (Mordechai Guri); publications indexed at cyber.bgu.ac.il/air-gap — the lab publishes papers and demo videos, no public code repo; see SOURCE.md in room.
 
-Snapshot method: upstream HEAD tree via the Git Data API, files byte-identical; full commit history remains at the upstream URL above. Attribution and license files are preserved as-is in this room.
+This room holds the registry record and its verified sources. Attribution is preserved: the sources named are the researchers/projects of record, and any future mirror of their code will carry its upstream license files as-is.
