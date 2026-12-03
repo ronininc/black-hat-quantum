@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 214, "DEFERRED": 1, "HOUSED-IN-PALACE": 45, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 55 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 213, "DEFERRED": 1, "HOUSED-IN-PALACE": 46, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 56 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -318,7 +318,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Trial-House Mason (DetectionLab)](colosseum-u/colosseum-u-001-detectionlab/) — `colosseum-u-001` — PENDING
 - [Ronin Layered Watchman (Security Onion)](colosseum-u/colosseum-u-002-security-onion/) — `colosseum-u-002` — PENDING
 - [Ronin Tower Mason (srsRAN / Open5GS)](colosseum-u/colosseum-u-003-open5gs/) — `colosseum-u-003` — PENDING
-- [Ronin Signal Blade (SigPloit)](colosseum-u/colosseum-u-004-sigploit/) — `colosseum-u-004` — PENDING
+- [Ronin Signal Blade (SigPloit)](colosseum-u/colosseum-u-004-sigploit/) — `colosseum-u-004` — HOUSED-IN-PALACE
 - [Ronin Servant Scout (ROS-PenTesting / ROS2-Security-Tools)](colosseum-u/colosseum-u-005-ros-pentesting-ros2-security-tools/) — `colosseum-u-005` — PENDING
 - [Ronin Grid Mason (GridLAB-D)](colosseum-u/colosseum-u-006-gridlab-d/) — `colosseum-u-006` — PENDING
 
