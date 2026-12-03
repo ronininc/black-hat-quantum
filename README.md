@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 216, "HOUSED-IN-PALACE": 44, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 53 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 214, "DEFERRED": 1, "HOUSED-IN-PALACE": 45, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 55 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -29,7 +29,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Shard Standard (Sliver)](colosseum-a/colosseum-a-004-sliver/) — `colosseum-a-004` — PENDING
 - [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — PENDING
 - [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — PENDING
-- [Ronin Fever Wanderer (Infection Monkey)](colosseum-a/colosseum-a-007-infection-monkey/) — `colosseum-a-007` — PENDING
+- [Ronin Fever Wanderer (Infection Monkey)](colosseum-a/colosseum-a-007-infection-monkey/) — `colosseum-a-007` — DEFERRED
 - [Ronin War Cartographer (ATT&CK Navigator (the map — judges, does not fight))](colosseum-a/colosseum-a-008-att-ck-navigator-the-map-judges-does-not-fight/) — `colosseum-a-008` — PENDING
 
 ## Wing: colosseum-b
@@ -254,7 +254,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Sealed-Name Ferryman (godoh)](colosseum-o/colosseum-o-004-godoh/) — `colosseum-o-004` — HOUSED-IN-PALACE
 - [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — HOUSED-IN-PALACE
 - [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — HOUSED-IN-PALACE
-- [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — PENDING
+- [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — HOUSED-IN-PALACE
 - [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-p
