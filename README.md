@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 218, "HOUSED-IN-PALACE": 39, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 51 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 218, "HOUSED-IN-PALACE": 42, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 51 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -342,9 +342,9 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Registry Diver (RegRipper / samdump2)](colosseum-v/colosseum-v-016-regripper/) — `colosseum-v-016` — PENDING
 - [Ronin Moat Ferryman (air-gap covert-channel PoCs (research))](colosseum-v/colosseum-v-017-air-gap-covert-channel-pocs-research/) — `colosseum-v-017` — SOURCED
 - [Ronin Lamp Watchman (LED/optical PoCs (research))](colosseum-v/colosseum-v-018-led-optical-pocs-research/) — `colosseum-v-018` — SOURCED
-- [Ronin Canvas Diver (GPU memory dump PoCs (research))](colosseum-v/colosseum-v-019-gpu-memory-dump-pocs-research/) — `colosseum-v-019` — SOURCED
-- [Ronin Ward Interpreter (CareLink/Medtronic decoders (lab research))](colosseum-v/colosseum-v-020-carelink-medtronic-decoders-lab-research/) — `colosseum-v-020` — SOURCED
-- [Ronin Quantum-Key Smith (OpenQKD harnesses (category))](colosseum-v/colosseum-v-021-openqkd-harnesses-category/) — `colosseum-v-021` — SOURCED
+- [Ronin Canvas Diver (GPU memory dump PoCs (research))](colosseum-v/colosseum-v-019-gpu-memory-dump-pocs-research/) — `colosseum-v-019` — HOUSED-IN-PALACE
+- [Ronin Ward Interpreter (CareLink/Medtronic decoders (lab research))](colosseum-v/colosseum-v-020-carelink-medtronic-decoders-lab-research/) — `colosseum-v-020` — HOUSED-IN-PALACE
+- [Ronin Quantum-Key Smith (OpenQKD harnesses (category))](colosseum-v/colosseum-v-021-openqkd-harnesses-category/) — `colosseum-v-021` — HOUSED-IN-PALACE
 
 ## Wing: companions
 
