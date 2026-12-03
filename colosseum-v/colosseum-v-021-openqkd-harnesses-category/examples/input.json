@@ -1,0 +1,49 @@
+{
+    "qkd_links":
+  [{
+    "srcNodeId": 1,
+    "dstNodeId": 2,
+    "srcToKmsDistance": 1000,
+    "dstToKmsDistance": 1100,
+    "srcDstDistance": 1000,
+    "keySize": 1024,
+    "keyRate": 5000, 
+    "ppPacketSize":100,
+    "ppRate": 1000,
+    "startTime": 9,
+    "stopTime": 100
+  },
+  {
+    "srcNodeId": 2,
+    "dstNodeId": 3,
+    "srcToKmsDistance": 1000,
+    "dstToKmsDistance": 1100,
+    "srcDstDistance": 1000,
+    "keySize": 1024,
+    "keyRate": 3000, 
+    "ppPacketSize":150,
+    "ppRate": 1500,
+    "startTime": 5,
+    "stopTime": 100
+  }],
+  "etsi_004":
+  [{
+    "srcNodeId": 1,
+    "dstNodeId": 3,
+    "srcToKmsDistance": 135,
+    "dstToKmsDistance": 198,
+    "srcDstDistance": 244,
+    "authenticationType": 1,
+    "encryptionType": 1,
+    "aesLifetime": 10000,
+    "appPacketSize": 100,
+    "appRate": 30000,
+    "keyBufferLengthEncryptionValue": 3,
+    "keyBufferLengthAuthenticationValues": 10,
+    "appHoldTimeValue": 5,
+    "startTime": 50,
+    "stopTime": 70
+  }],
+  "etsi_014":
+  [ ]
+}
