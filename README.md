@@ -7,6 +7,10 @@ The palace map is [tool-registry.json](tool-registry.json).
 
 Status: {"ALREADY": 4, "PENDING": 231, "HOUSED-IN-PALACE": 26, "NO-SOURCE": 6, "OBTAIN-PENDING": 2} — 38 of 269 entries in place.
 
+## Application bootstrap
+
+The application this collection serves is bootstrapped under [app/](app/) — spec of record: [app/BOOTSTRAP.md](app/BOOTSTRAP.md). Open JEV routes, Ollama runs local inference, a lightweight chat interface is the front end, and the AI browser works over the Headscale network.
+
 ## Wing: armor-stages
 
 - [Ghidra binary analysis](armor-stages/binary-analysis/) — `binary-analysis` — PENDING
