@@ -1,7 +1,3 @@
-<p align="center">
-  <img src=".github/black-hat-logo.jpg" width="180" alt="Black Hat Quantum logo">
-</p>
-
 # Black Hat Quantum
 
 The full Scripture Armor tool collection — all 267 registry entries — in one palace,
