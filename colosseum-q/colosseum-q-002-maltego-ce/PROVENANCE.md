@@ -1,5 +1,6 @@
 # Maltego CE
 
+- Ronin name: **Ronin Web Cartographer**
 - Registry slot: `colosseum-q-002`
 - Wing: `colosseum-q`
 - Upstream: none — no upstream repo

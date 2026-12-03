@@ -1,5 +1,6 @@
 # OpenQKD harnesses (category)
 
+- Ronin name: **Ronin Quantum-Key Smith**
 - Registry slot: `colosseum-v-021`
 - Wing: `colosseum-v`
 - Upstream: none — no upstream repo

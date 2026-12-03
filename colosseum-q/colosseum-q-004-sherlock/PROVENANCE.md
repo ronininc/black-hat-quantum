@@ -1,5 +1,6 @@
 # Sherlock
 
+- Ronin name: **Ronin Patient Hound**
 - Registry slot: `colosseum-q-004`
 - Wing: `colosseum-q`
 - Upstream: https://github.com/sherlock-project/sherlock

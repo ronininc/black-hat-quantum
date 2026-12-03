@@ -1,5 +1,6 @@
 # LDAPFragger
 
+- Ronin name: **Ronin Directory Blade**
 - Registry slot: `colosseum-f-015`
 - Wing: `colosseum-f`
 - Upstream: https://github.com/fox-it/LDAPFragger

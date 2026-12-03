@@ -1,5 +1,6 @@
 # fierce
 
+- Ronin name: **Ronin Name Scout**
 - Registry slot: `colosseum-j-012`
 - Wing: `colosseum-j`
 - Upstream: https://github.com/mschwager/fierce

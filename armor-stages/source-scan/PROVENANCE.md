@@ -1,5 +1,6 @@
 # Source scan
 
+- Ronin name: **Ronin Scroll Scout**
 - Registry slot: `source-scan`
 - Wing: `armor-stages`
 - Upstream: none — no upstream repo

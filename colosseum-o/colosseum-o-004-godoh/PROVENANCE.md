@@ -1,5 +1,6 @@
 # godoh
 
+- Ronin name: **Ronin Sealed-Name Ferryman**
 - Registry slot: `colosseum-o-004`
 - Wing: `colosseum-o`
 - Upstream: https://github.com/sensepost/godoh

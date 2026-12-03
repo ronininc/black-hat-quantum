@@ -1,5 +1,6 @@
 # CRXcavator
 
+- Ronin name: **Ronin Extension Examiner**
 - Registry slot: `colosseum-v-011`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/msgpo/crxcavator

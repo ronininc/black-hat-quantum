@@ -1,5 +1,6 @@
 # LinEnum
 
+- Ronin name: **Ronin Field Scout**
 - Registry slot: `colosseum-i-002`
 - Wing: `colosseum-i`
 - Upstream: https://github.com/rebootuser/LinEnum

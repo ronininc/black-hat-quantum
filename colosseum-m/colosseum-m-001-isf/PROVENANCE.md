@@ -1,5 +1,6 @@
 # ISF
 
+- Ronin name: **Ronin Mill Blade**
 - Registry slot: `colosseum-m-001`
 - Wing: `colosseum-m`
 - Upstream: https://github.com/dark-lbp/isf

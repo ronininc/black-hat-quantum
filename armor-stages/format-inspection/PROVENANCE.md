@@ -1,5 +1,6 @@
 # Format inspection
 
+- Ronin name: **Ronin Threshold Examiner**
 - Registry slot: `format-inspection`
 - Wing: `armor-stages`
 - Upstream: none — no upstream repo

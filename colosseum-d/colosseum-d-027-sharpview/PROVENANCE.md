@@ -1,5 +1,6 @@
 # SharpView
 
+- Ronin name: **Ronin Lens Scout**
 - Registry slot: `colosseum-d-027`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/tevora-threat/SharpView

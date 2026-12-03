@@ -1,5 +1,6 @@
 # GPU memory dump PoCs (research)
 
+- Ronin name: **Ronin Canvas Diver**
 - Registry slot: `colosseum-v-019`
 - Wing: `colosseum-v`
 - Upstream: none — no upstream repo

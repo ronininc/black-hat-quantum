@@ -1,5 +1,6 @@
 # Sandbox execution pass
 
+- Ronin name: **Ronin Pit Trialmaster**
 - Registry slot: `execution-pass`
 - Wing: `armor-stages`
 - Upstream: none — no upstream repo

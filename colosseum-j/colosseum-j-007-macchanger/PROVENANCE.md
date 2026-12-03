@@ -1,5 +1,6 @@
 # macchanger
 
+- Ronin name: **Ronin Face Veiler**
 - Registry slot: `colosseum-j-007`
 - Wing: `colosseum-j`
 - Upstream: https://github.com/alobbs/macchanger

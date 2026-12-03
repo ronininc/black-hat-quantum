@@ -1,5 +1,6 @@
 # deepce
 
+- Ronin name: **Ronin Deep-Crate Scout**
 - Registry slot: `colosseum-h-004`
 - Wing: `colosseum-h`
 - Upstream: https://github.com/stealthcopter/deepce

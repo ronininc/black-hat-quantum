@@ -1,5 +1,6 @@
 # LED/optical PoCs (research)
 
+- Ronin name: **Ronin Lamp Watchman**
 - Registry slot: `colosseum-v-018`
 - Wing: `colosseum-v`
 - Upstream: none — no upstream repo

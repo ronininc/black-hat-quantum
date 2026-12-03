@@ -1,5 +1,6 @@
 # Confused
 
+- Ronin name: **Ronin Namesake Blade**
 - Registry slot: `colosseum-g-004`
 - Wing: `colosseum-g`
 - Upstream: https://github.com/visma-prodsec/confused

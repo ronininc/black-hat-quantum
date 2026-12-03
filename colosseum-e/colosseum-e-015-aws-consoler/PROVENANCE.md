@@ -1,5 +1,6 @@
 # aws_consoler
 
+- Ronin name: **Ronin Console Gatekeeper**
 - Registry slot: `colosseum-e-015`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/NetSPI/aws_consoler

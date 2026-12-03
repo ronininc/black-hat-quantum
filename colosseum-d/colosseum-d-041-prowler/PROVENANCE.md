@@ -1,5 +1,6 @@
 # NamedPipeProwler
 
+- Ronin name: **Ronin Deep-Pipe Scout**
 - Registry slot: `colosseum-d-041`
 - Wing: `colosseum-d`
 - Upstream: none — no upstream repo

@@ -1,5 +1,6 @@
 # JuicyPotatoNG
 
+- Ronin name: **Ronin Token Blade**
 - Registry slot: `colosseum-d-018`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/antonioCoco/JuicyPotatoNG

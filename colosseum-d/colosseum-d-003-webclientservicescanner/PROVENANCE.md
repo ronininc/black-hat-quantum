@@ -1,5 +1,6 @@
 # WebClientServiceScanner
 
+- Ronin name: **Ronin Webroad Scout**
 - Registry slot: `colosseum-d-003`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/Hackndo/WebclientServiceScanner

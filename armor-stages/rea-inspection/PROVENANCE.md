@@ -1,5 +1,6 @@
 # REA inspection
 
+- Ronin name: **Ronin Patient Dismantler**
 - Registry slot: `rea-inspection`
 - Wing: `armor-stages`
 - Upstream: none — no upstream repo

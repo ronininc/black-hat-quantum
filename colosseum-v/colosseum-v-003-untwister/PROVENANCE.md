@@ -1,5 +1,6 @@
 # Untwister
 
+- Ronin name: **Ronin Dice Locksmith**
 - Registry slot: `colosseum-v-003`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/altf4/untwister

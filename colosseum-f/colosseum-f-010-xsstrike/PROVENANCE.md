@@ -1,5 +1,6 @@
 # XSStrike
 
+- Ronin name: **Ronin Script Blade**
 - Registry slot: `colosseum-f-010`
 - Wing: `colosseum-f`
 - Upstream: https://github.com/s0md3v/XSStrike

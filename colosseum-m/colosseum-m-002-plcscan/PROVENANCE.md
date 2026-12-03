@@ -1,5 +1,6 @@
 # PLCScan
 
+- Ronin name: **Ronin Mill Scout**
 - Registry slot: `colosseum-m-002`
 - Wing: `colosseum-m`
 - Upstream: https://github.com/meeas/plcscan

@@ -1,5 +1,6 @@
 # air-gap covert-channel PoCs (research)
 
+- Ronin name: **Ronin Moat Ferryman**
 - Registry slot: `colosseum-v-017`
 - Wing: `colosseum-v`
 - Upstream: none — no upstream repo

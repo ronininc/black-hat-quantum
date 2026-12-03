@@ -1,5 +1,6 @@
 # SwiftBelt
 
+- Ronin name: **Ronin Orchard Smith**
 - Registry slot: `colosseum-i-008`
 - Wing: `colosseum-i`
 - Upstream: https://github.com/cedowens/SwiftBelt

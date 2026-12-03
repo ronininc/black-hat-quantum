@@ -1,5 +1,6 @@
 # Invoke-Obfuscation
 
+- Ronin name: **Ronin Script Veiler**
 - Registry slot: `colosseum-d-029`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/danielbohannon/Invoke-Obfuscation

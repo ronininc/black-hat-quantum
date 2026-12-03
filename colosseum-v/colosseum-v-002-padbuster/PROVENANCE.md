@@ -1,5 +1,6 @@
 # PadBuster
 
+- Ronin name: **Ronin Padding Locksmith**
 - Registry slot: `colosseum-v-002`
 - Wing: `colosseum-v`
 - Upstream: https://github.com/strozfriedberg/PadBuster

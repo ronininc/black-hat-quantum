@@ -1,5 +1,6 @@
 # kube-hunter
 
+- Ronin name: **Ronin Harbor Huntsman**
 - Registry slot: `colosseum-h-003`
 - Wing: `colosseum-h`
 - Upstream: https://github.com/aquasecurity/kube-hunter

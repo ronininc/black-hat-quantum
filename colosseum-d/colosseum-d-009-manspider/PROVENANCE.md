@@ -1,5 +1,6 @@
 # MANSPIDER
 
+- Ronin name: **Ronin Wide-Web Harvester**
 - Registry slot: `colosseum-d-009`
 - Wing: `colosseum-d`
 - Upstream: https://github.com/blacklanternsecurity/MANSPIDER

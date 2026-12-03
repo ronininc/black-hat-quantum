@@ -1,5 +1,6 @@
 # CareLink/Medtronic decoders (lab research)
 
+- Ronin name: **Ronin Ward Interpreter**
 - Registry slot: `colosseum-v-020`
 - Wing: `colosseum-v`
 - Upstream: none — no upstream repo

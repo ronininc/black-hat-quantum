@@ -1,5 +1,6 @@
 # PKINITtools
 
+- Ronin name: **Ronin Dawn Gatekeeper**
 - Registry slot: `colosseum-c-008`
 - Wing: `colosseum-c`
 - Upstream: https://github.com/dirkjanm/PKINITtools

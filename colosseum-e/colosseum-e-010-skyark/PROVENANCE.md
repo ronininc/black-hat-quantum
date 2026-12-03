@@ -1,5 +1,6 @@
 # SkyArk
 
+- Ronin name: **Ronin Sky Scout**
 - Registry slot: `colosseum-e-010`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/cyberark/SkyArk

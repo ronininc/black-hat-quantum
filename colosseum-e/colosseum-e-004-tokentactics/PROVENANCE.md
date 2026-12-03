@@ -1,5 +1,6 @@
 # TokenTactics
 
+- Ronin name: **Ronin Token Gatekeeper**
 - Registry slot: `colosseum-e-004`
 - Wing: `colosseum-e`
 - Upstream: https://github.com/rvrsh3ll/TokenTactics

@@ -1,5 +1,6 @@
 # Hak5 (Rubber Ducky / Bash Bunny)
 
+- Ronin name: **Ronin Keystroke Blade**
 - Registry slot: `colosseum-t-009`
 - Wing: `colosseum-t`
 - Upstream: https://github.com/davidbombal/hak5

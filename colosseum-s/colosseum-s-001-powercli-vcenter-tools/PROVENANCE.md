@@ -1,5 +1,6 @@
 # PowerCLI / vCenter tools
 
+- Ronin name: **Ronin Herd Shepherd**
 - Registry slot: `colosseum-s-001`
 - Wing: `colosseum-s`
 - Upstream: none — no upstream repo
