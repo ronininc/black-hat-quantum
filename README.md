@@ -5,7 +5,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "CLOSED": 2} — 28 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 231, "HOUSED-IN-PALACE": 26, "NO-SOURCE": 6, "OBTAIN-PENDING": 2} — 38 of 269 entries in place.
 
 ## Wing: armor-stages
 
@@ -55,7 +55,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 - [LAPSToolkit / pyLAPS](colosseum-d/colosseum-d-006-pylaps/) — `colosseum-d-006` — PENDING
 - [PowerUpSQL / MSSQLPwner](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — PENDING
 - [Snaffler](colosseum-d/colosseum-d-008-snaffler/) — `colosseum-d-008` — PENDING
-- [MANSPIDER](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — PENDING
+- [MANSPIDER](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — HOUSED-IN-PALACE
 - [PowerView](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — PENDING
 - [BloodyAD](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — PENDING
 - [SharpGPOAbuse / pyGPOAbuse](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — PENDING
@@ -73,9 +73,9 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 - [lsassy](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
 - [SafetyKatz](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — PENDING
 - [Seatbelt](colosseum-d/colosseum-d-026-seatbelt/) — `colosseum-d-026` — PENDING
-- [SharpView](colosseum-d/colosseum-d-027-sharpview/) — `colosseum-d-027` — PENDING
+- [SharpView](colosseum-d/colosseum-d-027-sharpview/) — `colosseum-d-027` — HOUSED-IN-PALACE
 - [SysWhispers3](colosseum-d/colosseum-d-028-syswhispers3/) — `colosseum-d-028` — PENDING
-- [Invoke-Obfuscation](colosseum-d/colosseum-d-029-invoke-obfuscation/) — `colosseum-d-029` — PENDING
+- [Invoke-Obfuscation](colosseum-d/colosseum-d-029-invoke-obfuscation/) — `colosseum-d-029` — HOUSED-IN-PALACE
 - [Chameleon](colosseum-d/colosseum-d-030-chameleon/) — `colosseum-d-030` — PENDING
 - [SharpUnhooker](colosseum-d/colosseum-d-031-sharpunhooker/) — `colosseum-d-031` — PENDING
 - [Perun's Fart](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — PENDING
@@ -103,7 +103,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 - [MAAD-AF](colosseum-e/colosseum-e-007-maad-af/) — `colosseum-e-007` — PENDING
 - [o365spray](colosseum-e/colosseum-e-008-o365spray/) — `colosseum-e-008` — PENDING
 - [MFASweep](colosseum-e/colosseum-e-009-mfasweep/) — `colosseum-e-009` — PENDING
-- [SkyArk](colosseum-e/colosseum-e-010-skyark/) — `colosseum-e-010` — PENDING
+- [SkyArk](colosseum-e/colosseum-e-010-skyark/) — `colosseum-e-010` — HOUSED-IN-PALACE
 - [Pacu](colosseum-e/colosseum-e-011-pacu/) — `colosseum-e-011` — PENDING
 - [ScoutSuite](colosseum-e/colosseum-e-012-scoutsuite/) — `colosseum-e-012` — PENDING
 - [CloudFox](colosseum-e/colosseum-e-013-cloudfox/) — `colosseum-e-013` — PENDING
@@ -163,7 +163,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 
 - [Peirates](colosseum-h/colosseum-h-001-peirates/) — `colosseum-h-001` — PENDING
 - [CDK](colosseum-h/colosseum-h-002-cdk/) — `colosseum-h-002` — PENDING
-- [kube-hunter](colosseum-h/colosseum-h-003-kube-hunter/) — `colosseum-h-003` — PENDING
+- [kube-hunter](colosseum-h/colosseum-h-003-kube-hunter/) — `colosseum-h-003` — HOUSED-IN-PALACE
 - [deepce](colosseum-h/colosseum-h-004-deepce/) — `colosseum-h-004` — HOUSED-IN-PALACE
 - [CDK-Zero / amicontained](colosseum-h/colosseum-h-005-cdk/) — `colosseum-h-005` — PENDING
 - [trivy-operator](colosseum-h/colosseum-h-006-trivy-operator/) — `colosseum-h-006` — PENDING
@@ -184,7 +184,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 - [Traitor](colosseum-i/colosseum-i-005-traitor/) — `colosseum-i-005` — PENDING
 - [Sudomy / Sudo_Killer](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — PENDING
 - [Chainbreaker](colosseum-i/colosseum-i-007-chainbreaker/) — `colosseum-i-007` — PENDING
-- [SwiftBelt](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — PENDING
+- [SwiftBelt](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — HOUSED-IN-PALACE
 - [LaZagne](colosseum-i/colosseum-i-009-lazagne/) — `colosseum-i-009` — PENDING
 - [HackBrowserData / SharpChromium](colosseum-i/colosseum-i-010-hackbrowserdata/) — `colosseum-i-010` — PENDING
 - [KeeThief / KeeFarce](colosseum-i/colosseum-i-011-keethief-keefarce/) — `colosseum-i-011` — PENDING
@@ -201,7 +201,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 - [Yersinia](colosseum-j/colosseum-j-004-yersinia/) — `colosseum-j-004` — PENDING
 - [bettercap](colosseum-j/colosseum-j-005-bettercap/) — `colosseum-j-005` — PENDING
 - [Ettercap](colosseum-j/colosseum-j-006-bettercap/) — `colosseum-j-006` — PENDING
-- [macchanger](colosseum-j/colosseum-j-007-macchanger/) — `colosseum-j-007` — PENDING
+- [macchanger](colosseum-j/colosseum-j-007-macchanger/) — `colosseum-j-007` — HOUSED-IN-PALACE
 - [Scapy (infrastructure)](colosseum-j/colosseum-j-008-scapy-infrastructure/) — `colosseum-j-008` — PENDING
 - [ike-scan](colosseum-j/colosseum-j-009-ike-scan/) — `colosseum-j-009` — PENDING
 - [SNMPwn / onesixtyone](colosseum-j/colosseum-j-010-onesixtyone/) — `colosseum-j-010` — PENDING
@@ -235,7 +235,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 
 ## Wing: colosseum-m
 
-- [ISF](colosseum-m/colosseum-m-001-isf/) — `colosseum-m-001` — PENDING
+- [ISF](colosseum-m/colosseum-m-001-isf/) — `colosseum-m-001` — HOUSED-IN-PALACE
 - [PLCScan](colosseum-m/colosseum-m-002-plcscan/) — `colosseum-m-002` — HOUSED-IN-PALACE
 - [BAC0](colosseum-m/colosseum-m-003-bac0/) — `colosseum-m-003` — PENDING
 - [KNXmap](colosseum-m/colosseum-m-004-knxmap/) — `colosseum-m-004` — PENDING
@@ -260,9 +260,9 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 ## Wing: colosseum-q
 
 - [SpiderFoot](colosseum-q/colosseum-q-001-spiderfoot/) — `colosseum-q-001` — PENDING
-- [Maltego CE](colosseum-q/colosseum-q-002-maltego-ce/) — `colosseum-q-002` — CLOSED
+- [Maltego CE](colosseum-q/colosseum-q-002-maltego-ce/) — `colosseum-q-002` — OBTAIN-PENDING
 - [Maigret](colosseum-q/colosseum-q-003-maigret/) — `colosseum-q-003` — PENDING
-- [Sherlock](colosseum-q/colosseum-q-004-sherlock/) — `colosseum-q-004` — PENDING
+- [Sherlock](colosseum-q/colosseum-q-004-sherlock/) — `colosseum-q-004` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-r
 
@@ -275,7 +275,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 
 ## Wing: colosseum-s
 
-- [PowerCLI / vCenter tools](colosseum-s/colosseum-s-001-powercli-vcenter-tools/) — `colosseum-s-001` — CLOSED
+- [PowerCLI / vCenter tools](colosseum-s/colosseum-s-001-powercli-vcenter-tools/) — `colosseum-s-001` — OBTAIN-PENDING
 - [ipmitool / BMC audit scripts](colosseum-s/colosseum-s-002-ipmitool/) — `colosseum-s-002` — PENDING
 - [PRET](colosseum-s/colosseum-s-003-pret/) — `colosseum-s-003` — PENDING
 - [SIPVicious](colosseum-s/colosseum-s-004-sipvicious/) — `colosseum-s-004` — PENDING
@@ -320,7 +320,7 @@ Status: {"ALREADY": 4, "PENDING": 241, "HOUSED-IN-PALACE": 16, "NO-SOURCE": 6, "
 
 - [RsaCtfTool](colosseum-v/colosseum-v-001-rsactftool/) — `colosseum-v-001` — PENDING
 - [PadBuster](colosseum-v/colosseum-v-002-padbuster/) — `colosseum-v-002` — HOUSED-IN-PALACE
-- [Untwister](colosseum-v/colosseum-v-003-untwister/) — `colosseum-v-003` — PENDING
+- [Untwister](colosseum-v/colosseum-v-003-untwister/) — `colosseum-v-003` — HOUSED-IN-PALACE
 - [Z3 (infrastructure)](colosseum-v/colosseum-v-004-z3-infrastructure/) — `colosseum-v-004` — PENDING
 - [OQS-OpenSSL](colosseum-v/colosseum-v-005-oqs-openssl/) — `colosseum-v-005` — PENDING
 - [CHIPSEC](colosseum-v/colosseum-v-006-chipsec/) — `colosseum-v-006` — PENDING
