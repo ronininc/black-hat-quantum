@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 231, "HOUSED-IN-PALACE": 26, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 38 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 230, "HOUSED-IN-PALACE": 27, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 39 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -73,7 +73,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Token Blade (JuicyPotatoNG)](colosseum-d/colosseum-d-018-juicypotatong/) — `colosseum-d-018` — HOUSED-IN-PALACE
 - [Ronin Press Blade (PrintSpoofer)](colosseum-d/colosseum-d-019-printspoofer/) — `colosseum-d-019` — PENDING
 - [Ronin Ladder Scout (PrivescCheck)](colosseum-d/colosseum-d-020-privesccheck/) — `colosseum-d-020` — PENDING
-- [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — PENDING
+- [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — HOUSED-IN-PALACE
 - [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — PENDING
 - [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — PENDING
 - [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
