@@ -8,8 +8,8 @@
 - License: Apache-2.0
 - Housed: 2026-12-02 (Black Hat Quantum palace, ronininc/black-hat-quantum)
 
-Disposition: SOURCED — owner order 2026-12-02 ("these should have a source"): this entry no longer stands source-less. The verified sources of record are in SOURCE.md in this room; where a code repository exists but was not mirrored in this pass, SOURCE.md records the measured reason.
+Note: HOUSED 2026-12-02 (batched pass): full mirror of Trail of Bits' LeftoverLocals PoC release (CVE-2023-4969) at the recorded HEAD, verified byte-complete by blob-SHA comparison against the upstream tree. Sources of record in SOURCE.md.
 
-Note: SOURCED 2026-12-02 (owner order): canonical code is Trail of Bits' LeftoverLocals PoC release (CVE-2023-4969); its 295-file tree exceeded the remaining governor hour budget at sourcing time, so the room holds the source record — mirror on a later pass; see SOURCE.md.
+Files in this room: 295 (upstream HEAD tree, byte-identical).
 
-This room holds the registry record and its verified sources. Attribution is preserved: the sources named are the researchers/projects of record, and any future mirror of their code will carry its upstream license files as-is.
+Snapshot method: upstream HEAD tree via the Git Data API, files byte-identical; full commit history remains at the upstream URL above. Attribution and license files are preserved as-is in this room.
