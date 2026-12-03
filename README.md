@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 221, "HOUSED-IN-PALACE": 36, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 48 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 218, "HOUSED-IN-PALACE": 39, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 5} — 51 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -89,7 +89,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — PENDING
 - [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — PENDING
 - [Ronin Rear Blade (Backstab)](colosseum-d/colosseum-d-036-backstab/) — `colosseum-d-036` — PENDING
-- [Ronin Ledger Smith (Terminus)](colosseum-d/colosseum-d-037-terminus/) — `colosseum-d-037` — PENDING
+- [Ronin Ledger Smith (Terminus)](colosseum-d/colosseum-d-037-terminus/) — `colosseum-d-037` — HOUSED-IN-PALACE
 - [Ronin Doorway Scout (Spartacus)](colosseum-d/colosseum-d-038-art/) — `colosseum-d-038` — PENDING
 - [Ronin Quiet Thief (Robber)](colosseum-d/colosseum-d-039-robber/) — `colosseum-d-039` — PENDING
 - [Ronin Pipe Scout (PipeViewer)](colosseum-d/colosseum-d-040-pipeviewer/) — `colosseum-d-040` — PENDING
@@ -253,7 +253,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Name-Road Ferryman (dnscat2)](colosseum-o/colosseum-o-003-dnscat2/) — `colosseum-o-003` — PENDING
 - [Ronin Sealed-Name Ferryman (godoh)](colosseum-o/colosseum-o-004-godoh/) — `colosseum-o-004` — HOUSED-IN-PALACE
 - [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — HOUSED-IN-PALACE
-- [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — PENDING
+- [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — HOUSED-IN-PALACE
 - [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — PENDING
 - [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — PENDING
 
@@ -333,7 +333,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Honey Scout (Honeyscanner)](colosseum-v/colosseum-v-007-honeyscanner/) — `colosseum-v-007` — PENDING
 - [Ronin Contract Examiner (Slither)](colosseum-v/colosseum-v-008-slither/) — `colosseum-v-008` — PENDING
 - [Ronin Contract Smith (Foundry)](colosseum-v/colosseum-v-009-foundry/) — `colosseum-v-009` — PENDING
-- [Ronin Deep Contract Examiner (Mythril)](colosseum-v/colosseum-v-010-mythril/) — `colosseum-v-010` — PENDING
+- [Ronin Deep Contract Examiner (Mythril)](colosseum-v/colosseum-v-010-mythril/) — `colosseum-v-010` — HOUSED-IN-PALACE
 - [Ronin Extension Examiner (CRXcavator)](colosseum-v/colosseum-v-011-crxcavator/) — `colosseum-v-011` — HOUSED-IN-PALACE
 - [Ronin Extension Anatomist (ExtAnalysis)](colosseum-v/colosseum-v-012-extanalysis/) — `colosseum-v-012` — PENDING
 - [Ronin Assembly Dismantler (dnSpyEx / ILSpy)](colosseum-v/colosseum-v-013-dnspyex/) — `colosseum-v-013` — PENDING
