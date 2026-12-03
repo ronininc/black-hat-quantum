@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 218, "HOUSED-IN-PALACE": 42, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 51 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 217, "HOUSED-IN-PALACE": 43, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 52 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -335,7 +335,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Contract Smith (Foundry)](colosseum-v/colosseum-v-009-foundry/) — `colosseum-v-009` — PENDING
 - [Ronin Deep Contract Examiner (Mythril)](colosseum-v/colosseum-v-010-mythril/) — `colosseum-v-010` — HOUSED-IN-PALACE
 - [Ronin Extension Examiner (CRXcavator)](colosseum-v/colosseum-v-011-crxcavator/) — `colosseum-v-011` — HOUSED-IN-PALACE
-- [Ronin Extension Anatomist (ExtAnalysis)](colosseum-v/colosseum-v-012-extanalysis/) — `colosseum-v-012` — PENDING
+- [Ronin Extension Anatomist (ExtAnalysis)](colosseum-v/colosseum-v-012-extanalysis/) — `colosseum-v-012` — HOUSED-IN-PALACE
 - [Ronin Assembly Dismantler (dnSpyEx / ILSpy)](colosseum-v/colosseum-v-013-dnspyex/) — `colosseum-v-013` — PENDING
 - [Ronin Bundle Smith (asar)](colosseum-v/colosseum-v-014-asar/) — `colosseum-v-014` — PENDING
 - [Ronin Memory Diver (Volatility 3)](colosseum-v/colosseum-v-015-volatility3/) — `colosseum-v-015` — PENDING
