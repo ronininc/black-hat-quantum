@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 217, "HOUSED-IN-PALACE": 43, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 52 of 269 entries in place.
+Status: {"ALREADY": 4, "PENDING": 216, "HOUSED-IN-PALACE": 44, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 53 of 269 entries in place.
 
 ## Application bootstrap
 
@@ -255,7 +255,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — HOUSED-IN-PALACE
 - [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — HOUSED-IN-PALACE
 - [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — PENDING
-- [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — PENDING
+- [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-p
 
