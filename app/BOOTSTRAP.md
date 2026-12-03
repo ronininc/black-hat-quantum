@@ -45,6 +45,14 @@ library this bootstrap draws on. Each room carries its PROVENANCE.md
 card (upstream, HEAD, license); the palace map is
 [tool-registry.json](../tool-registry.json).
 
+## Target hardware — standalone, on small hardware
+
+The application is standalone and runs on small hardware —
+cyberdeck-class devices. Everything is on-device, with no cloud
+dependency: the chat interface, Open JEV, Ollama's local models,
+and the AI browser all run locally, and the tools are activated
+from the housed collection on the device itself.
+
 ## Status
 
 Bootstrap of record, 2026-12-02. This section specifies the
