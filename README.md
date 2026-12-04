@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 62, "PENDING": 190, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 80 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 65, "PENDING": 187, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 83 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -57,9 +57,9 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Gate Summoner (Coercer (PetitPotam / DFSCoerce / ShadowCoerce))](colosseum-d/colosseum-d-002-coercer/) — `colosseum-d-002` — HOUSED-IN-PALACE
 - [Ronin Webroad Scout (WebClientServiceScanner)](colosseum-d/colosseum-d-003-webclientservicescanner/) — `colosseum-d-003` — HOUSED-IN-PALACE
 - [Ronin Vault Reaper (DonPAPI)](colosseum-d/colosseum-d-004-donpapi/) — `colosseum-d-004` — HOUSED-IN-PALACE
-- [Ronin Service Reaper (gMSADumper)](colosseum-d/colosseum-d-005-gmsadumper/) — `colosseum-d-005` — PENDING
-- [Ronin Steward Keykeeper (LAPSToolkit / pyLAPS)](colosseum-d/colosseum-d-006-pylaps/) — `colosseum-d-006` — PENDING
-- [Ronin Storehouse Blade (PowerUpSQL / MSSQLPwner)](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — PENDING
+- [Ronin Service Reaper (gMSADumper)](colosseum-d/colosseum-d-005-gmsadumper/) — `colosseum-d-005` — HOUSED-IN-PALACE
+- [Ronin Steward Keykeeper (LAPSToolkit / pyLAPS)](colosseum-d/colosseum-d-006-pylaps/) — `colosseum-d-006` — HOUSED-IN-PALACE
+- [Ronin Storehouse Blade (PowerUpSQL / MSSQLPwner)](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — HOUSED-IN-PALACE
 - [Ronin Share Harvester (Snaffler)](colosseum-d/colosseum-d-008-snaffler/) — `colosseum-d-008` — PENDING
 - [Ronin Wide-Web Harvester (MANSPIDER)](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — HOUSED-IN-PALACE
 - [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — HOUSED-IN-PALACE
