@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 56, "PENDING": 196, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 74 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 62, "PENDING": 190, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 80 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -46,17 +46,17 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Seal Gatekeeper (Certipy)](colosseum-c/colosseum-c-003-certipy/) — `colosseum-c-003` — HOUSED-IN-PALACE
 - [Ronin Ticket Gatekeeper (Rubeus)](colosseum-c/colosseum-c-004-rubeus/) — `colosseum-c-004` — HOUSED-IN-PALACE
 - [Ronin Relay Blade (KrbRelayUp)](colosseum-c/colosseum-c-005-krbrelayup/) — `colosseum-c-005` — HOUSED-IN-PALACE
-- [Ronin Relay Smith (krbrelayx)](colosseum-c/colosseum-c-006-krbrelayx/) — `colosseum-c-006` — PENDING
-- [Ronin Seal Forger (ForgeCert)](colosseum-c/colosseum-c-007-forgecert/) — `colosseum-c-007` — PENDING
+- [Ronin Relay Smith (krbrelayx)](colosseum-c/colosseum-c-006-krbrelayx/) — `colosseum-c-006` — HOUSED-IN-PALACE
+- [Ronin Seal Forger (ForgeCert)](colosseum-c/colosseum-c-007-forgecert/) — `colosseum-c-007` — HOUSED-IN-PALACE
 - [Ronin Dawn Gatekeeper (PKINITtools)](colosseum-c/colosseum-c-008-pkinittools/) — `colosseum-c-008` — HOUSED-IN-PALACE
-- [Ronin Shadow Keykeeper (Whisker / pywhisker)](colosseum-c/colosseum-c-009-pywhisker/) — `colosseum-c-009` — PENDING
+- [Ronin Shadow Keykeeper (Whisker / pywhisker)](colosseum-c/colosseum-c-009-pywhisker/) — `colosseum-c-009` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-d
 
-- [Ronin Sixth-Road Ferryman (mitm6)](colosseum-d/colosseum-d-001-mitm6/) — `colosseum-d-001` — PENDING
-- [Ronin Gate Summoner (Coercer (PetitPotam / DFSCoerce / ShadowCoerce))](colosseum-d/colosseum-d-002-coercer/) — `colosseum-d-002` — PENDING
+- [Ronin Sixth-Road Ferryman (mitm6)](colosseum-d/colosseum-d-001-mitm6/) — `colosseum-d-001` — HOUSED-IN-PALACE
+- [Ronin Gate Summoner (Coercer (PetitPotam / DFSCoerce / ShadowCoerce))](colosseum-d/colosseum-d-002-coercer/) — `colosseum-d-002` — HOUSED-IN-PALACE
 - [Ronin Webroad Scout (WebClientServiceScanner)](colosseum-d/colosseum-d-003-webclientservicescanner/) — `colosseum-d-003` — HOUSED-IN-PALACE
-- [Ronin Vault Reaper (DonPAPI)](colosseum-d/colosseum-d-004-donpapi/) — `colosseum-d-004` — PENDING
+- [Ronin Vault Reaper (DonPAPI)](colosseum-d/colosseum-d-004-donpapi/) — `colosseum-d-004` — HOUSED-IN-PALACE
 - [Ronin Service Reaper (gMSADumper)](colosseum-d/colosseum-d-005-gmsadumper/) — `colosseum-d-005` — PENDING
 - [Ronin Steward Keykeeper (LAPSToolkit / pyLAPS)](colosseum-d/colosseum-d-006-pylaps/) — `colosseum-d-006` — PENDING
 - [Ronin Storehouse Blade (PowerUpSQL / MSSQLPwner)](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — PENDING
