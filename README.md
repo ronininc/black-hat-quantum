@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 11, "HOUSED-IN-PALACE": 140, "NO-SOURCE": 1, "PENDING": 110, "OBTAIN-PENDING": 2, "SOURCED": 2} — 160 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 11, "HOUSED-IN-PALACE": 144, "NO-SOURCE": 1, "PENDING": 106, "OBTAIN-PENDING": 2, "SOURCED": 2} — 164 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -167,12 +167,12 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 ## Wing: colosseum-h
 
-- [Ronin Harbor Blade (Peirates)](colosseum-h/colosseum-h-001-peirates/) — `colosseum-h-001` — PENDING
-- [Ronin Crate Smith (CDK)](colosseum-h/colosseum-h-002-cdk/) — `colosseum-h-002` — PENDING
+- [Ronin Harbor Blade (Peirates)](colosseum-h/colosseum-h-001-peirates/) — `colosseum-h-001` — HOUSED-IN-PALACE
+- [Ronin Crate Smith (CDK)](colosseum-h/colosseum-h-002-cdk/) — `colosseum-h-002` — HOUSED-IN-PALACE
 - [Ronin Harbor Huntsman (kube-hunter)](colosseum-h/colosseum-h-003-kube-hunter/) — `colosseum-h-003` — HOUSED-IN-PALACE
 - [Ronin Deep-Crate Scout (deepce)](colosseum-h/colosseum-h-004-deepce/) — `colosseum-h-004` — HOUSED-IN-PALACE
-- [Ronin Crate Watchman (CDK-Zero / amicontained)](colosseum-h/colosseum-h-005-cdk/) — `colosseum-h-005` — PENDING
-- [Ronin Harbor Watchman (trivy-operator)](colosseum-h/colosseum-h-006-trivy-operator/) — `colosseum-h-006` — PENDING
+- [Ronin Crate Watchman (CDK-Zero / amicontained)](colosseum-h/colosseum-h-005-cdk/) — `colosseum-h-005` — HOUSED-IN-PALACE
+- [Ronin Harbor Watchman (trivy-operator)](colosseum-h/colosseum-h-006-trivy-operator/) — `colosseum-h-006` — HOUSED-IN-PALACE
 - [Ronin Cluster Watchman (Kubescape)](colosseum-h/colosseum-h-007-kubescape/) — `colosseum-h-007` — PENDING
 - [Ronin Registry Ferryman (ORAS)](colosseum-h/colosseum-h-008-oras/) — `colosseum-h-008` — PENDING
 - [Ronin Image Smith (crane)](colosseum-h/colosseum-h-009-crane/) — `colosseum-h-009` — PENDING
