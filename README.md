@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 13, "HOUSED-IN-PALACE": 150, "NO-SOURCE": 1, "PENDING": 98, "OBTAIN-PENDING": 2, "SOURCED": 2} — 172 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 13, "HOUSED-IN-PALACE": 153, "NO-SOURCE": 1, "PENDING": 95, "OBTAIN-PENDING": 2, "SOURCED": 2} — 175 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -185,10 +185,10 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 - [Ronin Whole-Estate Scout (PEASS-ng)](colosseum-i/colosseum-i-001-peass-ng/) — `colosseum-i-001` — HOUSED-IN-PALACE
 - [Ronin Field Scout (LinEnum)](colosseum-i/colosseum-i-002-linenum/) — `colosseum-i-002` — HOUSED-IN-PALACE
-- [Ronin Smart Field Scout (LSE)](colosseum-i/colosseum-i-003-marshalsec/) — `colosseum-i-003` — PENDING
-- [Ronin Patient Watchman (pspy)](colosseum-i/colosseum-i-004-pspy/) — `colosseum-i-004` — PENDING
+- [Ronin Smart Field Scout (LSE)](colosseum-i/colosseum-i-003-marshalsec/) — `colosseum-i-003` — HOUSED-IN-PALACE
+- [Ronin Patient Watchman (pspy)](colosseum-i/colosseum-i-004-pspy/) — `colosseum-i-004` — HOUSED-IN-PALACE
 - [Ronin Inside Blade (Traitor)](colosseum-i/colosseum-i-005-traitor/) — `colosseum-i-005` — HOUSED-IN-PALACE
-- [Ronin Master's-Key Blade (Sudomy / Sudo_Killer)](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — PENDING
+- [Ronin Master's-Key Blade (Sudomy / Sudo_Killer)](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — HOUSED-IN-PALACE
 - [Ronin Chain Locksmith (Chainbreaker)](colosseum-i/colosseum-i-007-chainbreaker/) — `colosseum-i-007` — PENDING
 - [Ronin Orchard Smith (SwiftBelt)](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — HOUSED-IN-PALACE
 - [Ronin Hearth Reaper (LaZagne)](colosseum-i/colosseum-i-009-lazagne/) — `colosseum-i-009` — HOUSED-IN-PALACE
