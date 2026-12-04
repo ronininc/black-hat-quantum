@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 7, "HOUSED-IN-PALACE": 52, "PENDING": 202, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 68 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 56, "PENDING": 196, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 74 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -36,16 +36,16 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 - [Ronin Patient Interrogator (PyRIT (microsoft/PyRIT — Azure repo archived))](colosseum-b/colosseum-b-001-pyrit/) — `colosseum-b-001` — DEFERRED
 - [Ronin Needle Scout (garak)](colosseum-b/colosseum-b-002-garak/) — `colosseum-b-002` — HOUSED-IN-PALACE
-- [Ronin Siege Smith (ART (Adversarial Robustness Toolbox))](colosseum-b/colosseum-b-003-art/) — `colosseum-b-003` — PENDING
+- [Ronin Siege Smith (ART (Adversarial Robustness Toolbox))](colosseum-b/colosseum-b-003-art/) — `colosseum-b-003` — DEFERRED
 - [Ronin Coin Forger (Counterfit)](colosseum-b/colosseum-b-004-counterfit/) — `colosseum-b-004` — DEFERRED
 
 ## Wing: colosseum-c
 
-- [Ronin Estate Hound (BloodHound (+RustHound))](colosseum-c/colosseum-c-001-bloodhound/) — `colosseum-c-001` — PENDING
-- [Ronin Many-Roads Smith (Impacket)](colosseum-c/colosseum-c-002-impacket/) — `colosseum-c-002` — PENDING
-- [Ronin Seal Gatekeeper (Certipy)](colosseum-c/colosseum-c-003-certipy/) — `colosseum-c-003` — PENDING
-- [Ronin Ticket Gatekeeper (Rubeus)](colosseum-c/colosseum-c-004-rubeus/) — `colosseum-c-004` — PENDING
-- [Ronin Relay Blade (KrbRelayUp)](colosseum-c/colosseum-c-005-krbrelayup/) — `colosseum-c-005` — PENDING
+- [Ronin Estate Hound (BloodHound (+RustHound))](colosseum-c/colosseum-c-001-bloodhound/) — `colosseum-c-001` — DEFERRED
+- [Ronin Many-Roads Smith (Impacket)](colosseum-c/colosseum-c-002-impacket/) — `colosseum-c-002` — HOUSED-IN-PALACE
+- [Ronin Seal Gatekeeper (Certipy)](colosseum-c/colosseum-c-003-certipy/) — `colosseum-c-003` — HOUSED-IN-PALACE
+- [Ronin Ticket Gatekeeper (Rubeus)](colosseum-c/colosseum-c-004-rubeus/) — `colosseum-c-004` — HOUSED-IN-PALACE
+- [Ronin Relay Blade (KrbRelayUp)](colosseum-c/colosseum-c-005-krbrelayup/) — `colosseum-c-005` — HOUSED-IN-PALACE
 - [Ronin Relay Smith (krbrelayx)](colosseum-c/colosseum-c-006-krbrelayx/) — `colosseum-c-006` — PENDING
 - [Ronin Seal Forger (ForgeCert)](colosseum-c/colosseum-c-007-forgecert/) — `colosseum-c-007` — PENDING
 - [Ronin Dawn Gatekeeper (PKINITtools)](colosseum-c/colosseum-c-008-pkinittools/) — `colosseum-c-008` — HOUSED-IN-PALACE
