@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 66, "PENDING": 186, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 84 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 75, "PENDING": 177, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 93 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -63,19 +63,19 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Share Harvester (Snaffler)](colosseum-d/colosseum-d-008-snaffler/) — `colosseum-d-008` — HOUSED-IN-PALACE
 - [Ronin Wide-Web Harvester (MANSPIDER)](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — HOUSED-IN-PALACE
 - [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — HOUSED-IN-PALACE
-- [Ronin Estate Blade (BloodyAD)](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — PENDING
-- [Ronin Edict Blade (SharpGPOAbuse / pyGPOAbuse)](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — PENDING
+- [Ronin Estate Blade (BloodyAD)](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — HOUSED-IN-PALACE
+- [Ronin Edict Blade (SharpGPOAbuse / pyGPOAbuse)](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — HOUSED-IN-PALACE
 - [Ronin Edict Scout (Grouper2)](colosseum-d/colosseum-d-013-grouper2/) — `colosseum-d-013` — HOUSED-IN-PALACE
-- [Ronin Provisioner Huntsman (SharpSCCM / sccmhunter)](colosseum-d/colosseum-d-014-sharpsccm/) — `colosseum-d-014` — PENDING
-- [Ronin Boot Reaper (PXEThief)](colosseum-d/colosseum-d-015-pxethief/) — `colosseum-d-015` — PENDING
-- [Ronin Quiet Squatter (SharpStay / PowerLurk)](colosseum-d/colosseum-d-016-sharpstay-powerlurk/) — `colosseum-d-016` — PENDING
-- [Ronin Humble Blade (GodPotato)](colosseum-d/colosseum-d-017-godpotato/) — `colosseum-d-017` — PENDING
+- [Ronin Provisioner Huntsman (SharpSCCM / sccmhunter)](colosseum-d/colosseum-d-014-sharpsccm/) — `colosseum-d-014` — HOUSED-IN-PALACE
+- [Ronin Boot Reaper (PXEThief)](colosseum-d/colosseum-d-015-pxethief/) — `colosseum-d-015` — HOUSED-IN-PALACE
+- [Ronin Quiet Squatter (SharpStay / PowerLurk)](colosseum-d/colosseum-d-016-sharpstay-powerlurk/) — `colosseum-d-016` — HOUSED-IN-PALACE
+- [Ronin Humble Blade (GodPotato)](colosseum-d/colosseum-d-017-godpotato/) — `colosseum-d-017` — HOUSED-IN-PALACE
 - [Ronin Token Blade (JuicyPotatoNG)](colosseum-d/colosseum-d-018-juicypotatong/) — `colosseum-d-018` — HOUSED-IN-PALACE
-- [Ronin Press Blade (PrintSpoofer)](colosseum-d/colosseum-d-019-printspoofer/) — `colosseum-d-019` — PENDING
-- [Ronin Ladder Scout (PrivescCheck)](colosseum-d/colosseum-d-020-privesccheck/) — `colosseum-d-020` — PENDING
+- [Ronin Press Blade (PrintSpoofer)](colosseum-d/colosseum-d-019-printspoofer/) — `colosseum-d-019` — HOUSED-IN-PALACE
+- [Ronin Ladder Scout (PrivescCheck)](colosseum-d/colosseum-d-020-privesccheck/) — `colosseum-d-020` — HOUSED-IN-PALACE
 - [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — HOUSED-IN-PALACE
 - [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — HOUSED-IN-PALACE
-- [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — PENDING
+- [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — HOUSED-IN-PALACE
 - [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
 - [Ronin Careful Reaper (SafetyKatz)](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — PENDING
 - [Ronin Hearth Scout (Seatbelt)](colosseum-d/colosseum-d-026-seatbelt/) — `colosseum-d-026` — PENDING
