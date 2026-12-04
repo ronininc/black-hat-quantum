@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 133, "NO-SOURCE": 1, "PENDING": 118, "OBTAIN-PENDING": 2, "SOURCED": 2} — 152 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 139, "NO-SOURCE": 1, "PENDING": 112, "OBTAIN-PENDING": 2, "SOURCED": 2} — 158 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -151,12 +151,12 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Deep-Well Harvester (ParamMiner)](colosseum-f/colosseum-f-029-paramminer/) — `colosseum-f-029` — HOUSED-IN-PALACE
 - [Ronin Rebinding Ferryman (Singularity of Origin)](colosseum-f/colosseum-f-030-singularity/) — `colosseum-f-030` — HOUSED-IN-PALACE
 - [Ronin Shadow Servant (ShadowWorkers)](colosseum-f/colosseum-f-031-shadowworkers/) — `colosseum-f-031` — HOUSED-IN-PALACE
-- [Ronin Gadget Smith (ysoserial)](colosseum-f/colosseum-f-032-ysoserial/) — `colosseum-f-032` — PENDING
-- [Ronin Chain Smith (ysoserial.net)](colosseum-f/colosseum-f-033-ysoserial-net/) — `colosseum-f-033` — PENDING
-- [Ronin Pearl-Chain Smith (phpggc)](colosseum-f/colosseum-f-034-phpggc/) — `colosseum-f-034` — PENDING
-- [Ronin Marshal Smith (marshalsec)](colosseum-f/colosseum-f-035-marshalsec/) — `colosseum-f-035` — PENDING
-- [Ronin State Locksmith (Blacklist3r / ViewGen)](colosseum-f/colosseum-f-036-blacklist3r/) — `colosseum-f-036` — PENDING
-- [Ronin Rogue-Host Blade (redis-rogue-server / RedisWriteFile)](colosseum-f/colosseum-f-037-redis-rogue-server-rediswritefile/) — `colosseum-f-037` — PENDING
+- [Ronin Gadget Smith (ysoserial)](colosseum-f/colosseum-f-032-ysoserial/) — `colosseum-f-032` — HOUSED-IN-PALACE
+- [Ronin Chain Smith (ysoserial.net)](colosseum-f/colosseum-f-033-ysoserial-net/) — `colosseum-f-033` — HOUSED-IN-PALACE
+- [Ronin Pearl-Chain Smith (phpggc)](colosseum-f/colosseum-f-034-phpggc/) — `colosseum-f-034` — HOUSED-IN-PALACE
+- [Ronin Marshal Smith (marshalsec)](colosseum-f/colosseum-f-035-marshalsec/) — `colosseum-f-035` — HOUSED-IN-PALACE
+- [Ronin State Locksmith (Blacklist3r / ViewGen)](colosseum-f/colosseum-f-036-blacklist3r/) — `colosseum-f-036` — HOUSED-IN-PALACE
+- [Ronin Rogue-Host Blade (redis-rogue-server / RedisWriteFile)](colosseum-f/colosseum-f-037-redis-rogue-server-rediswritefile/) — `colosseum-f-037` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-g
 
