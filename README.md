@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 75, "PENDING": 177, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 93 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 82, "PENDING": 170, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 100 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -76,15 +76,15 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — HOUSED-IN-PALACE
 - [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — HOUSED-IN-PALACE
 - [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — HOUSED-IN-PALACE
-- [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
-- [Ronin Careful Reaper (SafetyKatz)](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — PENDING
-- [Ronin Hearth Scout (Seatbelt)](colosseum-d/colosseum-d-026-seatbelt/) — `colosseum-d-026` — PENDING
+- [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — HOUSED-IN-PALACE
+- [Ronin Careful Reaper (SafetyKatz)](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — HOUSED-IN-PALACE
+- [Ronin Hearth Scout (Seatbelt)](colosseum-d/colosseum-d-026-seatbelt/) — `colosseum-d-026` — HOUSED-IN-PALACE
 - [Ronin Lens Scout (SharpView)](colosseum-d/colosseum-d-027-sharpview/) — `colosseum-d-027` — HOUSED-IN-PALACE
-- [Ronin Whisper Smith (SysWhispers3)](colosseum-d/colosseum-d-028-syswhispers3/) — `colosseum-d-028` — PENDING
+- [Ronin Whisper Smith (SysWhispers3)](colosseum-d/colosseum-d-028-syswhispers3/) — `colosseum-d-028` — HOUSED-IN-PALACE
 - [Ronin Script Veiler (Invoke-Obfuscation)](colosseum-d/colosseum-d-029-invoke-obfuscation/) — `colosseum-d-029` — HOUSED-IN-PALACE
-- [Ronin Skin Veiler (Chameleon)](colosseum-d/colosseum-d-030-chameleon/) — `colosseum-d-030` — PENDING
-- [Ronin Hook Blade (SharpUnhooker)](colosseum-d/colosseum-d-031-sharpunhooker/) — `colosseum-d-031` — PENDING
-- [Ronin Thunder Veiler (Perun's Fart)](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — PENDING
+- [Ronin Skin Veiler (Chameleon)](colosseum-d/colosseum-d-030-chameleon/) — `colosseum-d-030` — HOUSED-IN-PALACE
+- [Ronin Hook Blade (SharpUnhooker)](colosseum-d/colosseum-d-031-sharpunhooker/) — `colosseum-d-031` — HOUSED-IN-PALACE
+- [Ronin Thunder Veiler (Perun's Fart)](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — HOUSED-IN-PALACE
 - [Ronin Inspector Blade (AMSI.fail)](colosseum-d/colosseum-d-033-amsi-fail/) — `colosseum-d-033` — PENDING
 - [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — PENDING
 - [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — PENDING
