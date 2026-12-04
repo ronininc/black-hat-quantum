@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "PENDING": 213, "DEFERRED": 1, "HOUSED-IN-PALACE": 47, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 57 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 4, "HOUSED-IN-PALACE": 48, "PENDING": 209, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 61 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -15,7 +15,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 ## Wing: armor-stages
 
-- [Ronin Iron Anatomist (Ghidra binary analysis)](armor-stages/binary-analysis/) — `binary-analysis` — PENDING
+- [Ronin Iron Anatomist (Ghidra binary analysis)](armor-stages/binary-analysis/) — `binary-analysis` — DEFERRED
 - [Ronin Pit Trialmaster (Sandbox execution pass)](armor-stages/execution-pass/) — `execution-pass` — ALREADY
 - [Ronin Threshold Examiner (Format inspection)](armor-stages/format-inspection/) — `format-inspection` — ALREADY
 - [Ronin Patient Dismantler (REA inspection)](armor-stages/rea-inspection/) — `rea-inspection` — ALREADY
@@ -23,12 +23,12 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 ## Wing: colosseum-a
 
-- [Ronin Ash Standard (Caldera)](colosseum-a/colosseum-a-001-caldera/) — `colosseum-a-001` — PENDING
+- [Ronin Ash Standard (Caldera)](colosseum-a/colosseum-a-001-caldera/) — `colosseum-a-001` — HOUSED-IN-PALACE
 - [Ronin Ember Drillmaster (Atomic Red Team / Invoke-Atomic)](colosseum-a/colosseum-a-002-atomic-red-team/) — `colosseum-a-002` — PENDING
 - [Ronin Distant Standard (Mythic)](colosseum-a/colosseum-a-003-mythic/) — `colosseum-a-003` — PENDING
 - [Ronin Shard Standard (Sliver)](colosseum-a/colosseum-a-004-sliver/) — `colosseum-a-004` — PENDING
 - [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — PENDING
-- [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — PENDING
+- [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — DEFERRED
 - [Ronin Fever Wanderer (Infection Monkey)](colosseum-a/colosseum-a-007-infection-monkey/) — `colosseum-a-007` — DEFERRED
 - [Ronin War Cartographer (ATT&CK Navigator (the map — judges, does not fight))](colosseum-a/colosseum-a-008-att-ck-navigator-the-map-judges-does-not-fight/) — `colosseum-a-008` — PENDING
 
@@ -37,7 +37,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Patient Interrogator (PyRIT (microsoft/PyRIT — Azure repo archived))](colosseum-b/colosseum-b-001-pyrit/) — `colosseum-b-001` — PENDING
 - [Ronin Needle Scout (garak)](colosseum-b/colosseum-b-002-garak/) — `colosseum-b-002` — PENDING
 - [Ronin Siege Smith (ART (Adversarial Robustness Toolbox))](colosseum-b/colosseum-b-003-art/) — `colosseum-b-003` — PENDING
-- [Ronin Coin Forger (Counterfit)](colosseum-b/colosseum-b-004-counterfit/) — `colosseum-b-004` — PENDING
+- [Ronin Coin Forger (Counterfit)](colosseum-b/colosseum-b-004-counterfit/) — `colosseum-b-004` — DEFERRED
 
 ## Wing: colosseum-c
 
