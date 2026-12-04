@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 139, "NO-SOURCE": 1, "PENDING": 112, "OBTAIN-PENDING": 2, "SOURCED": 2} — 158 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 11, "HOUSED-IN-PALACE": 140, "NO-SOURCE": 1, "PENDING": 110, "OBTAIN-PENDING": 2, "SOURCED": 2} — 160 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -160,8 +160,8 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 ## Wing: colosseum-g
 
-- [Ronin Deep-Digging Harvester (TruffleHog)](colosseum-g/colosseum-g-001-trufflehog/) — `colosseum-g-001` — PENDING
-- [Ronin Leak Watchman (Gitleaks)](colosseum-g/colosseum-g-002-gitleaks/) — `colosseum-g-002` — PENDING
+- [Ronin Deep-Digging Harvester (TruffleHog)](colosseum-g/colosseum-g-001-trufflehog/) — `colosseum-g-001` — DEFERRED
+- [Ronin Leak Watchman (Gitleaks)](colosseum-g/colosseum-g-002-gitleaks/) — `colosseum-g-002` — HOUSED-IN-PALACE
 - [Ronin Forge Scout (GitRob)](colosseum-g/colosseum-g-003-gitrob/) — `colosseum-g-003` — HOUSED-IN-PALACE
 - [Ronin Namesake Blade (Confused)](colosseum-g/colosseum-g-004-confused/) — `colosseum-g-004` — HOUSED-IN-PALACE
 
