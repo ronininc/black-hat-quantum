@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 11, "HOUSED-IN-PALACE": 144, "NO-SOURCE": 1, "PENDING": 106, "OBTAIN-PENDING": 2, "SOURCED": 2} — 164 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 12, "HOUSED-IN-PALACE": 146, "NO-SOURCE": 1, "PENDING": 103, "OBTAIN-PENDING": 2, "SOURCED": 2} — 167 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -173,9 +173,9 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Deep-Crate Scout (deepce)](colosseum-h/colosseum-h-004-deepce/) — `colosseum-h-004` — HOUSED-IN-PALACE
 - [Ronin Crate Watchman (CDK-Zero / amicontained)](colosseum-h/colosseum-h-005-cdk/) — `colosseum-h-005` — HOUSED-IN-PALACE
 - [Ronin Harbor Watchman (trivy-operator)](colosseum-h/colosseum-h-006-trivy-operator/) — `colosseum-h-006` — HOUSED-IN-PALACE
-- [Ronin Cluster Watchman (Kubescape)](colosseum-h/colosseum-h-007-kubescape/) — `colosseum-h-007` — PENDING
-- [Ronin Registry Ferryman (ORAS)](colosseum-h/colosseum-h-008-oras/) — `colosseum-h-008` — PENDING
-- [Ronin Image Smith (crane)](colosseum-h/colosseum-h-009-crane/) — `colosseum-h-009` — PENDING
+- [Ronin Cluster Watchman (Kubescape)](colosseum-h/colosseum-h-007-kubescape/) — `colosseum-h-007` — DEFERRED
+- [Ronin Registry Ferryman (ORAS)](colosseum-h/colosseum-h-008-oras/) — `colosseum-h-008` — HOUSED-IN-PALACE
+- [Ronin Image Smith (crane)](colosseum-h/colosseum-h-009-crane/) — `colosseum-h-009` — HOUSED-IN-PALACE
 - [Ronin Runner Blade (Gato / Gato-X)](colosseum-h/colosseum-h-010-gato-x/) — `colosseum-h-010` — PENDING
 - [Ronin Cache Blade (Pipeline-Goat / Cacheract)](colosseum-h/colosseum-h-011-pipeline-goat-cacheract/) — `colosseum-h-011` — PENDING
 - [Ronin Stores Watchman (Dependency-Check / OSV-Scanner)](colosseum-h/colosseum-h-012-dependency-check/) — `colosseum-h-012` — PENDING
