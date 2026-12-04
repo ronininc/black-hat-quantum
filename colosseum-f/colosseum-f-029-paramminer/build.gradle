@@ -1,0 +1,41 @@
+apply plugin: 'java'
+
+sourceCompatibility = 21
+targetCompatibility = 21
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    //implementation 'net.portswigger.burp.extender:burp-extender-api:1.7.13'
+    // implementation 'net.portswigger.burp.extender:burp-extender-api:2.3'
+    implementation 'org.apache.commons:commons-lang3:3.5'
+    implementation("com.google.guava:guava:32.1.3-jre")
+    implementation group: 'org.apache.commons', name: 'commons-collections4', version: '4.1'
+    implementation 'com.google.code.gson:gson:2.8.1'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.9.0.pr4'
+    implementation 'org.jsoup:jsoup:1.8.1'
+    implementation files('bulkScan-all.jar')
+}
+
+sourceSets {
+    main {
+        java {
+            srcDir 'src'
+        }
+        resources {
+            srcDir 'resources'
+        }
+    }
+}
+
+archivesBaseName = ('param-miner-all')
+
+
+task fatJar(type: Jar) {
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    // baseName = project.name + '-all'
+    from { configurations.compileClasspath.collect { it.isDirectory() ? it : zipTree(it) } }
+    with jar
+}
