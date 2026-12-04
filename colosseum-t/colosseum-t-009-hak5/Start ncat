@@ -1,3 +1,0 @@
-#Use this command to start ncat on port 4444:
-
-nc -lp 4444
