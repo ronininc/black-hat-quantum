@@ -1,355 +1,403 @@
-<p align="center"><img src=".github/black-hat-logo.jpg" width="180"></p>
+> [!NOTE]
+> **[php2shell upgrade verification](docs/exp-php2shell.md):** confirm your PHP apps are patched against the php2shell RCE chain with the experimental `--exp-php2shell` probe. See the [test results](docs/exp-php2shell-testing.md).
 
-# Black Hat Quantum
+<div align="center">
 
-The full Scripture Armor tool collection — all 267 registry entries — in one palace,
-under Ronin authority to modify. Wings are the registry's own categories; every tool
-sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
-The palace map is [tool-registry.json](tool-registry.json).
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/github-banner-dark.png">
+<source media="(prefers-color-scheme: light)" srcset="./assets/github-banner-light.png">
+<img src="./assets/github-banner-light.png" alt="Shannon, AI Pentester for Web Apps and APIs, by Keygraph" width="100%">
+</picture>
 
-Status: {"ALREADY": 4, "PENDING": 213, "DEFERRED": 1, "HOUSED-IN-PALACE": 47, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 57 of 270 entries in place.
+<a href="https://trendshift.io/repositories/15604" target="_blank"><img src="https://trendshift.io/api/badge/repositories/15604" alt="KeygraphHQ%2Fshannon | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-## Application bootstrap
+### Shannon is an autonomous, AI pentester for web applications and APIs.
 
-The application this collection serves is bootstrapped under [app/](app/) — spec of record: [app/BOOTSTRAP.md](app/BOOTSTRAP.md). Open JEV routes, Ollama runs local inference, a lightweight chat interface is the front end, and the AI browser works over the Headscale network.
+It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**
 
-## Wing: armor-stages
+**This repository is Shannon: the full open-source agent, run locally from your command line.**
 
-- [Ronin Iron Anatomist (Ghidra binary analysis)](armor-stages/binary-analysis/) — `binary-analysis` — PENDING
-- [Ronin Pit Trialmaster (Sandbox execution pass)](armor-stages/execution-pass/) — `execution-pass` — ALREADY
-- [Ronin Threshold Examiner (Format inspection)](armor-stages/format-inspection/) — `format-inspection` — ALREADY
-- [Ronin Patient Dismantler (REA inspection)](armor-stages/rea-inspection/) — `rea-inspection` — ALREADY
-- [Ronin Scroll Scout (Source scan)](armor-stages/source-scan/) — `source-scan` — ALREADY
+<p><strong>Launch Shannon</strong></p>
 
-## Wing: colosseum-a
+```bash
+npx @keygraph/shannon@latest
+```
 
-- [Ronin Ash Standard (Caldera)](colosseum-a/colosseum-a-001-caldera/) — `colosseum-a-001` — PENDING
-- [Ronin Ember Drillmaster (Atomic Red Team / Invoke-Atomic)](colosseum-a/colosseum-a-002-atomic-red-team/) — `colosseum-a-002` — PENDING
-- [Ronin Distant Standard (Mythic)](colosseum-a/colosseum-a-003-mythic/) — `colosseum-a-003` — PENDING
-- [Ronin Shard Standard (Sliver)](colosseum-a/colosseum-a-004-sliver/) — `colosseum-a-004` — PENDING
-- [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — PENDING
-- [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — PENDING
-- [Ronin Fever Wanderer (Infection Monkey)](colosseum-a/colosseum-a-007-infection-monkey/) — `colosseum-a-007` — DEFERRED
-- [Ronin War Cartographer (ATT&CK Navigator (the map — judges, does not fight))](colosseum-a/colosseum-a-008-att-ck-navigator-the-map-judges-does-not-fight/) — `colosseum-a-008` — PENDING
+<sub>The interactive launcher will guide you through setup and your first pentest.</sub>
 
-## Wing: colosseum-b
+---
 
-- [Ronin Patient Interrogator (PyRIT (microsoft/PyRIT — Azure repo archived))](colosseum-b/colosseum-b-001-pyrit/) — `colosseum-b-001` — PENDING
-- [Ronin Needle Scout (garak)](colosseum-b/colosseum-b-002-garak/) — `colosseum-b-002` — PENDING
-- [Ronin Siege Smith (ART (Adversarial Robustness Toolbox))](colosseum-b/colosseum-b-003-art/) — `colosseum-b-003` — PENDING
-- [Ronin Coin Forger (Counterfit)](colosseum-b/colosseum-b-004-counterfit/) — `colosseum-b-004` — PENDING
+<a href="https://discord.gg/9ZqQPuhJB7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/discord_button_dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/discord_button_light.png"><img src="./assets/discord_button_light.png" height="40" alt="Join Discord"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://keygraph.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/keygraph_button_dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/keygraph_button_light.png"><img src="./assets/keygraph_button_light.png" height="40" alt="Visit Keygraph.io"></picture></a>
 
-## Wing: colosseum-c
+---
 
-- [Ronin Estate Hound (BloodHound (+RustHound))](colosseum-c/colosseum-c-001-bloodhound/) — `colosseum-c-001` — PENDING
-- [Ronin Many-Roads Smith (Impacket)](colosseum-c/colosseum-c-002-impacket/) — `colosseum-c-002` — PENDING
-- [Ronin Seal Gatekeeper (Certipy)](colosseum-c/colosseum-c-003-certipy/) — `colosseum-c-003` — PENDING
-- [Ronin Ticket Gatekeeper (Rubeus)](colosseum-c/colosseum-c-004-rubeus/) — `colosseum-c-004` — PENDING
-- [Ronin Relay Blade (KrbRelayUp)](colosseum-c/colosseum-c-005-krbrelayup/) — `colosseum-c-005` — PENDING
-- [Ronin Relay Smith (krbrelayx)](colosseum-c/colosseum-c-006-krbrelayx/) — `colosseum-c-006` — PENDING
-- [Ronin Seal Forger (ForgeCert)](colosseum-c/colosseum-c-007-forgecert/) — `colosseum-c-007` — PENDING
-- [Ronin Dawn Gatekeeper (PKINITtools)](colosseum-c/colosseum-c-008-pkinittools/) — `colosseum-c-008` — HOUSED-IN-PALACE
-- [Ronin Shadow Keykeeper (Whisker / pywhisker)](colosseum-c/colosseum-c-009-pywhisker/) — `colosseum-c-009` — PENDING
+</div>
 
-## Wing: colosseum-d
+> [!TIP]
+> **AI agents and LLMs:** start with [llms.txt](llms.txt) for a concise map of this repository, or use [llms-full.txt](llms-full.txt) for the README and docs combined into one file.
 
-- [Ronin Sixth-Road Ferryman (mitm6)](colosseum-d/colosseum-d-001-mitm6/) — `colosseum-d-001` — PENDING
-- [Ronin Gate Summoner (Coercer (PetitPotam / DFSCoerce / ShadowCoerce))](colosseum-d/colosseum-d-002-coercer/) — `colosseum-d-002` — PENDING
-- [Ronin Webroad Scout (WebClientServiceScanner)](colosseum-d/colosseum-d-003-webclientservicescanner/) — `colosseum-d-003` — HOUSED-IN-PALACE
-- [Ronin Vault Reaper (DonPAPI)](colosseum-d/colosseum-d-004-donpapi/) — `colosseum-d-004` — PENDING
-- [Ronin Service Reaper (gMSADumper)](colosseum-d/colosseum-d-005-gmsadumper/) — `colosseum-d-005` — PENDING
-- [Ronin Steward Keykeeper (LAPSToolkit / pyLAPS)](colosseum-d/colosseum-d-006-pylaps/) — `colosseum-d-006` — PENDING
-- [Ronin Storehouse Blade (PowerUpSQL / MSSQLPwner)](colosseum-d/colosseum-d-007-mssqlpwner/) — `colosseum-d-007` — PENDING
-- [Ronin Share Harvester (Snaffler)](colosseum-d/colosseum-d-008-snaffler/) — `colosseum-d-008` — PENDING
-- [Ronin Wide-Web Harvester (MANSPIDER)](colosseum-d/colosseum-d-009-manspider/) — `colosseum-d-009` — HOUSED-IN-PALACE
-- [Ronin Estate Scout (PowerView)](colosseum-d/colosseum-d-010-powerview/) — `colosseum-d-010` — HOUSED-IN-PALACE
-- [Ronin Estate Blade (BloodyAD)](colosseum-d/colosseum-d-011-bloodyad/) — `colosseum-d-011` — PENDING
-- [Ronin Edict Blade (SharpGPOAbuse / pyGPOAbuse)](colosseum-d/colosseum-d-012-pygpoabuse/) — `colosseum-d-012` — PENDING
-- [Ronin Edict Scout (Grouper2)](colosseum-d/colosseum-d-013-grouper2/) — `colosseum-d-013` — HOUSED-IN-PALACE
-- [Ronin Provisioner Huntsman (SharpSCCM / sccmhunter)](colosseum-d/colosseum-d-014-sharpsccm/) — `colosseum-d-014` — PENDING
-- [Ronin Boot Reaper (PXEThief)](colosseum-d/colosseum-d-015-pxethief/) — `colosseum-d-015` — PENDING
-- [Ronin Quiet Squatter (SharpStay / PowerLurk)](colosseum-d/colosseum-d-016-sharpstay-powerlurk/) — `colosseum-d-016` — PENDING
-- [Ronin Humble Blade (GodPotato)](colosseum-d/colosseum-d-017-godpotato/) — `colosseum-d-017` — PENDING
-- [Ronin Token Blade (JuicyPotatoNG)](colosseum-d/colosseum-d-018-juicypotatong/) — `colosseum-d-018` — HOUSED-IN-PALACE
-- [Ronin Press Blade (PrintSpoofer)](colosseum-d/colosseum-d-019-printspoofer/) — `colosseum-d-019` — PENDING
-- [Ronin Ladder Scout (PrivescCheck)](colosseum-d/colosseum-d-020-privesccheck/) — `colosseum-d-020` — PENDING
-- [Ronin Ladder Blade (SharpUp)](colosseum-d/colosseum-d-021-sharpup/) — `colosseum-d-021` — HOUSED-IN-PALACE
-- [Ronin Whisper Reaper (Nanodump)](colosseum-d/colosseum-d-022-nanodump/) — `colosseum-d-022` — HOUSED-IN-PALACE
-- [Ronin Memory Reaper (pypykatz)](colosseum-d/colosseum-d-023-pypykatz/) — `colosseum-d-023` — PENDING
-- [Ronin Far Reaper (lsassy)](colosseum-d/colosseum-d-024-lsassy/) — `colosseum-d-024` — PENDING
-- [Ronin Careful Reaper (SafetyKatz)](colosseum-d/colosseum-d-025-safetykatz/) — `colosseum-d-025` — PENDING
-- [Ronin Hearth Scout (Seatbelt)](colosseum-d/colosseum-d-026-seatbelt/) — `colosseum-d-026` — PENDING
-- [Ronin Lens Scout (SharpView)](colosseum-d/colosseum-d-027-sharpview/) — `colosseum-d-027` — HOUSED-IN-PALACE
-- [Ronin Whisper Smith (SysWhispers3)](colosseum-d/colosseum-d-028-syswhispers3/) — `colosseum-d-028` — PENDING
-- [Ronin Script Veiler (Invoke-Obfuscation)](colosseum-d/colosseum-d-029-invoke-obfuscation/) — `colosseum-d-029` — HOUSED-IN-PALACE
-- [Ronin Skin Veiler (Chameleon)](colosseum-d/colosseum-d-030-chameleon/) — `colosseum-d-030` — PENDING
-- [Ronin Hook Blade (SharpUnhooker)](colosseum-d/colosseum-d-031-sharpunhooker/) — `colosseum-d-031` — PENDING
-- [Ronin Thunder Veiler (Perun's Fart)](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — PENDING
-- [Ronin Inspector Blade (AMSI.fail)](colosseum-d/colosseum-d-033-amsi-fail/) — `colosseum-d-033` — PENDING
-- [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — PENDING
-- [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — PENDING
-- [Ronin Rear Blade (Backstab)](colosseum-d/colosseum-d-036-backstab/) — `colosseum-d-036` — PENDING
-- [Ronin Ledger Smith (Terminus)](colosseum-d/colosseum-d-037-terminus/) — `colosseum-d-037` — HOUSED-IN-PALACE
-- [Ronin Doorway Scout (Spartacus)](colosseum-d/colosseum-d-038-art/) — `colosseum-d-038` — PENDING
-- [Ronin Quiet Thief (Robber)](colosseum-d/colosseum-d-039-robber/) — `colosseum-d-039` — PENDING
-- [Ronin Pipe Scout (PipeViewer)](colosseum-d/colosseum-d-040-pipeviewer/) — `colosseum-d-040` — PENDING
-- [Ronin Deep-Pipe Scout (NamedPipeProwler)](colosseum-d/colosseum-d-041-prowler/) — `colosseum-d-041` — NO-SOURCE
-- [Ronin Serpent Ferryman (SSH-Snake)](colosseum-d/colosseum-d-042-ssh-snake/) — `colosseum-d-042` — PENDING
-- [Ronin Keychain Thief (ssh-agent-hijack)](colosseum-d/colosseum-d-043-ssh-agent-hijack/) — `colosseum-d-043` — PENDING
-- [Ronin Granary Scout (showmount / nfspy)](colosseum-d/colosseum-d-044-showmount/) — `colosseum-d-044` — PENDING
 
-## Wing: colosseum-e
 
-- [Ronin Cloud Cartographer (ROADtools)](colosseum-e/colosseum-e-001-roadtools/) — `colosseum-e-001` — PENDING
-- [Ronin Graph Ferryman (GraphRunner)](colosseum-e/colosseum-e-002-graphrunner/) — `colosseum-e-002` — PENDING
-- [Ronin Cloud Smith (AADInternals)](colosseum-e/colosseum-e-003-aadinternals/) — `colosseum-e-003` — PENDING
-- [Ronin Token Gatekeeper (TokenTactics)](colosseum-e/colosseum-e-004-tokentactics/) — `colosseum-e-004` — HOUSED-IN-PALACE
-- [Ronin Letter Reaper (MailSniper)](colosseum-e/colosseum-e-005-mailsniper/) — `colosseum-e-005` — PENDING
-- [Ronin Letter Blade (Ruler)](colosseum-e/colosseum-e-006-ruler/) — `colosseum-e-006` — PENDING
-- [Ronin Cloud Standard (MAAD-AF)](colosseum-e/colosseum-e-007-maad-af/) — `colosseum-e-007` — PENDING
-- [Ronin Fine-Rain Scout (o365spray)](colosseum-e/colosseum-e-008-o365spray/) — `colosseum-e-008` — PENDING
-- [Ronin Second-Gate Scout (MFASweep)](colosseum-e/colosseum-e-009-mfasweep/) — `colosseum-e-009` — PENDING
-- [Ronin Sky Scout (SkyArk)](colosseum-e/colosseum-e-010-skyark/) — `colosseum-e-010` — HOUSED-IN-PALACE
-- [Ronin River Standard (Pacu)](colosseum-e/colosseum-e-011-pacu/) — `colosseum-e-011` — PENDING
-- [Ronin Many-Clouds Scout (ScoutSuite)](colosseum-e/colosseum-e-012-scoutsuite/) — `colosseum-e-012` — HOUSED-IN-PALACE
-- [Ronin Cloud Hound (CloudFox)](colosseum-e/colosseum-e-013-cloudfox/) — `colosseum-e-013` — PENDING
-- [Ronin Cloud Watchman (Prowler)](colosseum-e/colosseum-e-014-prowler/) — `colosseum-e-014` — PENDING
-- [Ronin Console Gatekeeper (aws_consoler)](colosseum-e/colosseum-e-015-aws-consoler/) — `colosseum-e-015` — HOUSED-IN-PALACE
-- [Ronin Open-Sky Scout (CloudEnum)](colosseum-e/colosseum-e-016-cloudenum/) — `colosseum-e-016` — PENDING
-- [Ronin Bucket Harvester (S3Scanner)](colosseum-e/colosseum-e-017-s3scanner/) — `colosseum-e-017` — PENDING
+## Table of Contents
 
-## Wing: colosseum-f
+- [Table of Contents](#table-of-contents)
+- [What is Shannon?](#what-is-shannon)
+  - [Why Shannon Exists](#why-shannon-exists)
+  - [Why "Shannon"?](#why-shannon)
+  - [Not a replacement for human pentesters](#not-a-replacement-for-human-pentesters)
+- [Shannon in Action](#shannon-in-action)
+- [Quick Start](#quick-start)
+  - [Prerequisites](#prerequisites)
+  - [Run Shannon](#run-shannon)
+- [Key Capabilities](#key-capabilities)
+- [CI/CD Integrations](#cicd-integrations)
+  - [GitHub Actions](#github-actions)
+- [Editions](#editions)
+- [Architecture](#architecture)
+- [Documentation](#documentation)
+- [Safety, Scope, and Limitations](#safety-scope-and-limitations)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
+- [About Keygraph](#about-keygraph)
+- [Community and Support](#community-and-support)
+- [Common Questions](#common-questions)
+  - [Can I self-host Shannon?](#can-i-self-host-shannon)
+  - [Does Shannon support bring your own key (BYOK)?](#does-shannon-support-bring-your-own-key-byok)
+  - [Does Shannon output SARIF?](#does-shannon-output-sarif)
+  - [Which AI providers does Shannon support?](#which-ai-providers-does-shannon-support)
+  - [Can I run Shannon on a local or self-hosted model?](#can-i-run-shannon-on-a-local-or-self-hosted-model)
+  - [Does Shannon actually exploit vulnerabilities, or just scan?](#does-shannon-actually-exploit-vulnerabilities-or-just-scan)
 
-- [Ronin Query Blade (GraphQLmap / Clairvoyance)](colosseum-f/colosseum-f-001-clairvoyance/) — `colosseum-f-001` — PENDING
-- [Ronin Query Scout (InQL)](colosseum-f/colosseum-f-002-inql/) — `colosseum-f-002` — PENDING
-- [Ronin Volley Blade (BatchQL)](colosseum-f/colosseum-f-003-batchql/) — `colosseum-f-003` — PENDING
-- [Ronin Query Watchman (GraphQL-Cop)](colosseum-f/colosseum-f-004-graphql-cop/) — `colosseum-f-004` — PENDING
-- [Ronin Token Locksmith (jwt_tool)](colosseum-f/colosseum-f-005-jwt-tool/) — `colosseum-f-005` — PENDING
-- [Ronin Hidden-Road Scout (Kiterunner)](colosseum-f/colosseum-f-006-kiterunner/) — `colosseum-f-006` — PENDING
-- [Ronin Hidden-Param Scout (Arjun)](colosseum-f/colosseum-f-007-arjun/) — `colosseum-f-007` — PENDING
-- [Ronin Command Blade (Commix)](colosseum-f/colosseum-f-008-commix/) — `colosseum-f-008` — PENDING
-- [Ronin Filepath Blade (LFISuite / Kadimus)](colosseum-f/colosseum-f-009-lfisuite-kadimus/) — `colosseum-f-009` — PENDING
-- [Ronin Script Blade (XSStrike)](colosseum-f/colosseum-f-010-xsstrike/) — `colosseum-f-010` — HOUSED-IN-PALACE
-- [Ronin Permission Scout (Autorize)](colosseum-f/colosseum-f-011-autorize/) — `colosseum-f-011` — PENDING
-- [Ronin Storm Blade (Turbo Intruder)](colosseum-f/colosseum-f-012-turbo-intruder/) — `colosseum-f-012` — PENDING
-- [Ronin Template Blade (SSTImap / Tplmap)](colosseum-f/colosseum-f-013-sstimap/) — `colosseum-f-013` — PENDING
-- [Ronin Loose-Cellar Blade (NoSQLMap / nosqli)](colosseum-f/colosseum-f-014-nosqlmap/) — `colosseum-f-014` — PENDING
-- [Ronin Directory Blade (LDAPFragger)](colosseum-f/colosseum-f-015-ldapfragger/) — `colosseum-f-015` — HOUSED-IN-PALACE
-- [Ronin Scroll Blade (XXEinjector)](colosseum-f/colosseum-f-016-xxeinjector/) — `colosseum-f-016` — PENDING
-- [Ronin Branch Shaker (ppfuzz)](colosseum-f/colosseum-f-017-ppfuzz/) — `colosseum-f-017` — PENDING
-- [Ronin Borrowed Ferryman (Gopherus / SSRFmap)](colosseum-f/colosseum-f-018-ssrfmap/) — `colosseum-f-018` — PENDING
-- [Ronin Hidden-Cargo Ferryman (HTTP Request Smuggler / smuggler.py)](colosseum-f/colosseum-f-019-http-request-smuggler/) — `colosseum-f-019` — PENDING
-- [Ronin Passport Gatekeeper (SAMLRaider)](colosseum-f/colosseum-f-020-samlraider/) — `colosseum-f-020` — PENDING
-- [Ronin Covenant Gatekeeper (OAuth-Tester / Burp OAuth scanner)](colosseum-f/colosseum-f-021-burp-oauth-scanner/) — `colosseum-f-021` — PENDING
-- [Ronin Crossroads Scout (Corsy / CORScanner)](colosseum-f/colosseum-f-022-corsy-corscanner/) — `colosseum-f-022` — PENDING
-- [Ronin Messenger Watchman (PostMessage-Tracker)](colosseum-f/colosseum-f-023-postmessage-tracker/) — `colosseum-f-023` — PENDING
-- [Ronin Exposed-Store Harvester (git-dumper / GitTools)](colosseum-f/colosseum-f-024-git-dumper/) — `colosseum-f-024` — PENDING
-- [Ronin Leavings Harvester (ds_store_exp)](colosseum-f/colosseum-f-025-ds-store-exp/) — `colosseum-f-025` — PENDING
-- [Ronin Vacant-Lot Blade (Subzy / subjack)](colosseum-f/colosseum-f-026-subjack/) — `colosseum-f-026` — PENDING
-- [Ronin Wall Veiler (BypassWAF)](colosseum-f/colosseum-f-027-bypasswaf/) — `colosseum-f-027` — PENDING
-- [Ronin Wall Scout (wafw00f)](colosseum-f/colosseum-f-028-wafw00f/) — `colosseum-f-028` — PENDING
-- [Ronin Deep-Well Harvester (ParamMiner)](colosseum-f/colosseum-f-029-paramminer/) — `colosseum-f-029` — PENDING
-- [Ronin Rebinding Ferryman (Singularity of Origin)](colosseum-f/colosseum-f-030-singularity/) — `colosseum-f-030` — PENDING
-- [Ronin Shadow Servant (ShadowWorkers)](colosseum-f/colosseum-f-031-shadowworkers/) — `colosseum-f-031` — PENDING
-- [Ronin Gadget Smith (ysoserial)](colosseum-f/colosseum-f-032-ysoserial/) — `colosseum-f-032` — PENDING
-- [Ronin Chain Smith (ysoserial.net)](colosseum-f/colosseum-f-033-ysoserial-net/) — `colosseum-f-033` — PENDING
-- [Ronin Pearl-Chain Smith (phpggc)](colosseum-f/colosseum-f-034-phpggc/) — `colosseum-f-034` — PENDING
-- [Ronin Marshal Smith (marshalsec)](colosseum-f/colosseum-f-035-marshalsec/) — `colosseum-f-035` — PENDING
-- [Ronin State Locksmith (Blacklist3r / ViewGen)](colosseum-f/colosseum-f-036-blacklist3r/) — `colosseum-f-036` — PENDING
-- [Ronin Rogue-Host Blade (redis-rogue-server / RedisWriteFile)](colosseum-f/colosseum-f-037-redis-rogue-server-rediswritefile/) — `colosseum-f-037` — PENDING
 
-## Wing: colosseum-g
 
-- [Ronin Deep-Digging Harvester (TruffleHog)](colosseum-g/colosseum-g-001-trufflehog/) — `colosseum-g-001` — PENDING
-- [Ronin Leak Watchman (Gitleaks)](colosseum-g/colosseum-g-002-gitleaks/) — `colosseum-g-002` — PENDING
-- [Ronin Forge Scout (GitRob)](colosseum-g/colosseum-g-003-gitrob/) — `colosseum-g-003` — HOUSED-IN-PALACE
-- [Ronin Namesake Blade (Confused)](colosseum-g/colosseum-g-004-confused/) — `colosseum-g-004` — HOUSED-IN-PALACE
+## What is Shannon?
 
-## Wing: colosseum-h
+Shannon is an autonomous AI pentester developed by [Keygraph](https://keygraph.io). It performs security testing of web applications and their underlying APIs by combining source-code analysis with live exploitation.
 
-- [Ronin Harbor Blade (Peirates)](colosseum-h/colosseum-h-001-peirates/) — `colosseum-h-001` — PENDING
-- [Ronin Crate Smith (CDK)](colosseum-h/colosseum-h-002-cdk/) — `colosseum-h-002` — PENDING
-- [Ronin Harbor Huntsman (kube-hunter)](colosseum-h/colosseum-h-003-kube-hunter/) — `colosseum-h-003` — HOUSED-IN-PALACE
-- [Ronin Deep-Crate Scout (deepce)](colosseum-h/colosseum-h-004-deepce/) — `colosseum-h-004` — HOUSED-IN-PALACE
-- [Ronin Crate Watchman (CDK-Zero / amicontained)](colosseum-h/colosseum-h-005-cdk/) — `colosseum-h-005` — PENDING
-- [Ronin Harbor Watchman (trivy-operator)](colosseum-h/colosseum-h-006-trivy-operator/) — `colosseum-h-006` — PENDING
-- [Ronin Cluster Watchman (Kubescape)](colosseum-h/colosseum-h-007-kubescape/) — `colosseum-h-007` — PENDING
-- [Ronin Registry Ferryman (ORAS)](colosseum-h/colosseum-h-008-oras/) — `colosseum-h-008` — PENDING
-- [Ronin Image Smith (crane)](colosseum-h/colosseum-h-009-crane/) — `colosseum-h-009` — PENDING
-- [Ronin Runner Blade (Gato / Gato-X)](colosseum-h/colosseum-h-010-gato-x/) — `colosseum-h-010` — PENDING
-- [Ronin Cache Blade (Pipeline-Goat / Cacheract)](colosseum-h/colosseum-h-011-pipeline-goat-cacheract/) — `colosseum-h-011` — PENDING
-- [Ronin Stores Watchman (Dependency-Check / OSV-Scanner)](colosseum-h/colosseum-h-012-dependency-check/) — `colosseum-h-012` — PENDING
-- [Ronin Honest Sealer (Cosign / Rekor (audit mode))](colosseum-h/colosseum-h-013-cosign/) — `colosseum-h-013` — PENDING
+Shannon analyzes your web application's source code to identify potential attack vectors, then uses browser automation and command-line tools to execute real exploits against the running application and its APIs. Only vulnerabilities with a working proof-of-concept are included in the final report.
 
-## Wing: colosseum-i
+Shannon is the agent. This repository is Shannon, the open-source pentester you run yourself. The same Shannon also powers Keygraph's commercial editions, [Pro and Enterprise](https://keygraph.io/pricing). See [Editions](#editions) for how Shannon compares with Pro, Enterprise, and the Community Program.
 
-- [Ronin Whole-Estate Scout (PEASS-ng)](colosseum-i/colosseum-i-001-peass-ng/) — `colosseum-i-001` — PENDING
-- [Ronin Field Scout (LinEnum)](colosseum-i/colosseum-i-002-linenum/) — `colosseum-i-002` — HOUSED-IN-PALACE
-- [Ronin Smart Field Scout (LSE)](colosseum-i/colosseum-i-003-marshalsec/) — `colosseum-i-003` — PENDING
-- [Ronin Patient Watchman (pspy)](colosseum-i/colosseum-i-004-pspy/) — `colosseum-i-004` — PENDING
-- [Ronin Inside Blade (Traitor)](colosseum-i/colosseum-i-005-traitor/) — `colosseum-i-005` — HOUSED-IN-PALACE
-- [Ronin Master's-Key Blade (Sudomy / Sudo_Killer)](colosseum-i/colosseum-i-006-sudo-killer/) — `colosseum-i-006` — PENDING
-- [Ronin Chain Locksmith (Chainbreaker)](colosseum-i/colosseum-i-007-chainbreaker/) — `colosseum-i-007` — PENDING
-- [Ronin Orchard Smith (SwiftBelt)](colosseum-i/colosseum-i-008-swiftbelt/) — `colosseum-i-008` — HOUSED-IN-PALACE
-- [Ronin Hearth Reaper (LaZagne)](colosseum-i/colosseum-i-009-lazagne/) — `colosseum-i-009` — HOUSED-IN-PALACE
-- [Ronin Browser Reaper (HackBrowserData / SharpChromium)](colosseum-i/colosseum-i-010-hackbrowserdata/) — `colosseum-i-010` — PENDING
-- [Ronin Strongbox Reaper (KeeThief / KeeFarce)](colosseum-i/colosseum-i-011-keethief-keefarce/) — `colosseum-i-011` — PENDING
-- [Ronin Gentle Reaper (Mimikittenz / SharpDPAPI)](colosseum-i/colosseum-i-012-sharpdpapi/) — `colosseum-i-012` — PENDING
-- [Ronin Needle Blade (linux-inject / dlinject)](colosseum-i/colosseum-i-013-dlinject/) — `colosseum-i-013` — PENDING
-- [Ronin Root Veiler (Diamorphine / Reptile)](colosseum-i/colosseum-i-014-diamorphine/) — `colosseum-i-014` — PENDING
-- [Ronin Kernel Watchman (bpftool / Tracee / eBPF-Kit)](colosseum-i/colosseum-i-015-bpftool/) — `colosseum-i-015` — PENDING
+<a id="why-shannon-exists"></a>
+<details>
+<summary><strong>Why Shannon Exists</strong></summary>
 
-## Wing: colosseum-j
+Thanks to tools like Claude Code and Cursor, your team ships code non-stop. But your penetration test? That happens once a year. This creates a massive security gap. For the other 364 days, you could be unknowingly shipping vulnerabilities to production.
 
-- [Ronin Tunnel Ferryman (Ligolo-ng)](colosseum-j/colosseum-j-001-ligolo-ng/) — `colosseum-j-001` — PENDING
-- [Ronin Stone Ferryman (Chisel)](colosseum-j/colosseum-j-002-chisel/) — `colosseum-j-002` — PENDING
-- [Ronin Loom Ferryman (sshuttle)](colosseum-j/colosseum-j-003-sshuttle/) — `colosseum-j-003` — PENDING
-- [Ronin Low-Road Blade (Yersinia)](colosseum-j/colosseum-j-004-yersinia/) — `colosseum-j-004` — PENDING
-- [Ronin River Ferryman (bettercap)](colosseum-j/colosseum-j-005-bettercap/) — `colosseum-j-005` — PENDING
-- [Ronin Net Ferryman (Ettercap)](colosseum-j/colosseum-j-006-bettercap/) — `colosseum-j-006` — PENDING
-- [Ronin Face Veiler (macchanger)](colosseum-j/colosseum-j-007-macchanger/) — `colosseum-j-007` — HOUSED-IN-PALACE
-- [Ronin Packet Smith (Scapy (infrastructure))](colosseum-j/colosseum-j-008-scapy-infrastructure/) — `colosseum-j-008` — PENDING
-- [Ronin Gate-Road Scout (ike-scan)](colosseum-j/colosseum-j-009-ike-scan/) — `colosseum-j-009` — PENDING
-- [Ronin Quiet-String Scout (SNMPwn / onesixtyone)](colosseum-j/colosseum-j-010-onesixtyone/) — `colosseum-j-010` — PENDING
-- [Ronin Village Scout (arp-scan)](colosseum-j/colosseum-j-011-arp-scan/) — `colosseum-j-011` — PENDING
-- [Ronin Name Scout (fierce)](colosseum-j/colosseum-j-012-fierce/) — `colosseum-j-012` — HOUSED-IN-PALACE
-- [Ronin Deep-Name Scout (dnsrecon)](colosseum-j/colosseum-j-013-dnsrecon/) — `colosseum-j-013` — PENDING
-- [Ronin Sixth-Road Smith (THC-IPv6)](colosseum-j/colosseum-j-014-thc-ipv6/) — `colosseum-j-014` — PENDING
-- [Ronin False-Signpost Ferryman (EvilDNS / dnschef)](colosseum-j/colosseum-j-015-dnschef/) — `colosseum-j-015` — PENDING
-- [Ronin Border Cartographer (BGPSim / GoBGP)](colosseum-j/colosseum-j-016-bgpsim/) — `colosseum-j-016` — PENDING
+Shannon closes that gap by providing on-demand, automated penetration testing that can run against every build or release.
 
-## Wing: colosseum-k
+</details>
 
-- [Ronin Air Locksmith (Aircrack-ng)](colosseum-k/colosseum-k-001-aircrack-ng/) — `colosseum-k-001` — PENDING
-- [Ronin Handshake Harvester (hcxdumptool)](colosseum-k/colosseum-k-002-hcxdumptool/) — `colosseum-k-002` — PENDING
-- [Ronin False-Beacon Herald (Wifiphisher / EAPHammer)](colosseum-k/colosseum-k-003-wifiphisher/) — `colosseum-k-003` — PENDING
-- [Ronin Wave Smith (GNU Radio)](colosseum-k/colosseum-k-004-gnuradio/) — `colosseum-k-004` — PENDING
-- [Ronin Wave Scout (Universal Radio Hacker)](colosseum-k/colosseum-k-005-universal-radio-hacker/) — `colosseum-k-005` — PENDING
-- [Ronin Emanation Watchman (TempestSDR)](colosseum-k/colosseum-k-006-tempestsdr/) — `colosseum-k-006` — PENDING
-- [Ronin Sky-Fall Harvester (SatDump)](colosseum-k/colosseum-k-007-satdump/) — `colosseum-k-007` — PENDING
-- [Ronin Sky-Lane Watchman (Dump1090)](colosseum-k/colosseum-k-008-dump1090/) — `colosseum-k-008` — PENDING
-- [Ronin High-Orbit Harvester (gr-iridium)](colosseum-k/colosseum-k-009-gr-iridium/) — `colosseum-k-009` — PENDING
-- [Ronin Sea-Lane Watchman (AIS-catcher)](colosseum-k/colosseum-k-010-ais-catcher/) — `colosseum-k-010` — PENDING
-- [Ronin Meter Watchman (rtl-amr)](colosseum-k/colosseum-k-011-rtlamr/) — `colosseum-k-011` — PENDING
-- [Ronin False-Star Smith (gps-sdr-sim (shielded lab only))](colosseum-k/colosseum-k-012-gps-sdr-sim/) — `colosseum-k-012` — HOUSED-IN-PALACE
+<a id="why-shannon"></a>
+<details>
+<summary><strong>Why "Shannon"?</strong></summary>
 
-## Wing: colosseum-l
+It's named after Claude Shannon, the father of information theory. At its core, pentesting is an information problem: every probe reduces uncertainty about a system's state. The best tools maximize the signal gained from every request, turning those bits of knowledge into an exploit path.
 
-- [Ronin Pocket Examiner (MobSF)](colosseum-l/colosseum-l-001-mobsf/) — `colosseum-l-001` — PENDING
-- [Ronin Deft Needle (Frida)](colosseum-l/colosseum-l-002-frida/) — `colosseum-l-002` — PENDING
-- [Ronin Pocket Scout (Objection)](colosseum-l/colosseum-l-003-objection/) — `colosseum-l-003` — PENDING
+Also, we wanted you to be able to say, "Hey Claude, run Shannon" to find all the security flaws in your vibe-coded app.
 
-## Wing: colosseum-m
+</details>
 
-- [Ronin Mill Blade (ISF)](colosseum-m/colosseum-m-001-isf/) — `colosseum-m-001` — HOUSED-IN-PALACE
-- [Ronin Mill Scout (PLCScan)](colosseum-m/colosseum-m-002-plcscan/) — `colosseum-m-002` — HOUSED-IN-PALACE
-- [Ronin Hall Smith (BAC0)](colosseum-m/colosseum-m-003-bac0/) — `colosseum-m-003` — PENDING
-- [Ronin Hall Scout (KNXmap)](colosseum-m/colosseum-m-004-knxmap/) — `colosseum-m-004` — PENDING
+<a id="not-a-replacement-for-human-pentesters"></a>
+<details>
+<summary><strong>Not a replacement for human pentesters</strong></summary>
 
-## Wing: colosseum-o
+Shannon is built to work alongside expert pentesters and red teamers, not replace them. Great pentesters understand the business, chain attacks in ways nobody anticipated, and bring years of judgment that current models can't match.
 
-- [Ronin Many-Doors Ferryman (DET)](colosseum-o/colosseum-o-001-det/) — `colosseum-o-001` — PENDING
-- [Ronin Parcel Ferryman (PyExfil)](colosseum-o/colosseum-o-002-pyexfil/) — `colosseum-o-002` — PENDING
-- [Ronin Name-Road Ferryman (dnscat2)](colosseum-o/colosseum-o-003-dnscat2/) — `colosseum-o-003` — PENDING
-- [Ronin Sealed-Name Ferryman (godoh)](colosseum-o/colosseum-o-004-godoh/) — `colosseum-o-004` — HOUSED-IN-PALACE
-- [Ronin Ink Veiler (Steghide)](colosseum-o/colosseum-o-005-steghide/) — `colosseum-o-005` — HOUSED-IN-PALACE
-- [Ronin Cloak Veiler (Cloakify)](colosseum-o/colosseum-o-006-cloakify/) — `colosseum-o-006` — HOUSED-IN-PALACE
-- [Ronin Soundless Ferryman (quiet)](colosseum-o/colosseum-o-007-quiet/) — `colosseum-o-007` — HOUSED-IN-PALACE
-- [Ronin Sound Ferryman (ggwave)](colosseum-o/colosseum-o-008-ggwave/) — `colosseum-o-008` — HOUSED-IN-PALACE
+Shannon solves a different problem: there is far more software to test than security teams have time to cover. Critical systems get periodic expert assessments, while the long tail of internal apps, APIs, and fast-moving services rarely gets tested at all.
 
-## Wing: colosseum-p
+Shannon shifts pentesting left into the software development lifecycle (SDLC). Use it to run exploitation-backed tests against staging environments and releases at the cadence they actually ship, and save expert human time for the risks that need someone who knows the organization.
 
-- [Ronin Tireless Shaker (AFL++)](colosseum-p/colosseum-p-001-aflplusplus/) — `colosseum-p-001` — PENDING
-- [Ronin Patient Shaker (honggfuzz)](colosseum-p/colosseum-p-002-honggfuzz/) — `colosseum-p-002` — PENDING
-- [Ronin Shaker Smith (LibAFL)](colosseum-p/colosseum-p-003-libafl/) — `colosseum-p-003` — PENDING
+</details>
 
-## Wing: colosseum-q
+## Shannon in Action
 
-- [Ronin Wide Harvester (SpiderFoot)](colosseum-q/colosseum-q-001-spiderfoot/) — `colosseum-q-001` — PENDING
-- [Ronin Web Cartographer (Maltego CE)](colosseum-q/colosseum-q-002-maltego-ce/) — `colosseum-q-002` — OBTAIN-PENDING
-- [Ronin Alias Hound (Maigret)](colosseum-q/colosseum-q-003-maigret/) — `colosseum-q-003` — PENDING
-- [Ronin Patient Hound (Sherlock)](colosseum-q/colosseum-q-004-sherlock/) — `colosseum-q-004` — HOUSED-IN-PALACE
+![Shannon running an autonomous pentest](assets/Shannon3GIF.gif)
 
-## Wing: colosseum-r
+These reports are from Shannon OSS scans of Photoview 2.4.0, one of the applications in Doyensec's comparison of Aikido and XBOW. We ran Shannon against the same application version and evaluated its results separately. Read the [Doyensec study](https://doyensec.com/resources/ComparingAIApplicationSecurityTestingPlatforms_Doyensec.pdf) and our [Shannon follow-up comparison](docs/shannon-xbow-aikido-benchmark.md) for the methodology, limitations, costs, and results.
 
-- [Ronin False-Gate Herald (Evilginx)](colosseum-r/colosseum-r-001-evilginx/) — `colosseum-r-001` — PENDING
-- [Ronin Campaign Herald (GoPhish)](colosseum-r/colosseum-r-002-gophish/) — `colosseum-r-002` — PENDING
-- [Ronin Face Maskmaker (FaceFusion)](colosseum-r/colosseum-r-003-facefusion/) — `colosseum-r-003` — PENDING
-- [Ronin Voice Maskmaker (RVC)](colosseum-r/colosseum-r-004-rvc/) — `colosseum-r-004` — PENDING
-- [Ronin Living Maskmaker (DeepFaceLive)](colosseum-r/colosseum-r-005-deepfacelive/) — `colosseum-r-005` — PENDING
-- [Ronin Road Interpreter (Bob)](colosseum-r/colosseum-r-006-bob/) — `colosseum-r-006` — PENDING
 
-## Wing: colosseum-s
+| Model             | Report                                                                       | SARIF                                                            |
+| ----------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| DeepSeek v4 Flash | [View report](benchmark/photoview-deepseek-v4-flash.pdf) | [SARIF](benchmark/photoview-deepseek-v4-flash.sarif) |
+| Grok 4.6          | [View report](benchmark/photoview-grok-4-6.pdf)          | [SARIF](benchmark/photoview-grok-4-6.sarif)          |
+| Claude Opus 5     | [View report](benchmark/photoview-opus-5.pdf)            | [SARIF](benchmark/photoview-opus-5.sarif)            |
 
-- [Ronin Herd Shepherd (PowerCLI / vCenter tools)](colosseum-s/colosseum-s-001-powercli-vcenter-tools/) — `colosseum-s-001` — OBTAIN-PENDING
-- [Ronin Basement Gatekeeper (ipmitool / BMC audit scripts)](colosseum-s/colosseum-s-002-ipmitool/) — `colosseum-s-002` — PENDING
-- [Ronin Paper Blade (PRET)](colosseum-s/colosseum-s-003-pret/) — `colosseum-s-003` — PENDING
-- [Ronin Voice-Road Scout (SIPVicious)](colosseum-s/colosseum-s-004-sipvicious/) — `colosseum-s-004` — PENDING
-- [Ronin Image Examiner (DICOM tools / PyDicom)](colosseum-s/colosseum-s-005-pydicom/) — `colosseum-s-005` — PENDING
-- [Ronin Clinic Interpreter (HL7apy)](colosseum-s/colosseum-s-006-hl7apy/) — `colosseum-s-006` — PENDING
-- [Ronin Counting-House Blade (PyRFC / Bizploit / Meta-SAP)](colosseum-s/colosseum-s-007-pyrfc-bizploit-meta-sap/) — `colosseum-s-007` — PENDING
-- [Ronin Coin-Road Interpreter (ISO8583 tools / PyISO8583)](colosseum-s/colosseum-s-008-pyiso8583/) — `colosseum-s-008` — PENDING
-- [Ronin Iron-Hall Scout (Nmap NSE mainframe scripts)](colosseum-s/colosseum-s-009-nmap-nse-mainframe/) — `colosseum-s-009` — PENDING
-- [Ronin Iron-Hall Blade (TShOcker)](colosseum-s/colosseum-s-010-tshocker/) — `colosseum-s-010` — PENDING
+## Quick Start
 
-## Wing: colosseum-t
 
-- [Ronin Badge Locksmith (Proxmark3 (Iceman))](colosseum-t/colosseum-t-001-proxmark3-iceman/) — `colosseum-t-001` — PENDING
-- [Ronin Pulse Watchman (ChipWhisperer)](colosseum-t/colosseum-t-002-chipwhisperer/) — `colosseum-t-002` — PENDING
-- [Ronin Chip Smith (OpenOCD)](colosseum-t/colosseum-t-003-openocd/) — `colosseum-t-003` — PENDING
-- [Ronin Firmware Smith (Flashrom)](colosseum-t/colosseum-t-004-flashrom/) — `colosseum-t-004` — PENDING
-- [Ronin Signal Watchman (PulseView / sigrok)](colosseum-t/colosseum-t-005-pulseview-sigrok/) — `colosseum-t-005` — PENDING
-- [Ronin Bench Ferryman (Bus Pirate / Shikra)](colosseum-t/colosseum-t-006-bus-pirate/) — `colosseum-t-006` — PENDING
-- [Ronin Direct Blade (PCILeech)](colosseum-t/colosseum-t-007-pcileech/) — `colosseum-t-007` — PENDING
-- [Ronin Plug Blade (P4wnP1 A.L.O.A.)](colosseum-t/colosseum-t-008-p4wnp1/) — `colosseum-t-008` — PENDING
-- [Ronin Keystroke Blade (Hak5 (Rubber Ducky / Bash Bunny))](colosseum-t/colosseum-t-009-hak5/) — `colosseum-t-009` — HOUSED-IN-PALACE
-- [Ronin Poison-Plug Blade (PoisonTap)](colosseum-t/colosseum-t-010-poisontap/) — `colosseum-t-010` — PENDING
-- [Ronin Tag Locksmith (RFIDler)](colosseum-t/colosseum-t-011-rfidler/) — `colosseum-t-011` — PENDING
-- [Ronin Touch Ferryman (NFCGate)](colosseum-t/colosseum-t-012-nfcgate/) — `colosseum-t-012` — PENDING
-- [Ronin Kite Shepherd (MAVProxy)](colosseum-t/colosseum-t-013-mavproxy/) — `colosseum-t-013` — PENDING
-- [Ronin Kite Watchman (DJI DroneID-Receiver)](colosseum-t/colosseum-t-014-dji-droneid-receiver/) — `colosseum-t-014` — PENDING
-- [Ronin Cart Smith (can-utils)](colosseum-t/colosseum-t-015-can-utils/) — `colosseum-t-015` — PENDING
-- [Ronin Cart Scout (CaringCaribou)](colosseum-t/colosseum-t-016-caringcaribou/) — `colosseum-t-016` — PENDING
-- [Ronin Practice-Cart Smith (Kayak / UDSim)](colosseum-t/colosseum-t-017-kayak-udsim/) — `colosseum-t-017` — PENDING
-- [Ronin Hammer Blade (rowhammer-test / TRRespass)](colosseum-t/colosseum-t-018-rowhammer-test-trrespass/) — `colosseum-t-018` — PENDING
 
-## Wing: colosseum-u
+### Prerequisites
 
-- [Ronin Trial-House Mason (DetectionLab)](colosseum-u/colosseum-u-001-detectionlab/) — `colosseum-u-001` — PENDING
-- [Ronin Layered Watchman (Security Onion)](colosseum-u/colosseum-u-002-security-onion/) — `colosseum-u-002` — PENDING
-- [Ronin Tower Mason (srsRAN / Open5GS)](colosseum-u/colosseum-u-003-open5gs/) — `colosseum-u-003` — PENDING
-- [Ronin Signal Blade (SigPloit)](colosseum-u/colosseum-u-004-sigploit/) — `colosseum-u-004` — HOUSED-IN-PALACE
-- [Ronin Servant Scout (ROS-PenTesting / ROS2-Security-Tools)](colosseum-u/colosseum-u-005-ros-pentesting-ros2-security-tools/) — `colosseum-u-005` — PENDING
-- [Ronin Grid Mason (GridLAB-D)](colosseum-u/colosseum-u-006-gridlab-d/) — `colosseum-u-006` — PENDING
+- **Docker**: required for the worker container.
+- **Node.js 22+**: required for the recommended `npx` workflow.
+- **AI provider credentials**: Shannon runs on Anthropic, OpenAI, xAI, AWS Bedrock, and [any other provider](docs/ai-providers.md#any-other-provider) in the harness catalogue — each of which you can point at a proxy or LLM gateway through a [custom base URL](docs/ai-providers.md#custom-base-url), and a model the catalogue does not carry can be described with a [custom model configuration](docs/ai-providers.md#custom-model-configuration). You bring your own key, and Keygraph never proxies your model traffic. Shannon is provider-agnostic. See [AI providers](docs/ai-providers.md#suggested-models) for suggested model IDs.
+- **Cyber safeguards cleared with your provider**: Anthropic and OpenAI apply real-time safeguards to cyber-security workloads, which can interrupt a scan mid-run. Complete their guidance for legitimate security testers before your first run - see [AI providers](docs/ai-providers.md#cyber-safeguards-do-this-before-your-first-scan) and the [cyber verification announcement](https://github.com/KeygraphHQ/shannon/discussions/483).
 
-## Wing: colosseum-v
 
-- [Ronin Seal-Number Locksmith (RsaCtfTool)](colosseum-v/colosseum-v-001-rsactftool/) — `colosseum-v-001` — PENDING
-- [Ronin Padding Locksmith (PadBuster)](colosseum-v/colosseum-v-002-padbuster/) — `colosseum-v-002` — HOUSED-IN-PALACE
-- [Ronin Dice Locksmith (Untwister)](colosseum-v/colosseum-v-003-untwister/) — `colosseum-v-003` — HOUSED-IN-PALACE
-- [Ronin Logic Smith (Z3 (infrastructure))](colosseum-v/colosseum-v-004-z3-infrastructure/) — `colosseum-v-004` — PENDING
-- [Ronin Post-Quantum Gatekeeper (OQS-OpenSSL)](colosseum-v/colosseum-v-005-oqs-openssl/) — `colosseum-v-005` — PENDING
-- [Ronin Foundation Examiner (CHIPSEC)](colosseum-v/colosseum-v-006-chipsec/) — `colosseum-v-006` — PENDING
-- [Ronin Honey Scout (Honeyscanner)](colosseum-v/colosseum-v-007-honeyscanner/) — `colosseum-v-007` — PENDING
-- [Ronin Contract Examiner (Slither)](colosseum-v/colosseum-v-008-slither/) — `colosseum-v-008` — PENDING
-- [Ronin Contract Smith (Foundry)](colosseum-v/colosseum-v-009-foundry/) — `colosseum-v-009` — PENDING
-- [Ronin Deep Contract Examiner (Mythril)](colosseum-v/colosseum-v-010-mythril/) — `colosseum-v-010` — HOUSED-IN-PALACE
-- [Ronin Extension Examiner (CRXcavator)](colosseum-v/colosseum-v-011-crxcavator/) — `colosseum-v-011` — HOUSED-IN-PALACE
-- [Ronin Extension Anatomist (ExtAnalysis)](colosseum-v/colosseum-v-012-extanalysis/) — `colosseum-v-012` — HOUSED-IN-PALACE
-- [Ronin Assembly Dismantler (dnSpyEx / ILSpy)](colosseum-v/colosseum-v-013-dnspyex/) — `colosseum-v-013` — PENDING
-- [Ronin Bundle Smith (asar)](colosseum-v/colosseum-v-014-asar/) — `colosseum-v-014` — PENDING
-- [Ronin Memory Diver (Volatility 3)](colosseum-v/colosseum-v-015-volatility3/) — `colosseum-v-015` — PENDING
-- [Ronin Registry Diver (RegRipper / samdump2)](colosseum-v/colosseum-v-016-regripper/) — `colosseum-v-016` — PENDING
-- [Ronin Moat Ferryman (air-gap covert-channel PoCs (research))](colosseum-v/colosseum-v-017-air-gap-covert-channel-pocs-research/) — `colosseum-v-017` — SOURCED
-- [Ronin Lamp Watchman (LED/optical PoCs (research))](colosseum-v/colosseum-v-018-led-optical-pocs-research/) — `colosseum-v-018` — SOURCED
-- [Ronin Canvas Diver (GPU memory dump PoCs (research))](colosseum-v/colosseum-v-019-gpu-memory-dump-pocs-research/) — `colosseum-v-019` — HOUSED-IN-PALACE
-- [Ronin Ward Interpreter (CareLink/Medtronic decoders (lab research))](colosseum-v/colosseum-v-020-carelink-medtronic-decoders-lab-research/) — `colosseum-v-020` — HOUSED-IN-PALACE
-- [Ronin Quantum-Key Smith (OpenQKD harnesses (category))](colosseum-v/colosseum-v-021-openqkd-harnesses-category/) — `colosseum-v-021` — HOUSED-IN-PALACE
 
-## Wing: companions
+### Run Shannon
 
-- [Ronin Inner-Crate Watchman (amicontained (companion of CDK-Zero slot))](companions/extra-amicontained-amicontained/) — `extra-amicontained` — PENDING
-- [Ronin Quarry Examiner (open·kritt)](companions/extra-openkritt-open-kritt/) — `extra-openkritt` — HOUSED-IN-PALACE
-- [Ronin Many-Hammer Blade (TRRespass (companion of rowhammer-test slot))](companions/extra-trrespass-trrespass/) — `extra-trrespass` — PENDING
+> [!WARNING]
+> Shannon actively executes exploits. Run it only against applications and environments you own or have explicit written authorization to test. Do not run Shannon against production systems.
 
-Snapshots are HEAD trees via the Git Data API (byte-identical, verified per room); full commit history remains at each upstream. The 19 individual mirror repos created earlier under ronininc remain untouched pending the owner's ruling.
+```bash
+# Configure credentials with the interactive wizard.
+npx @keygraph/shannon@latest setup
+
+# Run a pentest against a source-available target.
+npx @keygraph/shannon@latest start \
+  -u https://your-app.com \
+  -r /path/to/your/repo
+```
+
+Shannon pulls the worker image from Docker Hub, starts the required local infrastructure, mounts the target repository read-only inside an ephemeral worker container, and writes results to a local workspace.
+
+For source builds, authenticated scans, provider-specific setup, and platform notes, see [Documentation](#documentation).
+
+> [!TIP]
+> **Prefer to use a subscription instead of API credits?**
+>
+> - **OpenAI Codex:** The latest version of Shannon supports ChatGPT Plus and Pro subscriptions. Follow the [OpenAI Codex subscription setup guide](docs/ai-providers.md#openai-codex-chatgpt-pluspro-subscription) to get started.
+> - **xAI (Grok):** The latest version of Shannon supports xAI subscriptions. Follow the [xAI subscription setup guide](docs/ai-providers.md#xai-grok-subscription) to get started.
+> - **Claude Code:** The latest version of Shannon does not support Claude Code subscriptions. Follow the [Claude Code subscription setup guide](docs/ai-providers.md#claude-code-subscription) to use version `1.9.0`, which is the final release built on the Claude Agent SDK.
+
+
+
+## Key Capabilities
+
+- **No exploit, no report**: Reports only vulnerabilities confirmed with a reproducible proof of concept, reducing speculative scanner noise.
+- **Advanced code analysis**: Maps architecture, trust boundaries, interfaces, data flows, and critical assets before sending credible attack paths to live pentesting agents.
+- **Autonomous execution**: Runs reconnaissance, analysis, exploitation, and reporting from a single command.
+- **Live terminal experience**: Simplifies scan setup and shows agent progress and results without exposing orchestration logs.
+- **Authenticated testing**: Supports credentials, login flows, TOTP, email authentication, focus areas, and rules of engagement through configuration.
+- **OWASP-focused coverage**: Tests for exploitable injection, XSS, SSRF, broken authentication, and broken authorization.
+- **Resumable workspaces**: Resumes interrupted scans without repeating completed work.
+- **Native CI/CD integrations**: Runs through the official GitHub Action or GitLab CI/CD component, preserves artifacts, publishes findings, and gates releases on proven vulnerabilities.
+- **Multi-format reports**: Produces evidence-rich PDF and Markdown reports plus JSON and SARIF 2.1.0. SARIF is enabled by default for exploit-mode scans.
+- **Provider agnostic and BYOK**: Supports Anthropic, OpenAI, xAI, AWS Bedrock, compatible APIs and LLM gateways, and local models served through Ollama, vLLM, or LM Studio.
+- **Private by design**: Runs in your infrastructure, stores results locally, and sends model requests directly to your chosen endpoint. A local endpoint keeps data inside your environment.
+
+
+
+## CI/CD Integrations
+
+Shannon can run continuously against deployed staging and development environments through official integrations for [GitHub Actions](https://github.com/KeygraphHQ/shannon-action) and [GitLab CI/CD](https://gitlab.com/KeygraphHQ/shannon-ci).
+
+Both integrations:
+
+- analyze the checked-out source repository while attacking a running target;
+- preserve PDF, Markdown, and SARIF reports as pipeline artifacts;
+- preserve scan and agent logs for debugging, including incomplete runs;
+- support pull-request, release, and scheduled pentests;
+- distinguish an incomplete assessment from a completed scan with no findings; and
+- optionally fail the pipeline when Shannon exploits a vulnerability at or above a configured severity threshold.
+
+A code-analysis hypothesis does not fail the pipeline. Severity gates count only findings with `status: exploited`.
+
+### GitHub Actions
+
+```yaml
+name: Shannon Pentest
+
+on:
+  workflow_dispatch:
+
+permissions:
+  security-events: write
+
+jobs:
+  pentest:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run Shannon
+        uses: KeygraphHQ/shannon-action@v1
+        with:
+          url: https://staging.example.com
+          api-key: ${{ secrets.SHANNON_AI_API_KEY }}
+          fail-on-severity: high
+          upload-sarif: true
+```
+
+The Action defaults `repo` to the checked-out GitHub workspace. It uploads one artifact containing the security assessment reports and SARIF, plus a separate run artifact containing scan and agent logs. Enabling `upload-sarif` publishes supported findings to GitHub code scanning.
+
+Requirements:
+
+- a private repository;
+- a runner with Docker and Docker Compose v2;
+- access to the running staging or development target; and
+- a model-provider credential stored as a GitHub Actions secret.
+
+See the [Shannon GitHub Action documentation](https://github.com/KeygraphHQ/shannon-action) and [GitHub Marketplace listing](https://github.com/marketplace/actions/shannon-ai-pentester).
+
+## Editions
+
+| Edition | What it is | Price |
+| --- | --- | --- |
+| **Shannon** (open source) | This repository. A complete autonomous pentester you run yourself, locally or in CI/CD, against an application whose source code you have. Well suited to individual developers and small teams. | Open source under AGPL-3.0. You pay only your own model costs. |
+| **Community Program** | Keygraph Pro at no cost, for U.S.-based 501(c)(3) nonprofits and for seed or pre-Series-A startups with 20 or fewer active developers. | $0 in cloud service fees while you qualify. |
+| **Pro** | Keygraph's cloud-hosted edition, managed by Keygraph, with every module included. | $50 per active developer per month. |
+| **Enterprise** | Everything in Pro, self-hosted in your own environment or fully air-gapped. | Custom. |
+
+See [keygraph.io/pricing](https://keygraph.io/pricing) for current prices and the full feature table.
+
+**Pro**, **Enterprise**, and the **Community Program** are powered by an enhanced, enterprise-grade version of the Shannon engine, and all three add:
+
+- **Black-box pentesting**: tests the running application from the outside, with no source code needed.
+- **Dependency (SCA) and secret checks**: SCA with reachability, and secrets scanning that includes repository history.
+- **Findings management**: one record per vulnerability per repository across scans and scanners, with status history, owners, SLAs, and dashboards.
+- **Fix pull requests and retests**: reviewable fix pull requests, with each fix verified by re-analysis and exploit replay, without a full rescan.
+- **Jira and access control**: two-way Jira sync, SSO, RBAC, and audit logs.
+
+No source code? Use the [Blackbox Pentester](https://keygraph.io/agentic-blackbox-pentester).
+
+[Compare Shannon, Pro, and Enterprise in detail →](docs/keygraph-platform.md)
+
+## Architecture
+
+Shannon combines multi-stage security code analysis with live reconnaissance and exploitation:
+
+```mermaid
+flowchart TD
+    S["Source code"] --> EXISTING["Recon + vulnerability analysis"]
+    S --> SAST["Agentic security code analysis"]
+
+    EXISTING -- "Pentest candidates" --> REC["Finding reconciliation<br/>(merge + deduplicate)"]
+    SAST -- "SAST candidates" --> REC
+
+    REC -- "Reconciled exploitation queue" --> EXP["Exploitation agents"]
+    APP["Running application"] --> EXP
+
+    EXP -- "Exploit demonstrated" --> REPORT["Reporting<br/>PDF · Markdown · SARIF"]
+    EXP -- "No exploit demonstrated" --> DROP["Discard"]
+
+    REPORT --> CICD["CI/CD gate"]
+```
+
+
+
+Stage by stage:
+
+1. **Recon and vulnerability analysis** explores the running application, ties runtime behavior back to the source, and runs specialized agents across Injection, XSS, SSRF, Authentication, and Authorization.
+2. **Agentic security code analysis** maps the application's architecture, trust boundaries, exposed interfaces, dependencies, data flows, and high-risk assets, then opens targeted investigations against them.
+3. **Finding reconciliation** merges both streams of candidates, deduplicates the overlap, and groups what remains into an exploitation queue.
+4. **Exploitation agents** attempt real proof-of-concept attacks against the running application.
+5. **Validation** throws out every candidate Shannon can't demonstrate.
+6. **Reporting** produces PDF and Markdown reports with the evidence attached, plus structured JSON and SARIF for downstream systems.
+
+Only live-validated vulnerabilities become Shannon pentest findings or count toward CI/CD severity gates.
+
+Each scan runs in an ephemeral Docker container with an isolated workspace and per-invocation orchestration.
+
+## Documentation
+
+Use these guides for operational detail:
+
+
+| Guide                                                     | Use it for                                                                                                                                                                |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Source build and CLI commands](docs/development.md)      | Cloning, building, common commands, output paths, and local development.                                                                                                  |
+| [Configuration](docs/configuration.md)                    | Authenticated testing, login flows, rules of engagement, and report filters.                                                                                              |
+| [AI providers](docs/ai-providers.md)                      | Selecting the model, the supported providers (Anthropic, OpenAI, xAI, AWS Bedrock, and any other Pi-supported provider), and custom LLM gateways.                             |
+| [Platforms and networking](docs/platforms.md)             | Windows/WSL2, Linux, macOS, Docker networking, local apps, and custom hostnames.                                                                                          |
+| [Workspaces and resuming](docs/workspaces.md)             | Naming workspaces, resuming interrupted scans, and workspace storage.                                                                                                     |
+| [Safety and limitations](docs/safety.md)                  | Authorized-use requirements, non-production guidance, mutative effects, cost, and model caveats.                                                                          |
+| [Coverage and roadmap](docs/coverage-roadmap.md)          | Current vulnerability coverage and planned work.                                                                                                                          |
+| [Pro and Enterprise](docs/keygraph-platform.md)           | Shannon compared with Pro, Enterprise, and the Community Program: black-box pentesting, SCA and secrets, findings management, fix pull requests, retests, Jira, and deployment. |
+
+
+
+
+## Safety, Scope, and Limitations
+
+Shannon is not a passive scanner. Its exploitation agents can create users, submit forms, mutate application state, trigger outbound requests, and otherwise affect the target system. Use sandboxed, staging, or local development environments with disposable data.
+
+You are responsible for using Shannon legally and ethically. Do not point Shannon at systems, repositories, or applications you do not own or do not have explicit authorization to test.
+
+Important limitations:
+
+- Shannon is tuned for fast, code-informed pentesting in everyday development and CI/CD. Exhaustive agentic SAST, broader scanner coverage, centralized governance, and full-lifecycle vulnerability management are delivered through Pro, Enterprise, and the Community Program.
+- Findings still require human review. LLM-generated reports can contain weakly supported or incorrect details.
+- Anthropic, OpenAI, xAI, and AWS Bedrock are built-in providers, and any other provider in the harness catalogue works too — each reachable through a custom base URL that points it at a proxy or LLM gateway. Model capability varies, and a model that does not follow Shannon's instructions or tool-use constraints reliably will produce weaker results.
+- A full run can take roughly 1 to 1.5 hours and may incur LLM API costs depending on model pricing and application complexity.
+- Do not scan untrusted or adversarial codebases. AI-powered tools that read source code can be exposed to prompt injection.
+
+Read the full [Safety and limitations](docs/safety.md) guide before running Shannon in a new environment.
+
+## License
+
+Shannon is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+
+Commercial and enterprise licensing is available for organizations that need different license terms, commercial support, private redistribution, managed-service use, or broader deployment options, including Keygraph Pro and Enterprise.
+
+For commercial licensing, contact [shannon@keygraph.io](mailto:shannon@keygraph.io).
+
+## Acknowledgements
+
+Thanks to [Pi](https://github.com/earendil-works/pi),
+[Playwright CLI](https://github.com/microsoft/playwright-cli),
+and [Mantis](https://github.com/google/mantis).
+
+See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for licensing and attribution details.
+
+## About Keygraph
+
+**Keygraph** is the company behind Shannon. It also builds **Keygraph Pro** and **Keygraph Enterprise**, the commercial editions that close the full AppSec lifecycle and run an enhanced build of Shannon as their pentesting engine.
+
+## Community and Support
+
+**Community office hours** are available for hands-on help with bugs, deployments, and configuration questions.
+
+- US/EU: Thursday, 10:00 AM PT
+- Asia: Thursday, 2:00 PM IST
+- [Book a slot](https://cal.com/george-flores-keygraph/shannon-community-office-hours)
+
+[Join Discord](https://discord.gg/cmctpMBXwE) to ask questions, share feedback, and connect with other Shannon users.
+
+At this time, Keygraph is not accepting external code contributions. Issues are welcome for bug reports and feature requests:
+
+- [Report bugs](https://github.com/KeygraphHQ/shannon/issues)
+- [Suggest features](https://github.com/KeygraphHQ/shannon/discussions)
+
+Stay connected:
+
+- [Keygraph website](https://keygraph.io)
+- [Twitter/X: @KeygraphHQ](https://twitter.com/KeygraphHQ)
+- [LinkedIn: Keygraph](https://linkedin.com/company/keygraph)
+
+
+
+## Common Questions
+
+
+
+### Can I self-host Shannon?
+
+Yes. Shannon runs inside your infrastructure in an ephemeral worker container. It mounts the repository read-only and writes results to a local workspace.
+
+Keygraph never receives your source code and never proxies your model traffic. Your model requests go straight to the provider or endpoint you configure, and they carry source and application context with them. Point Shannon at a locally hosted endpoint and that traffic stays inside your environment too.
+
+### Does Shannon support bring your own key (BYOK)?
+
+Yes, always. You provide the LLM credentials Shannon uses to run a pentest, in every deployment, open source and commercial. Keygraph never proxies your model traffic.
+
+### Does Shannon output SARIF?
+
+Yes. Shannon emits SARIF 2.1.0, the OASIS standard format for static analysis results, alongside structured JSON. Any SARIF consumer reads it: code scanning services, vulnerability management platforms, security dashboards, and CI/CD pipelines. It is written by default on exploit-mode scans; set `report.sarif` to `"false"` in your configuration file to opt out.
+
+### Which AI providers does Shannon support?
+
+Anthropic, OpenAI, xAI, and AWS Bedrock are built in and configured directly by provider ID. Beyond those, Shannon runs on any provider in the Pi harness catalogue, named the same `<provider>:<model-id>` way. Any provider can be pointed at a proxy or LLM gateway through a custom base URL, which overrides only the endpoint and keeps that provider's API dialect. A model the catalogue does not carry, such as one a router or gateway serves under its own ID, or a self-hosted model, is described in a [custom model configuration](docs/ai-providers.md#custom-model-configuration) file and passed with `--models-config`. Shannon uses a single unified model setting throughout a pentest.
+
+### Can I run Shannon on a local or self-hosted model?
+
+Shannon works with local models served through Ollama, vLLM, or LM Studio, which expose an OpenAI-compatible endpoint, as well as routers such as OpenRouter and LLM gateways such as LiteLLM. A model the harness catalogue does not carry, which most self-hosted models are, is described in a [custom model configuration](docs/ai-providers.md#custom-model-configuration) file passed with `--models-config`; routers and gateways can also be reached with a custom base URL. Capability varies, and a model that does not follow Shannon's instructions or tool-use constraints reliably will produce weaker pentests than a frontier model, so take this path only if you know how your chosen model behaves. See [Local and self-hosted models](docs/ai-providers.md#local-and-self-hosted-models).
+
+### Does Shannon actually exploit vulnerabilities, or just scan?
+
+Shannon executes real exploits. It reports a finding only when it has produced a working proof-of-concept, and discards hypotheses it cannot prove. It is a pentester, not a passive scanner.
+
+**Built by [Keygraph](https://keygraph.io)**
