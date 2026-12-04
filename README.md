@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 115, "NO-SOURCE": 1, "PENDING": 136, "OBTAIN-PENDING": 2, "SOURCED": 2} — 134 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 119, "NO-SOURCE": 1, "PENDING": 132, "OBTAIN-PENDING": 2, "SOURCED": 2} — 138 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -132,11 +132,11 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Script Blade (XSStrike)](colosseum-f/colosseum-f-010-xsstrike/) — `colosseum-f-010` — HOUSED-IN-PALACE
 - [Ronin Permission Scout (Autorize)](colosseum-f/colosseum-f-011-autorize/) — `colosseum-f-011` — HOUSED-IN-PALACE
 - [Ronin Storm Blade (Turbo Intruder)](colosseum-f/colosseum-f-012-turbo-intruder/) — `colosseum-f-012` — HOUSED-IN-PALACE
-- [Ronin Template Blade (SSTImap / Tplmap)](colosseum-f/colosseum-f-013-sstimap/) — `colosseum-f-013` — PENDING
-- [Ronin Loose-Cellar Blade (NoSQLMap / nosqli)](colosseum-f/colosseum-f-014-nosqlmap/) — `colosseum-f-014` — PENDING
+- [Ronin Template Blade (SSTImap / Tplmap)](colosseum-f/colosseum-f-013-sstimap/) — `colosseum-f-013` — HOUSED-IN-PALACE
+- [Ronin Loose-Cellar Blade (NoSQLMap / nosqli)](colosseum-f/colosseum-f-014-nosqlmap/) — `colosseum-f-014` — HOUSED-IN-PALACE
 - [Ronin Directory Blade (LDAPFragger)](colosseum-f/colosseum-f-015-ldapfragger/) — `colosseum-f-015` — HOUSED-IN-PALACE
-- [Ronin Scroll Blade (XXEinjector)](colosseum-f/colosseum-f-016-xxeinjector/) — `colosseum-f-016` — PENDING
-- [Ronin Branch Shaker (ppfuzz)](colosseum-f/colosseum-f-017-ppfuzz/) — `colosseum-f-017` — PENDING
+- [Ronin Scroll Blade (XXEinjector)](colosseum-f/colosseum-f-016-xxeinjector/) — `colosseum-f-016` — HOUSED-IN-PALACE
+- [Ronin Branch Shaker (ppfuzz)](colosseum-f/colosseum-f-017-ppfuzz/) — `colosseum-f-017` — HOUSED-IN-PALACE
 - [Ronin Borrowed Ferryman (Gopherus / SSRFmap)](colosseum-f/colosseum-f-018-ssrfmap/) — `colosseum-f-018` — PENDING
 - [Ronin Hidden-Cargo Ferryman (HTTP Request Smuggler / smuggler.py)](colosseum-f/colosseum-f-019-http-request-smuggler/) — `colosseum-f-019` — PENDING
 - [Ronin Passport Gatekeeper (SAMLRaider)](colosseum-f/colosseum-f-020-samlraider/) — `colosseum-f-020` — PENDING
