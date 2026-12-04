@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 108, "NO-SOURCE": 1, "PENDING": 143, "OBTAIN-PENDING": 2, "SOURCED": 2} — 127 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 115, "NO-SOURCE": 1, "PENDING": 136, "OBTAIN-PENDING": 2, "SOURCED": 2} — 134 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -124,14 +124,14 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Query Scout (InQL)](colosseum-f/colosseum-f-002-inql/) — `colosseum-f-002` — HOUSED-IN-PALACE
 - [Ronin Volley Blade (BatchQL)](colosseum-f/colosseum-f-003-batchql/) — `colosseum-f-003` — HOUSED-IN-PALACE
 - [Ronin Query Watchman (GraphQL-Cop)](colosseum-f/colosseum-f-004-graphql-cop/) — `colosseum-f-004` — HOUSED-IN-PALACE
-- [Ronin Token Locksmith (jwt_tool)](colosseum-f/colosseum-f-005-jwt-tool/) — `colosseum-f-005` — PENDING
-- [Ronin Hidden-Road Scout (Kiterunner)](colosseum-f/colosseum-f-006-kiterunner/) — `colosseum-f-006` — PENDING
-- [Ronin Hidden-Param Scout (Arjun)](colosseum-f/colosseum-f-007-arjun/) — `colosseum-f-007` — PENDING
-- [Ronin Command Blade (Commix)](colosseum-f/colosseum-f-008-commix/) — `colosseum-f-008` — PENDING
-- [Ronin Filepath Blade (LFISuite / Kadimus)](colosseum-f/colosseum-f-009-lfisuite-kadimus/) — `colosseum-f-009` — PENDING
+- [Ronin Token Locksmith (jwt_tool)](colosseum-f/colosseum-f-005-jwt-tool/) — `colosseum-f-005` — HOUSED-IN-PALACE
+- [Ronin Hidden-Road Scout (Kiterunner)](colosseum-f/colosseum-f-006-kiterunner/) — `colosseum-f-006` — HOUSED-IN-PALACE
+- [Ronin Hidden-Param Scout (Arjun)](colosseum-f/colosseum-f-007-arjun/) — `colosseum-f-007` — HOUSED-IN-PALACE
+- [Ronin Command Blade (Commix)](colosseum-f/colosseum-f-008-commix/) — `colosseum-f-008` — HOUSED-IN-PALACE
+- [Ronin Filepath Blade (LFISuite / Kadimus)](colosseum-f/colosseum-f-009-lfisuite-kadimus/) — `colosseum-f-009` — HOUSED-IN-PALACE
 - [Ronin Script Blade (XSStrike)](colosseum-f/colosseum-f-010-xsstrike/) — `colosseum-f-010` — HOUSED-IN-PALACE
-- [Ronin Permission Scout (Autorize)](colosseum-f/colosseum-f-011-autorize/) — `colosseum-f-011` — PENDING
-- [Ronin Storm Blade (Turbo Intruder)](colosseum-f/colosseum-f-012-turbo-intruder/) — `colosseum-f-012` — PENDING
+- [Ronin Permission Scout (Autorize)](colosseum-f/colosseum-f-011-autorize/) — `colosseum-f-011` — HOUSED-IN-PALACE
+- [Ronin Storm Blade (Turbo Intruder)](colosseum-f/colosseum-f-012-turbo-intruder/) — `colosseum-f-012` — HOUSED-IN-PALACE
 - [Ronin Template Blade (SSTImap / Tplmap)](colosseum-f/colosseum-f-013-sstimap/) — `colosseum-f-013` — PENDING
 - [Ronin Loose-Cellar Blade (NoSQLMap / nosqli)](colosseum-f/colosseum-f-014-nosqlmap/) — `colosseum-f-014` — PENDING
 - [Ronin Directory Blade (LDAPFragger)](colosseum-f/colosseum-f-015-ldapfragger/) — `colosseum-f-015` — HOUSED-IN-PALACE
