@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 119, "NO-SOURCE": 1, "PENDING": 132, "OBTAIN-PENDING": 2, "SOURCED": 2} — 138 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 122, "NO-SOURCE": 1, "PENDING": 129, "OBTAIN-PENDING": 2, "SOURCED": 2} — 141 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -137,9 +137,9 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Directory Blade (LDAPFragger)](colosseum-f/colosseum-f-015-ldapfragger/) — `colosseum-f-015` — HOUSED-IN-PALACE
 - [Ronin Scroll Blade (XXEinjector)](colosseum-f/colosseum-f-016-xxeinjector/) — `colosseum-f-016` — HOUSED-IN-PALACE
 - [Ronin Branch Shaker (ppfuzz)](colosseum-f/colosseum-f-017-ppfuzz/) — `colosseum-f-017` — HOUSED-IN-PALACE
-- [Ronin Borrowed Ferryman (Gopherus / SSRFmap)](colosseum-f/colosseum-f-018-ssrfmap/) — `colosseum-f-018` — PENDING
-- [Ronin Hidden-Cargo Ferryman (HTTP Request Smuggler / smuggler.py)](colosseum-f/colosseum-f-019-http-request-smuggler/) — `colosseum-f-019` — PENDING
-- [Ronin Passport Gatekeeper (SAMLRaider)](colosseum-f/colosseum-f-020-samlraider/) — `colosseum-f-020` — PENDING
+- [Ronin Borrowed Ferryman (Gopherus / SSRFmap)](colosseum-f/colosseum-f-018-ssrfmap/) — `colosseum-f-018` — HOUSED-IN-PALACE
+- [Ronin Hidden-Cargo Ferryman (HTTP Request Smuggler / smuggler.py)](colosseum-f/colosseum-f-019-http-request-smuggler/) — `colosseum-f-019` — HOUSED-IN-PALACE
+- [Ronin Passport Gatekeeper (SAMLRaider)](colosseum-f/colosseum-f-020-samlraider/) — `colosseum-f-020` — HOUSED-IN-PALACE
 - [Ronin Covenant Gatekeeper (OAuth-Tester / Burp OAuth scanner)](colosseum-f/colosseum-f-021-burp-oauth-scanner/) — `colosseum-f-021` — PENDING
 - [Ronin Crossroads Scout (Corsy / CORScanner)](colosseum-f/colosseum-f-022-corsy-corscanner/) — `colosseum-f-022` — PENDING
 - [Ronin Messenger Watchman (PostMessage-Tracker)](colosseum-f/colosseum-f-023-postmessage-tracker/) — `colosseum-f-023` — PENDING
