@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 101, "NO-SOURCE": 1, "PENDING": 151, "OBTAIN-PENDING": 2, "SOURCED": 2} — 119 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 108, "NO-SOURCE": 1, "PENDING": 143, "OBTAIN-PENDING": 2, "SOURCED": 2} — 127 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -112,18 +112,18 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Sky Scout (SkyArk)](colosseum-e/colosseum-e-010-skyark/) — `colosseum-e-010` — HOUSED-IN-PALACE
 - [Ronin River Standard (Pacu)](colosseum-e/colosseum-e-011-pacu/) — `colosseum-e-011` — HOUSED-IN-PALACE
 - [Ronin Many-Clouds Scout (ScoutSuite)](colosseum-e/colosseum-e-012-scoutsuite/) — `colosseum-e-012` — HOUSED-IN-PALACE
-- [Ronin Cloud Hound (CloudFox)](colosseum-e/colosseum-e-013-cloudfox/) — `colosseum-e-013` — PENDING
-- [Ronin Cloud Watchman (Prowler)](colosseum-e/colosseum-e-014-prowler/) — `colosseum-e-014` — PENDING
+- [Ronin Cloud Hound (CloudFox)](colosseum-e/colosseum-e-013-cloudfox/) — `colosseum-e-013` — HOUSED-IN-PALACE
+- [Ronin Cloud Watchman (Prowler)](colosseum-e/colosseum-e-014-prowler/) — `colosseum-e-014` — DEFERRED
 - [Ronin Console Gatekeeper (aws_consoler)](colosseum-e/colosseum-e-015-aws-consoler/) — `colosseum-e-015` — HOUSED-IN-PALACE
-- [Ronin Open-Sky Scout (CloudEnum)](colosseum-e/colosseum-e-016-cloudenum/) — `colosseum-e-016` — PENDING
-- [Ronin Bucket Harvester (S3Scanner)](colosseum-e/colosseum-e-017-s3scanner/) — `colosseum-e-017` — PENDING
+- [Ronin Open-Sky Scout (CloudEnum)](colosseum-e/colosseum-e-016-cloudenum/) — `colosseum-e-016` — HOUSED-IN-PALACE
+- [Ronin Bucket Harvester (S3Scanner)](colosseum-e/colosseum-e-017-s3scanner/) — `colosseum-e-017` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-f
 
-- [Ronin Query Blade (GraphQLmap / Clairvoyance)](colosseum-f/colosseum-f-001-clairvoyance/) — `colosseum-f-001` — PENDING
-- [Ronin Query Scout (InQL)](colosseum-f/colosseum-f-002-inql/) — `colosseum-f-002` — PENDING
-- [Ronin Volley Blade (BatchQL)](colosseum-f/colosseum-f-003-batchql/) — `colosseum-f-003` — PENDING
-- [Ronin Query Watchman (GraphQL-Cop)](colosseum-f/colosseum-f-004-graphql-cop/) — `colosseum-f-004` — PENDING
+- [Ronin Query Blade (GraphQLmap / Clairvoyance)](colosseum-f/colosseum-f-001-clairvoyance/) — `colosseum-f-001` — HOUSED-IN-PALACE
+- [Ronin Query Scout (InQL)](colosseum-f/colosseum-f-002-inql/) — `colosseum-f-002` — HOUSED-IN-PALACE
+- [Ronin Volley Blade (BatchQL)](colosseum-f/colosseum-f-003-batchql/) — `colosseum-f-003` — HOUSED-IN-PALACE
+- [Ronin Query Watchman (GraphQL-Cop)](colosseum-f/colosseum-f-004-graphql-cop/) — `colosseum-f-004` — HOUSED-IN-PALACE
 - [Ronin Token Locksmith (jwt_tool)](colosseum-f/colosseum-f-005-jwt-tool/) — `colosseum-f-005` — PENDING
 - [Ronin Hidden-Road Scout (Kiterunner)](colosseum-f/colosseum-f-006-kiterunner/) — `colosseum-f-006` — PENDING
 - [Ronin Hidden-Param Scout (Arjun)](colosseum-f/colosseum-f-007-arjun/) — `colosseum-f-007` — PENDING
