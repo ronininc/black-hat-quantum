@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 122, "NO-SOURCE": 1, "PENDING": 129, "OBTAIN-PENDING": 2, "SOURCED": 2} — 141 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 10, "HOUSED-IN-PALACE": 133, "NO-SOURCE": 1, "PENDING": 118, "OBTAIN-PENDING": 2, "SOURCED": 2} — 152 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -140,17 +140,17 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Borrowed Ferryman (Gopherus / SSRFmap)](colosseum-f/colosseum-f-018-ssrfmap/) — `colosseum-f-018` — HOUSED-IN-PALACE
 - [Ronin Hidden-Cargo Ferryman (HTTP Request Smuggler / smuggler.py)](colosseum-f/colosseum-f-019-http-request-smuggler/) — `colosseum-f-019` — HOUSED-IN-PALACE
 - [Ronin Passport Gatekeeper (SAMLRaider)](colosseum-f/colosseum-f-020-samlraider/) — `colosseum-f-020` — HOUSED-IN-PALACE
-- [Ronin Covenant Gatekeeper (OAuth-Tester / Burp OAuth scanner)](colosseum-f/colosseum-f-021-burp-oauth-scanner/) — `colosseum-f-021` — PENDING
-- [Ronin Crossroads Scout (Corsy / CORScanner)](colosseum-f/colosseum-f-022-corsy-corscanner/) — `colosseum-f-022` — PENDING
-- [Ronin Messenger Watchman (PostMessage-Tracker)](colosseum-f/colosseum-f-023-postmessage-tracker/) — `colosseum-f-023` — PENDING
-- [Ronin Exposed-Store Harvester (git-dumper / GitTools)](colosseum-f/colosseum-f-024-git-dumper/) — `colosseum-f-024` — PENDING
-- [Ronin Leavings Harvester (ds_store_exp)](colosseum-f/colosseum-f-025-ds-store-exp/) — `colosseum-f-025` — PENDING
-- [Ronin Vacant-Lot Blade (Subzy / subjack)](colosseum-f/colosseum-f-026-subjack/) — `colosseum-f-026` — PENDING
-- [Ronin Wall Veiler (BypassWAF)](colosseum-f/colosseum-f-027-bypasswaf/) — `colosseum-f-027` — PENDING
-- [Ronin Wall Scout (wafw00f)](colosseum-f/colosseum-f-028-wafw00f/) — `colosseum-f-028` — PENDING
-- [Ronin Deep-Well Harvester (ParamMiner)](colosseum-f/colosseum-f-029-paramminer/) — `colosseum-f-029` — PENDING
-- [Ronin Rebinding Ferryman (Singularity of Origin)](colosseum-f/colosseum-f-030-singularity/) — `colosseum-f-030` — PENDING
-- [Ronin Shadow Servant (ShadowWorkers)](colosseum-f/colosseum-f-031-shadowworkers/) — `colosseum-f-031` — PENDING
+- [Ronin Covenant Gatekeeper (OAuth-Tester / Burp OAuth scanner)](colosseum-f/colosseum-f-021-burp-oauth-scanner/) — `colosseum-f-021` — HOUSED-IN-PALACE
+- [Ronin Crossroads Scout (Corsy / CORScanner)](colosseum-f/colosseum-f-022-corsy-corscanner/) — `colosseum-f-022` — HOUSED-IN-PALACE
+- [Ronin Messenger Watchman (PostMessage-Tracker)](colosseum-f/colosseum-f-023-postmessage-tracker/) — `colosseum-f-023` — HOUSED-IN-PALACE
+- [Ronin Exposed-Store Harvester (git-dumper / GitTools)](colosseum-f/colosseum-f-024-git-dumper/) — `colosseum-f-024` — HOUSED-IN-PALACE
+- [Ronin Leavings Harvester (ds_store_exp)](colosseum-f/colosseum-f-025-ds-store-exp/) — `colosseum-f-025` — HOUSED-IN-PALACE
+- [Ronin Vacant-Lot Blade (Subzy / subjack)](colosseum-f/colosseum-f-026-subjack/) — `colosseum-f-026` — HOUSED-IN-PALACE
+- [Ronin Wall Veiler (BypassWAF)](colosseum-f/colosseum-f-027-bypasswaf/) — `colosseum-f-027` — HOUSED-IN-PALACE
+- [Ronin Wall Scout (wafw00f)](colosseum-f/colosseum-f-028-wafw00f/) — `colosseum-f-028` — HOUSED-IN-PALACE
+- [Ronin Deep-Well Harvester (ParamMiner)](colosseum-f/colosseum-f-029-paramminer/) — `colosseum-f-029` — HOUSED-IN-PALACE
+- [Ronin Rebinding Ferryman (Singularity of Origin)](colosseum-f/colosseum-f-030-singularity/) — `colosseum-f-030` — HOUSED-IN-PALACE
+- [Ronin Shadow Servant (ShadowWorkers)](colosseum-f/colosseum-f-031-shadowworkers/) — `colosseum-f-031` — HOUSED-IN-PALACE
 - [Ronin Gadget Smith (ysoserial)](colosseum-f/colosseum-f-032-ysoserial/) — `colosseum-f-032` — PENDING
 - [Ronin Chain Smith (ysoserial.net)](colosseum-f/colosseum-f-033-ysoserial-net/) — `colosseum-f-033` — PENDING
 - [Ronin Pearl-Chain Smith (phpggc)](colosseum-f/colosseum-f-034-phpggc/) — `colosseum-f-034` — PENDING
