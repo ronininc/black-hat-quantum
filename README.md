@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 5, "HOUSED-IN-PALACE": 49, "PENDING": 207, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 63 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 5, "HOUSED-IN-PALACE": 50, "PENDING": 206, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 64 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -27,7 +27,7 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Ember Drillmaster (Atomic Red Team / Invoke-Atomic)](colosseum-a/colosseum-a-002-atomic-red-team/) — `colosseum-a-002` — DEFERRED
 - [Ronin Distant Standard (Mythic)](colosseum-a/colosseum-a-003-mythic/) — `colosseum-a-003` — HOUSED-IN-PALACE
 - [Ronin Shard Standard (Sliver)](colosseum-a/colosseum-a-004-sliver/) — `colosseum-a-004` — PENDING
-- [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — PENDING
+- [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — HOUSED-IN-PALACE
 - [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — DEFERRED
 - [Ronin Fever Wanderer (Infection Monkey)](colosseum-a/colosseum-a-007-infection-monkey/) — `colosseum-a-007` — DEFERRED
 - [Ronin War Cartographer (ATT&CK Navigator (the map — judges, does not fight))](colosseum-a/colosseum-a-008-att-ck-navigator-the-map-judges-does-not-fight/) — `colosseum-a-008` — PENDING
