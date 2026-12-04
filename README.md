@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 13, "HOUSED-IN-PALACE": 148, "NO-SOURCE": 1, "PENDING": 100, "OBTAIN-PENDING": 2, "SOURCED": 2} — 170 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 13, "HOUSED-IN-PALACE": 150, "NO-SOURCE": 1, "PENDING": 98, "OBTAIN-PENDING": 2, "SOURCED": 2} — 172 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -179,11 +179,11 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Runner Blade (Gato / Gato-X)](colosseum-h/colosseum-h-010-gato-x/) — `colosseum-h-010` — HOUSED-IN-PALACE
 - [Ronin Cache Blade (Pipeline-Goat / Cacheract)](colosseum-h/colosseum-h-011-pipeline-goat-cacheract/) — `colosseum-h-011` — DEFERRED
 - [Ronin Stores Watchman (Dependency-Check / OSV-Scanner)](colosseum-h/colosseum-h-012-dependency-check/) — `colosseum-h-012` — HOUSED-IN-PALACE
-- [Ronin Honest Sealer (Cosign / Rekor (audit mode))](colosseum-h/colosseum-h-013-cosign/) — `colosseum-h-013` — PENDING
+- [Ronin Honest Sealer (Cosign / Rekor (audit mode))](colosseum-h/colosseum-h-013-cosign/) — `colosseum-h-013` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-i
 
-- [Ronin Whole-Estate Scout (PEASS-ng)](colosseum-i/colosseum-i-001-peass-ng/) — `colosseum-i-001` — PENDING
+- [Ronin Whole-Estate Scout (PEASS-ng)](colosseum-i/colosseum-i-001-peass-ng/) — `colosseum-i-001` — HOUSED-IN-PALACE
 - [Ronin Field Scout (LinEnum)](colosseum-i/colosseum-i-002-linenum/) — `colosseum-i-002` — HOUSED-IN-PALACE
 - [Ronin Smart Field Scout (LSE)](colosseum-i/colosseum-i-003-marshalsec/) — `colosseum-i-003` — PENDING
 - [Ronin Patient Watchman (pspy)](colosseum-i/colosseum-i-004-pspy/) — `colosseum-i-004` — PENDING
