@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 92, "NO-SOURCE": 1, "PENDING": 160, "OBTAIN-PENDING": 2, "SOURCED": 2} — 110 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 97, "NO-SOURCE": 1, "PENDING": 155, "OBTAIN-PENDING": 2, "SOURCED": 2} — 115 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -100,12 +100,12 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 
 ## Wing: colosseum-e
 
-- [Ronin Cloud Cartographer (ROADtools)](colosseum-e/colosseum-e-001-roadtools/) — `colosseum-e-001` — PENDING
-- [Ronin Graph Ferryman (GraphRunner)](colosseum-e/colosseum-e-002-graphrunner/) — `colosseum-e-002` — PENDING
-- [Ronin Cloud Smith (AADInternals)](colosseum-e/colosseum-e-003-aadinternals/) — `colosseum-e-003` — PENDING
+- [Ronin Cloud Cartographer (ROADtools)](colosseum-e/colosseum-e-001-roadtools/) — `colosseum-e-001` — HOUSED-IN-PALACE
+- [Ronin Graph Ferryman (GraphRunner)](colosseum-e/colosseum-e-002-graphrunner/) — `colosseum-e-002` — HOUSED-IN-PALACE
+- [Ronin Cloud Smith (AADInternals)](colosseum-e/colosseum-e-003-aadinternals/) — `colosseum-e-003` — HOUSED-IN-PALACE
 - [Ronin Token Gatekeeper (TokenTactics)](colosseum-e/colosseum-e-004-tokentactics/) — `colosseum-e-004` — HOUSED-IN-PALACE
-- [Ronin Letter Reaper (MailSniper)](colosseum-e/colosseum-e-005-mailsniper/) — `colosseum-e-005` — PENDING
-- [Ronin Letter Blade (Ruler)](colosseum-e/colosseum-e-006-ruler/) — `colosseum-e-006` — PENDING
+- [Ronin Letter Reaper (MailSniper)](colosseum-e/colosseum-e-005-mailsniper/) — `colosseum-e-005` — HOUSED-IN-PALACE
+- [Ronin Letter Blade (Ruler)](colosseum-e/colosseum-e-006-ruler/) — `colosseum-e-006` — HOUSED-IN-PALACE
 - [Ronin Cloud Standard (MAAD-AF)](colosseum-e/colosseum-e-007-maad-af/) — `colosseum-e-007` — PENDING
 - [Ronin Fine-Rain Scout (o365spray)](colosseum-e/colosseum-e-008-o365spray/) — `colosseum-e-008` — PENDING
 - [Ronin Second-Gate Scout (MFASweep)](colosseum-e/colosseum-e-009-mfasweep/) — `colosseum-e-009` — PENDING
