@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 12, "HOUSED-IN-PALACE": 146, "NO-SOURCE": 1, "PENDING": 103, "OBTAIN-PENDING": 2, "SOURCED": 2} — 167 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 13, "HOUSED-IN-PALACE": 148, "NO-SOURCE": 1, "PENDING": 100, "OBTAIN-PENDING": 2, "SOURCED": 2} — 170 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -176,9 +176,9 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Cluster Watchman (Kubescape)](colosseum-h/colosseum-h-007-kubescape/) — `colosseum-h-007` — DEFERRED
 - [Ronin Registry Ferryman (ORAS)](colosseum-h/colosseum-h-008-oras/) — `colosseum-h-008` — HOUSED-IN-PALACE
 - [Ronin Image Smith (crane)](colosseum-h/colosseum-h-009-crane/) — `colosseum-h-009` — HOUSED-IN-PALACE
-- [Ronin Runner Blade (Gato / Gato-X)](colosseum-h/colosseum-h-010-gato-x/) — `colosseum-h-010` — PENDING
-- [Ronin Cache Blade (Pipeline-Goat / Cacheract)](colosseum-h/colosseum-h-011-pipeline-goat-cacheract/) — `colosseum-h-011` — PENDING
-- [Ronin Stores Watchman (Dependency-Check / OSV-Scanner)](colosseum-h/colosseum-h-012-dependency-check/) — `colosseum-h-012` — PENDING
+- [Ronin Runner Blade (Gato / Gato-X)](colosseum-h/colosseum-h-010-gato-x/) — `colosseum-h-010` — HOUSED-IN-PALACE
+- [Ronin Cache Blade (Pipeline-Goat / Cacheract)](colosseum-h/colosseum-h-011-pipeline-goat-cacheract/) — `colosseum-h-011` — DEFERRED
+- [Ronin Stores Watchman (Dependency-Check / OSV-Scanner)](colosseum-h/colosseum-h-012-dependency-check/) — `colosseum-h-012` — HOUSED-IN-PALACE
 - [Ronin Honest Sealer (Cosign / Rekor (audit mode))](colosseum-h/colosseum-h-013-cosign/) — `colosseum-h-013` — PENDING
 
 ## Wing: colosseum-i
