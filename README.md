@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 84, "PENDING": 168, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 102 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 92, "NO-SOURCE": 1, "PENDING": 160, "OBTAIN-PENDING": 2, "SOURCED": 2} — 110 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -87,16 +87,16 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Thunder Veiler (Perun's Fart)](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — HOUSED-IN-PALACE
 - [Ronin Inspector Blade (AMSI.fail)](colosseum-d/colosseum-d-033-amsi-fail/) — `colosseum-d-033` — HOUSED-IN-PALACE
 - [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — HOUSED-IN-PALACE
-- [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — PENDING
-- [Ronin Rear Blade (Backstab)](colosseum-d/colosseum-d-036-backstab/) — `colosseum-d-036` — PENDING
+- [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — HOUSED-IN-PALACE
+- [Ronin Rear Blade (Backstab)](colosseum-d/colosseum-d-036-backstab/) — `colosseum-d-036` — HOUSED-IN-PALACE
 - [Ronin Ledger Smith (Terminus)](colosseum-d/colosseum-d-037-terminus/) — `colosseum-d-037` — HOUSED-IN-PALACE
-- [Ronin Doorway Scout (Spartacus)](colosseum-d/colosseum-d-038-art/) — `colosseum-d-038` — PENDING
-- [Ronin Quiet Thief (Robber)](colosseum-d/colosseum-d-039-robber/) — `colosseum-d-039` — PENDING
-- [Ronin Pipe Scout (PipeViewer)](colosseum-d/colosseum-d-040-pipeviewer/) — `colosseum-d-040` — PENDING
+- [Ronin Doorway Scout (Spartacus)](colosseum-d/colosseum-d-038-art/) — `colosseum-d-038` — HOUSED-IN-PALACE
+- [Ronin Quiet Thief (Robber)](colosseum-d/colosseum-d-039-robber/) — `colosseum-d-039` — HOUSED-IN-PALACE
+- [Ronin Pipe Scout (PipeViewer)](colosseum-d/colosseum-d-040-pipeviewer/) — `colosseum-d-040` — HOUSED-IN-PALACE
 - [Ronin Deep-Pipe Scout (NamedPipeProwler)](colosseum-d/colosseum-d-041-prowler/) — `colosseum-d-041` — NO-SOURCE
-- [Ronin Serpent Ferryman (SSH-Snake)](colosseum-d/colosseum-d-042-ssh-snake/) — `colosseum-d-042` — PENDING
-- [Ronin Keychain Thief (ssh-agent-hijack)](colosseum-d/colosseum-d-043-ssh-agent-hijack/) — `colosseum-d-043` — PENDING
-- [Ronin Granary Scout (showmount / nfspy)](colosseum-d/colosseum-d-044-showmount/) — `colosseum-d-044` — PENDING
+- [Ronin Serpent Ferryman (SSH-Snake)](colosseum-d/colosseum-d-042-ssh-snake/) — `colosseum-d-042` — HOUSED-IN-PALACE
+- [Ronin Keychain Thief (ssh-agent-hijack)](colosseum-d/colosseum-d-043-ssh-agent-hijack/) — `colosseum-d-043` — HOUSED-IN-PALACE
+- [Ronin Granary Scout (showmount / nfspy)](colosseum-d/colosseum-d-044-showmount/) — `colosseum-d-044` — HOUSED-IN-PALACE
 
 ## Wing: colosseum-e
 
