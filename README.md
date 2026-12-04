@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 82, "PENDING": 170, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 100 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 9, "HOUSED-IN-PALACE": 84, "PENDING": 168, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 102 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -85,8 +85,8 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 - [Ronin Skin Veiler (Chameleon)](colosseum-d/colosseum-d-030-chameleon/) — `colosseum-d-030` — HOUSED-IN-PALACE
 - [Ronin Hook Blade (SharpUnhooker)](colosseum-d/colosseum-d-031-sharpunhooker/) — `colosseum-d-031` — HOUSED-IN-PALACE
 - [Ronin Thunder Veiler (Perun's Fart)](colosseum-d/colosseum-d-032-art/) — `colosseum-d-032` — HOUSED-IN-PALACE
-- [Ronin Inspector Blade (AMSI.fail)](colosseum-d/colosseum-d-033-amsi-fail/) — `colosseum-d-033` — PENDING
-- [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — PENDING
+- [Ronin Inspector Blade (AMSI.fail)](colosseum-d/colosseum-d-033-amsi-fail/) — `colosseum-d-033` — HOUSED-IN-PALACE
+- [Ronin Eye Veiler (EtwPatcher)](colosseum-d/colosseum-d-034-etwpatcher/) — `colosseum-d-034` — HOUSED-IN-PALACE
 - [Ronin Sandstorm Blade (EDRSandblast)](colosseum-d/colosseum-d-035-edrsandblast/) — `colosseum-d-035` — PENDING
 - [Ronin Rear Blade (Backstab)](colosseum-d/colosseum-d-036-backstab/) — `colosseum-d-036` — PENDING
 - [Ronin Ledger Smith (Terminus)](colosseum-d/colosseum-d-037-terminus/) — `colosseum-d-037` — HOUSED-IN-PALACE
