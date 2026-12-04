@@ -7,7 +7,7 @@ under Ronin authority to modify. Wings are the registry's own categories; every 
 sits in its own room with its files and a PROVENANCE.md card (upstream, HEAD, license).
 The palace map is [tool-registry.json](tool-registry.json).
 
-Status: {"ALREADY": 4, "DEFERRED": 4, "HOUSED-IN-PALACE": 48, "PENDING": 209, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 61 of 270 entries in place.
+Status: {"ALREADY": 4, "DEFERRED": 5, "HOUSED-IN-PALACE": 49, "PENDING": 207, "NO-SOURCE": 1, "OBTAIN-PENDING": 2, "SOURCED": 2} — 63 of 270 entries in place.
 
 ## Application bootstrap
 
@@ -24,8 +24,8 @@ The application this collection serves is bootstrapped under [app/](app/) — sp
 ## Wing: colosseum-a
 
 - [Ronin Ash Standard (Caldera)](colosseum-a/colosseum-a-001-caldera/) — `colosseum-a-001` — HOUSED-IN-PALACE
-- [Ronin Ember Drillmaster (Atomic Red Team / Invoke-Atomic)](colosseum-a/colosseum-a-002-atomic-red-team/) — `colosseum-a-002` — PENDING
-- [Ronin Distant Standard (Mythic)](colosseum-a/colosseum-a-003-mythic/) — `colosseum-a-003` — PENDING
+- [Ronin Ember Drillmaster (Atomic Red Team / Invoke-Atomic)](colosseum-a/colosseum-a-002-atomic-red-team/) — `colosseum-a-002` — DEFERRED
+- [Ronin Distant Standard (Mythic)](colosseum-a/colosseum-a-003-mythic/) — `colosseum-a-003` — HOUSED-IN-PALACE
 - [Ronin Shard Standard (Sliver)](colosseum-a/colosseum-a-004-sliver/) — `colosseum-a-004` — PENDING
 - [Ronin Quiet Scribe (Ghostwriter)](colosseum-a/colosseum-a-005-ghostwriter/) — `colosseum-a-005` — PENDING
 - [Ronin Violet Ledger (VECTR)](colosseum-a/colosseum-a-006-vectr/) — `colosseum-a-006` — DEFERRED
