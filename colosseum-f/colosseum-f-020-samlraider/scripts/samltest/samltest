@@ -1,0 +1,27 @@
+#!/bin/bash
+#
+# Test SAMLRaider manually
+#
+# The assertion is sent via HTTP POST. So the assertion must be first base64
+# encoded and then url encoded. No deflate compression is needed.
+#
+
+PROXY="127.0.0.1:8080"
+
+PORT="23523"
+RESPONSE="${1:-./saml_response}"
+
+echo "[*] Listening for SAML Response on port $PORT..."
+
+# The openbsd-netcat variant of nc is used
+nc -w 1 -l -p "$PORT" \
+  | grep -o -E 'SAML(Response|Request)=[^&]*' \
+  | cut -d = -f 2  \
+  | awk -niord '{printf RT?$0chr("0x"substr(RT,2)):$0}' RS=%.. \
+  | base64 -d \
+  | xmllint --format - \
+  && echo "[*] Got SAML Response." &
+
+echo "[*] Sending SAML Response..."
+curl -s --proxy "$PROXY" --data @"$RESPONSE" "http://localhost:${PORT}/" \
+  1>/dev/null
