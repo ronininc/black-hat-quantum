@@ -1,0 +1,347 @@
+/*
+Copyright The ORAS Authors.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+*/
+
+package option
+
+import (
+	"errors"
+	"fmt"
+	"net/http"
+	"os"
+	"strconv"
+	"strings"
+	"sync"
+
+	"github.com/oras-project/oras-go/v3/errdef"
+	"github.com/oras-project/oras-go/v3/registry/remote"
+	"github.com/oras-project/oras-go/v3/registry/remote/auth"
+	remoteconfig "github.com/oras-project/oras-go/v3/registry/remote/config"
+	"github.com/oras-project/oras-go/v3/registry/remote/credentials"
+	"github.com/oras-project/oras-go/v3/registry/remote/policy"
+	"github.com/oras-project/oras-go/v3/registry/remote/properties"
+	"github.com/oras-project/oras-go/v3/registry/remote/signature"
+	"github.com/sirupsen/logrus"
+	"oras.land/oras/internal/logutil"
+	"oras.land/oras/internal/version"
+)
+
+// ContainersConfigEnv is the environment variable that enables the
+// experimental containers configuration support. When it is set to a true
+// value ("1", "true", ...), registry access is configured from the container
+// ecosystem files in their default locations, as podman and buildah are:
+//
+//   - registries.conf: aliases, blocked registries, location rewrites,
+//     mirrors, insecure, token-flow, referrers-api and blocked-realm-prefixes
+//   - certs.d: per-registry CA and client certificates
+//   - auth.json: credentials, after the oras credential store
+//   - policy.json and registries.d: pull policy and signedBy verification
+//
+// Command line flags take precedence over the files.
+const ContainersConfigEnv = "ORAS_EXPERIMENTAL_CONTAINERS_CONFIG"
+
+// containersConfigEnabled reports whether ContainersConfigEnv is set to a true
+// value.
+func containersConfigEnabled() bool {
+	enabled, _ := strconv.ParseBool(os.Getenv(ContainersConfigEnv))
+	return enabled
+}
+
+// ClientBuilderEnv is the environment variable that builds the default
+// registry client with ClientBuilder. It does not load registries.conf,
+// certs.d or containers auth.json. When ContainersConfigEnv is also set, the
+// containers configuration is used instead, because that path never reaches
+// the default client.
+const ClientBuilderEnv = "ORAS_EXPERIMENTAL_CLIENT_BUILDER"
+
+// clientBuilderEnabled reports whether ClientBuilderEnv is set to a true value.
+func clientBuilderEnabled() bool {
+	enabled, _ := strconv.ParseBool(os.Getenv(ClientBuilderEnv))
+	return enabled
+}
+
+// loadContainersConfigs loads the containers configuration files once per
+// process. Missing files are skipped; a file that cannot be parsed is an
+// error.
+var loadContainersConfigs = sync.OnceValues(func() (*remoteconfig.Configs, error) {
+	configs, err := remoteconfig.LoadConfigs()
+	if err != nil {
+		return nil, fmt.Errorf("failed to load containers configuration (%s is set): %w", ContainersConfigEnv, err)
+	}
+	return configs, nil
+})
+
+// containersCredentialStore returns the credentials from Docker config.json
+// and containers auth.json to fall back on after the oras credential store,
+// or nil when --registry-config selects the credential files.
+func (remo *Remote) containersCredentialStore(configs *remoteconfig.Configs) credentials.Store {
+	if len(remo.Configs) != 0 {
+		return nil
+	}
+	store, err := configs.CredentialStore(credentials.StoreOptions{})
+	if err != nil {
+		// No credential file was found.
+		return nil
+	}
+	return store
+}
+
+// newConfiguredRepository assembles a remote repository configured from the
+// containers configuration files.
+func (remo *Remote) newConfiguredRepository(reference string, common Common, logger logrus.FieldLogger) (*remote.Repository, error) {
+	configs, err := loadContainersConfigs()
+	if err != nil {
+		return nil, err
+	}
+	props, err := configs.RegistryProperties(reference)
+	if err != nil {
+		if errors.Is(err, errdef.ErrInvalidReference) {
+			return nil, fmt.Errorf("%q: %w", reference, err)
+		}
+		return nil, err
+	}
+	fallbackStore := remo.containersCredentialStore(configs)
+	evaluator, err := containersPolicyEvaluator(configs)
+	if err != nil {
+		return nil, err
+	}
+
+	// The builder's client carries the CLI flags. Mirrors keep the clients
+	// built from their own registries.conf entries.
+	builder, err := remo.configuredClientBuilder(props, common, logger, fallbackStore)
+	if err != nil {
+		return nil, err
+	}
+	builder.PolicyEvaluator = evaluator
+	repo, err := builder.NewRepository(props)
+	if err != nil {
+		return nil, err
+	}
+
+	registry := repo.Registry.Reference.Registry
+	// Share one warning handler per registry across the clients of this
+	// command, matching the builder's per-registry deduplication.
+	repo.Registry.HandleWarning = remo.warningHandler(registry, logger)
+	repo.SkipReferrersGC = true
+	// The --distribution-spec flag takes precedence over referrers-api in
+	// registries.conf.
+	if remo.ReferrersAPI != ReferrersStateUnknown {
+		repo.SetReferrersCapability(remo.ReferrersAPI == ReferrersStateSupported)
+	}
+	return repo, nil
+}
+
+// newConfiguredRegistry assembles a remote registry configured from the
+// containers configuration files. Only the entries that apply to the registry
+// host are used, and the registry is not rewritten, so that credentials are
+// stored under the name given on the command line.
+func (remo *Remote) newConfiguredRegistry(registry string, common Common, logger logrus.FieldLogger) (*remote.Registry, error) {
+	configs, err := loadContainersConfigs()
+	if err != nil {
+		return nil, err
+	}
+	reg, err := remote.NewRegistry(registry)
+	if err != nil {
+		return nil, err
+	}
+	props, err := registryHostProperties(configs, reg.Reference)
+	if err != nil {
+		return nil, err
+	}
+	builder, err := remo.configuredClientBuilder(props, common, logger, remo.containersCredentialStore(configs))
+	if err != nil {
+		return nil, err
+	}
+	configured, err := builder.NewRegistry(props)
+	if err != nil {
+		return nil, err
+	}
+	configured.HandleWarning = remo.warningHandler(configured.Reference.Registry, logger)
+	return configured, nil
+}
+
+// configuredClientBuilder returns a ClientBuilder whose client already applies
+// the CLI flags for the primary registry in props. Flags are written onto
+// props.Transport after the registries.conf and certs.d values. Mirrors are
+// not modified: they are built from their own transport, without the primary
+// credential.
+func (remo *Remote) configuredClientBuilder(props *properties.Registry, common Common, logger logrus.FieldLogger, fallbackStore credentials.Store) (*remote.ClientBuilder, error) {
+	if props.Attributes.TokenFlow == properties.TokenFlowDefault {
+		// Keep the distribution-spec token flow that oras uses without the
+		// containers configuration, for mirrors too.
+		props.Attributes.TokenFlow = properties.TokenFlowDistribution
+	}
+	// PlainHTTP is set before Build. Origin scoping reads the scheme from it.
+	props.Transport.PlainHTTP = remo.isPlainHTTP(props.Reference.Registry)
+	remo.applyPrimaryTransportFlags(&props.Transport)
+
+	return remo.newClientBuilder(props, common, logger, fallbackStore)
+}
+
+// newClientBuilder returns a ClientBuilder for the primary registry in props.
+// Both the containers-config path and the default path behind ClientBuilderEnv
+// use it.
+//
+// BaseTransport is an *http.Transport carrying the --resolve dialer, so the
+// builder can apply TLS. CacheFactory returns this invocation's auth cache.
+// CredentialStore is the oras store, followed by fallbackStore when that is
+// set. WarningLogger logs registry warnings. UserAgent is oras/<version>.
+// With --debug, Logger and SensitiveHeaders carry this client's --header names,
+// so the source and destination of oras cp keep their own names.
+//
+// A non-empty CLI credential is written onto props and applies only to this
+// registry. fallbackStore is containers auth.json; the default path passes
+// nil and does not read that file.
+func (remo *Remote) newClientBuilder(props *properties.Registry, common Common, logger logrus.FieldLogger, fallbackStore credentials.Store) (*remote.ClientBuilder, error) {
+	cred := remo.Credential()
+	if !cred.IsEmpty() {
+		// ClientBuilder limits this credential to the primary registry host.
+		props.Credential = cred
+	}
+
+	builder := remote.NewClientBuilder()
+	builder.UserAgent = "oras/" + version.GetVersion()
+	builder.WarningLogger = logutil.NewSlogLogger(logger)
+	if common.Debug {
+		builder.Logger = debugSlogLogger(logger)
+		builder.SensitiveHeaders = headerNames(remo.headers)
+	}
+
+	// BaseTransport stays an *http.Transport so the builder can apply TLS.
+	// Wrapping it would drop CA, client certificate and insecure settings.
+	base := http.DefaultTransport.(*http.Transport).Clone()
+	dial, err := remo.parseResolve(base.DialContext)
+	if err != nil {
+		return nil, err
+	}
+	base.DialContext = dial
+	builder.BaseTransport = base
+
+	if remo.authCaches == nil {
+		remo.authCaches = newAuthCacheStore()
+	}
+	identity := newCredentialIdentity(cred, props.Reference.Host(), remo.Configs)
+	// Mirror clients share this cache too. auth.Cache is keyed by host, and
+	// mirror credentials come from the same store, so tokens do not mix.
+	builder.CacheFactory = func(string) auth.Cache {
+		return remo.authCaches.cache(identity)
+	}
+
+	store, storeErr := remo.credentialStore()
+	if storeErr != nil {
+		if cred.IsEmpty() {
+			return nil, storeErr
+		}
+		// The oras store failed to open. Keep containers auth.json for other
+		// hosts, including mirrors, instead of dropping every stored credential.
+		if fallbackStore != nil {
+			builder.CredentialStore = fallbackStore
+		}
+	} else {
+		if fallbackStore != nil {
+			store = credentials.NewStoreWithFallbacks(store, fallbackStore)
+		}
+		builder.CredentialStore = store
+	}
+	return builder, nil
+}
+
+// applyPrimaryTransportFlags merges CLI transport flags into the primary
+// registry transport. --ca-file sets CACert, which replaces the system roots,
+// and leaves the certs.d CAs in CACerts. --cert-file and --key-file replace
+// the certs.d client certificate. --insecure sets Insecure. HeaderFlags keeps
+// one value per name, so a repeated --header name keeps the last value.
+func (remo *Remote) applyPrimaryTransportFlags(transport *properties.Transport) {
+	if remo.CACertFilePath != "" {
+		transport.CACert = remo.CACertFilePath
+	}
+	if remo.CertFilePath != "" || remo.KeyFilePath != "" {
+		transport.Cert = remo.CertFilePath
+		transport.Key = remo.KeyFilePath
+	}
+	if remo.Insecure {
+		transport.Insecure = true
+	}
+	if len(remo.headers) == 0 {
+		return
+	}
+	if transport.HeaderFlags == nil {
+		transport.HeaderFlags = make(map[string]string, len(remo.headers))
+	}
+	for name, values := range remo.headers {
+		if len(values) == 0 {
+			continue
+		}
+		transport.HeaderFlags[name] = values[len(values)-1]
+	}
+}
+
+// headerNames returns the custom header names configured for this client.
+func headerNames(headers http.Header) []string {
+	names := make([]string, 0, len(headers))
+	for name := range headers {
+		names = append(names, name)
+	}
+	return names
+}
+
+// registryHostProperties resolves the registries.conf entry and certs.d
+// certificates that apply to a registry host. Configs.RegistryProperties
+// cannot be used because it requires a repository.
+func registryHostProperties(configs *remoteconfig.Configs, ref properties.Reference) (*properties.Registry, error) {
+	props := properties.NewRegistryFromReference(ref)
+	if rc := configs.RegistriesConfig; rc != nil {
+		if rc.IsBlocked(ref.Registry) {
+			return nil, fmt.Errorf("%w: %s", remoteconfig.ErrRegistryBlocked, ref.Registry)
+		}
+		if entry := rc.FindRegistry(ref.Registry); entry != nil {
+			props.Transport.Insecure = entry.Insecure
+			switch strings.ToLower(entry.TokenFlow) {
+			case "":
+			case "oauth2":
+				props.Attributes.TokenFlow = properties.TokenFlowOAuth2
+			case "distribution":
+				props.Attributes.TokenFlow = properties.TokenFlowDistribution
+			default:
+				return nil, fmt.Errorf("invalid token-flow %q for registry %q: must be %q or %q",
+					entry.TokenFlow, entry.Prefix, "oauth2", "distribution")
+			}
+		}
+	}
+	if len(configs.CertsDirPaths) != 0 {
+		certs, err := remoteconfig.LoadCertsDirFromPaths(ref.Host(), configs.CertsDirPaths)
+		if err != nil {
+			return nil, fmt.Errorf("failed to load certs for %s: %w", ref.Host(), err)
+		}
+		if certs != nil {
+			certs.ApplyToTransport(&props.Transport)
+		}
+	}
+	return props, nil
+}
+
+// containersPolicyEvaluator builds the policy.json evaluator, verifying
+// signedBy requirements against the registries.d lookaside storage. It returns
+// nil when no policy.json was found.
+func containersPolicyEvaluator(configs *remoteconfig.Configs) (*policy.Evaluator, error) {
+	var opts []policy.EvaluatorOption
+	if configs.RegistriesDConfig != nil {
+		opts = append(opts, policy.WithSignedByVerifier(signature.NewSignedByVerifierFromConfig(configs.RegistriesDConfig)))
+	}
+	evaluator, err := configs.PolicyEvaluator(opts...)
+	if err != nil {
+		return nil, fmt.Errorf("failed to load policy.json: %w", err)
+	}
+	return evaluator, nil
+}
